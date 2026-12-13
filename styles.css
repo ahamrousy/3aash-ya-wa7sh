@@ -1061,6 +1061,7 @@ html[dir="rtl"] .trend__svg { transform: scaleX(-1); }      /* time runs right-t
 .evc__price { font-weight: 800; color: var(--accent-dark); }
 .evc__desc { font-size: .9rem; color: var(--ink-soft); margin: 0;
   display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.evc__missing { margin: 0; font-size: .82rem; color: var(--ink-soft); background: var(--paper-2, #F7F8FC); border-inline-start: 3px solid #F6EA34; padding: .3rem .55rem; border-radius: 6px; }
 .evc__count { margin: 0; font-size: .82rem; font-weight: 800; color: var(--ok); }
 .evc__actions { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: auto; padding-block-start: var(--s2); }
 .evc__actions .btn { flex: 1 1 auto; }

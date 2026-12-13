@@ -367,6 +367,18 @@
     return el('span', { class: 'evb evb--' + s }, t('ev.reg.' + s));
   }
 
+  /* Says on the card which key facts the organiser has not published yet. */
+  function missingNote(e) {
+    var miss = [];
+    if (!e.start_time) miss.push(t('ev.k.time'));
+    if (e.price_from === null) miss.push(t('ev.k.price'));
+    if (!e.distances && !txt(e.duration)) miss.push(t('ev.k.distance'));
+    if (!e.registration_deadline) miss.push(t('ev.k.deadline'));
+    if (e.minimum_age === null) miss.push(t('ev.k.age'));
+    if (!e.registration_url) miss.push(t('ev.k.reglink'));
+    return miss.length ? el('p', { class: 'evc__missing' }, t('ev.missing', { list: miss.join('، ') })) : null;
+  }
+
   function card(e, compact) {
     var d = daysTo(e);
     var meta = [
@@ -385,6 +397,7 @@
       el('div', { class: 'evc__badges' }, badges),
       el('div', { class: 'evc__meta' }, meta),
       compact ? null : el('p', { class: 'evc__desc' }, txt(e.description)),
+      compact ? null : missingNote(e),
       d >= 0 ? el('p', { class: 'evc__count' }, d === 0 ? t('ev.today') : t('ev.days', { n: d })) : null,
       el('div', { class: 'evc__actions' }, [
         el('button', { type: 'button', class: 'btn btn--ghost btn--sm', on: { click: function () { openEvent(e.event_id); } } }, t('ev.details')),
