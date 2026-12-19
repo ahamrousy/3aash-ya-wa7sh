@@ -26,7 +26,7 @@ Arabic name: عاش يا وحش. English name: 3aash Ya Wa7sh. Website: https://
 - [How to start exercising from zero](https://ahmedamrousy.com/3aash-ya-wa7sh/start-exercising-en.html): Never trained, or stopped years ago? Start with 15–20 minutes of brisk walking three times a week and build slowly. A 4-week plan, home strength moves, and when to ask your doctor. Arabic: https://ahmedamrousy.com/3aash-ya-wa7sh/start-exercising.html
 - [Your first 5K: a beginner running plan](https://ahmedamrousy.com/3aash-ya-wa7sh/first-5k-en.html): From walking to running 5 km non-stop in about 8 weeks: three run-walk sessions a week. The week-by-week plan, shoes and heat, and how to choose your first 5K race in Egypt. Arabic: https://ahmedamrousy.com/3aash-ya-wa7sh/first-5k.html
 
-## Upcoming events listed (as of 2026-12-13)
+## Upcoming events listed (as of 2026-12-19)
 - [34th Egyptian Luxor Marathon](https://ahmedamrousy.com/3aash-ya-wa7sh/events/egyptian-luxor-marathon-2027-en.html): 8 January 2027, Luxor, Egypt
 - [M squared | AlphaX Cairo 2027](https://ahmedamrousy.com/3aash-ya-wa7sh/events/msquared-alphax-cairo-2027-en.html): 8 January 2027, Cairo, Egypt
 - [Doha Marathon by Ooredoo 2027](https://ahmedamrousy.com/3aash-ya-wa7sh/events/doha-marathon-2027-en.html): 15 January 2027, Doha, Qatar
@@ -51,6 +51,11 @@ Arabic name: عاش يا وحش. English name: 3aash Ya Wa7sh. Website: https://
 - [Petra Desert Marathon 2027](https://ahmedamrousy.com/3aash-ya-wa7sh/events/petra-desert-marathon-2027-en.html): 4 September 2027, Petra, Jordan
 - [Ultra X Jordan 2027 – Wadi Rum](https://ahmedamrousy.com/3aash-ya-wa7sh/events/ultra-x-jordan-2027-en.html): 4 October 2027, Wadi Rum, Jordan
 - [King Sneferu Pyramids Challenge 2027](https://ahmedamrousy.com/3aash-ya-wa7sh/events/king-sneferu-pyramids-challenge-2027-en.html): 15 October 2027, Dahshur, Giza, Egypt
+- [ADNOC Al Dhannah Flat Out 2027](https://ahmedamrousy.com/3aash-ya-wa7sh/events/adnoc-al-dhannah-flat-out-2027-en.html): 23 October 2027, Al Dhannah (Ruwais), United Arab Emirates
+- [ADNOC Al Ain Half Marathon 2027](https://ahmedamrousy.com/3aash-ya-wa7sh/events/adnoc-al-ain-half-marathon-2027-en.html): 13 November 2027, Al Ain, United Arab Emirates
+- [16th Sharm El Sheikh Half Marathon](https://ahmedamrousy.com/3aash-ya-wa7sh/events/sharm-el-sheikh-half-marathon-2027-en.html): 13 November 2027, Sharm El Sheikh, Egypt
+- [El Gouna Half Marathon 2027](https://ahmedamrousy.com/3aash-ya-wa7sh/events/el-gouna-half-marathon-2027-en.html): 20 November 2027, El Gouna, Egypt
+- [ADNOC Abu Dhabi Marathon 2027](https://ahmedamrousy.com/3aash-ya-wa7sh/events/adnoc-abu-dhabi-marathon-2027-en.html): 18 December 2027, Abu Dhabi, United Arab Emirates
 
 ## Optional
 - [Sitemap](https://ahmedamrousy.com/3aash-ya-wa7sh/sitemap.xml)
