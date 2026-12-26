@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:manstar-egypt-2027@3aashsports.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:MANSTAR Egypt 2027 — 5 km | مان ستار مصر — 5 كم
+LOCATION:Sharm El Sheikh\, Egypt
+URL:https://3aashsports.com/events/manstar-egypt-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://iron-star.com/
+END:VEVENT
+END:VCALENDAR

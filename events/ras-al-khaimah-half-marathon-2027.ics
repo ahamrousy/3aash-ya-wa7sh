@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ras-al-khaimah-half-marathon-2027@3aashsports.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Ras Al Khaimah Half Marathon 2027 | نصف ماراثون رأس 
+ الخيمة 2027
+LOCATION:Al Marjan Island\, Ras Al Khaimah\, United Arab Emirates
+URL:https://3aashsports.com/events/ras-al-khaimah-half-marathon-2027-en.h
+ tml
+DESCRIPTION:Confirm the date with the organiser: https://rakhalfmarathon.
+ com/
+END:VEVENT
+END:VCALENDAR

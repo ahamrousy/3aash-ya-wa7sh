@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saqqara-half-marathon-2027@3aashsports.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Saqqara Half Marathon 2027 | نصف ماراثون سقارة 202
+ 7
+LOCATION:Saqqara Necropolis (start and finish beneath the Step Pyramid)\,
+  Giza\, Egypt
+URL:https://3aashsports.com/events/saqqara-half-marathon-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.thetrifactor
+ y.com/SaqqaraHalfMarathon
+END:VEVENT
+END:VCALENDAR

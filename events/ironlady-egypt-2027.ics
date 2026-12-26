@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ironlady-egypt-2027@3aashsports.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:IRONLADY Egypt 2027 — women’s 5 km | آيرون ليدي مص
+ ر — 5 كم للسيدات
+LOCATION:Sharm El Sheikh\, Egypt
+URL:https://3aashsports.com/events/ironlady-egypt-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://iron-star.com/
+END:VEVENT
+END:VCALENDAR

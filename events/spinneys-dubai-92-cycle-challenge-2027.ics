@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:spinneys-dubai-92-cycle-challenge-2027@3aashsports.com
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Spinneys Dubai 92 Cycle Challenge 2027 | تحدي سبينس دب
+ ي 92 للدراجات 2027
+LOCATION:Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/spinneys-dubai-92-cycle-challenge-2027
+ -en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.cyclechallen
+ ge.ae/
+END:VEVENT
+END:VCALENDAR

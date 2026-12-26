@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oman-triathlon-al-mussanah-2027@3aashsports.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Oman Triathlon Championship: Al Mussanah 2027 | بطولة عُم
+ ان للترايثلون: جولة المصنعة 2027
+LOCATION:Al Mussanah\, Oman
+URL:https://3aashsports.com/events/oman-triathlon-al-mussanah-2027-en.htm
+ l
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/al_azaiba_classic_triathlon_8706
+END:VEVENT
+END:VCALENDAR

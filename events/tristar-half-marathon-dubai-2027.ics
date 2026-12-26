@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tristar-half-marathon-dubai-2027@3aashsports.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Tristar Half Marathon Dubai 2027 | نصف ماراثون تريس
+ تار دبي 2027
+LOCATION:Expo City Dubai\, Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/tristar-half-marathon-dubai-2027-en.ht
+ ml
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/tristar_half_marathon_21km_10km_5km_3km_8677
+END:VEVENT
+END:VCALENDAR

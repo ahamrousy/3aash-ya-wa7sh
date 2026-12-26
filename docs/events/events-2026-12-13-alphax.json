@@ -1,0 +1,46 @@
+[
+  {
+    "event_id": "msquared-alphax-cairo-2027",
+    "title": {
+      "ar": "إم سكوير ألفا إكس القاهرة 2027",
+      "en": "M squared | AlphaX Cairo 2027"
+    },
+    "sport": "Hybrid fitness racing",
+    "category": "fitness",
+    "country": "Egypt",
+    "city": "Cairo",
+    "venue": "Cairo International Convention Centre, Nasr City",
+    "start_date": "2027-01-08",
+    "end_date": "",
+    "start_time": "08:30",
+    "timezone": "Africa/Cairo",
+    "registration_deadline": "2026-12-31",
+    "price_from": 2250,
+    "price_to": 5500,
+    "currency": "EGP",
+    "price_note": {
+      "ar": "فردي 2250–3500، زوجي 4000–5500 (سعر مبكر وعادي)، من غير رسوم المنصة والضريبة، ومش بيترد",
+      "en": "Solo EGP 2,250–3,500, pairs 4,000–5,500 (early bird / normal), excl. platform fees and VAT, non-refundable"
+    },
+    "registration_url": "https://competitioncorner.net/events/23058",
+    "official_website": "https://competitioncorner.net/events/23058",
+    "organizer": "Msquared | AlphaX",
+    "participation_type": "both",
+    "event_type": "fitness",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": 16,
+    "distances": "Solo/Pairs Open: 8 km + 10 stations; Base: 4 km + 10 stations; Next Gen pairs",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": "",
+    "description": {
+      "ar": "سباق لياقة هجين: جري مع 10 محطات تمارين (دفع، سحب، شيل، رفع، ونط). فئة Base فيها 4 كيلو وأوزان أخف ومناسبة للمبتدئين، وفئة Open فيها 8 كيلو. فردي أو زوجي، والسن 16+، وفيه فئة للأهالي مع ولادهم. المحطات جوه المركز والجري برّه.",
+      "en": "A hybrid fitness race: running plus 10 functional stations (push, pull, carry, lift, jump). Base division is 4 km with lighter weights, good for beginners; Open is 8 km. Solo or pairs, ages 16+, plus parent-and-child Next Gen pairs. Stations indoors, running outdoors."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://competitioncorner.net/events/23058",
+    "last_verified": "2026-12-13"
+  }
+]

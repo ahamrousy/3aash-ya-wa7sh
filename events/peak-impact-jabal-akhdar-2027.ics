@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:peak-impact-jabal-akhdar-2027@3aashsports.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Peak Impact Charity Mountain Run 2027 | جري Peak Impact الخ
+ يري في الجبل الأخضر 2027
+LOCATION:Jabal Al Akhdar\, Oman
+URL:https://3aashsports.com/events/peak-impact-jabal-akhdar-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/peak_impact_8983
+END:VEVENT
+END:VCALENDAR

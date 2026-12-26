@@ -1,0 +1,96 @@
+[
+  {
+    "venue": "Sir Bani Yas Island, Al Dhafra",
+    "end_date": "",
+    "start_time": "07:00",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "",
+    "price_from": null,
+    "price_to": null,
+    "currency": "",
+    "price_note": {
+      "ar": "الأسعار مش ظاهرة على صفحة السباق الرسمية؛ راجعها في صفحة التسجيل.",
+      "en": "Prices are not shown on the official race page; check the registration page."
+    },
+    "official_website": "https://challengefamily.com/races/challenge-sir-bani-yas/",
+    "organizer": "Challenge Family",
+    "minimum_age": null,
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "السباحة القصيرة (200 أو 400 متر) والجري الخفيف 2.5 أو 5 كم مناسبين للمبتدئين؛ الترايثلون الطويل والمتوسط محتاجين تمرين جامد قبلها بشهور.",
+      "en": "The short swims (200 or 400 m) and the 2.5K or 5K fun runs suit beginners; the long and middle triathlons need months of serious training."
+    },
+    "last_verified": "2026-12-05",
+    "event_id": "challenge-sir-bani-yas-2027",
+    "title": {
+      "ar": "تشالنج سير بني ياس 2027",
+      "en": "Challenge Sir Bani Yas 2027"
+    },
+    "sport": "Triathlon",
+    "category": "multisport",
+    "country": "United Arab Emirates",
+    "city": "Sir Bani Yas Island",
+    "start_date": "2027-01-30",
+    "registration_url": "https://endurancecui.active.com/event-reg/select-race?e=96445611",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "amateur",
+    "beginner_friendly": "yes",
+    "distances": "Triathlon long, middle, standard; swim 200-1600 m; bike 30-90 km; fun run 2.5/5/10K",
+    "description": {
+      "ar": "ترايثلون في جزيرة سير بني ياس في أبوظبي. فيه مسافات طويلة ومتوسطة وعادية، وكمان سباقات لوحدها: سباحة من 200 متر، عجلة من 30 كم، وجري خفيف من 2.5 كم. يعني تقدر تبدأ بحاجة صغيرة.",
+      "en": "A triathlon on Sir Bani Yas Island, Abu Dhabi, with long, middle and standard distances plus stand-alone swims from 200 m, rides from 30 km and fun runs from 2.5K, so you can start small."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://challengefamily.com/races/challenge-sir-bani-yas/"
+  },
+  {
+    "venue": "Lusail Boulevard",
+    "end_date": "",
+    "start_time": "",
+    "timezone": "Asia/Qatar",
+    "registration_deadline": "",
+    "price_from": null,
+    "price_to": null,
+    "currency": "",
+    "price_note": {
+      "ar": "السعر مش معلن في الخبر الرسمي.",
+      "en": "The fee is not stated in the official announcement."
+    },
+    "official_website": "",
+    "organizer": "Qatar Olympic Committee",
+    "minimum_age": 6,
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "الـ 5 كم مناسبة لأي حد بيبدأ؛ الـ 21 كم محتاجة تمرين منتظم قبلها بكام شهر. الأطفال من 6 لـ 14 سنة يجروا 1 كم.",
+      "en": "The 5K suits beginners; the 21K needs a few months of regular training. Kids aged 6–14 run 1K."
+    },
+    "last_verified": "2026-12-05",
+    "event_id": "qoc-half-marathon-2027",
+    "title": {
+      "ar": "نص ماراثون اللجنة الأولمبية القطرية 2027",
+      "en": "QOC Half Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Qatar",
+    "city": "Lusail",
+    "start_date": "2027-01-29",
+    "registration_url": "",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "distances": "21K, 10K, 5K; kids 1K (ages 6-14) and 5K (ages 15-17)",
+    "description": {
+      "ar": "جري في بوليفارد لوسيل في قطر، النسخة التالتة. فيه 21 و10 و5 كيلو للكبار، و1 كم للأطفال. اللجنة الأولمبية القطرية قالت إن التسجيل اتفتح من لينك على صفحاتها على السوشيال ميديا.",
+      "en": "The third edition of this run on Lusail Boulevard, Qatar, with 21K, 10K and 5K for adults and a 1K for kids. The Qatar Olympic Committee says registration opened through a link on its social media pages."
+    },
+    "registration_status": "unknown",
+    "verification_status": "partial",
+    "source_url": "https://qna.org.qa/en/News-Area/News/2026-11/24/qoc-opens-registration-for-3rd-edition-of-qoc-half-marathon-2027"
+  }
+]

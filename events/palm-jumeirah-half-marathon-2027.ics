@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:palm-jumeirah-half-marathon-2027@3aashsports.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Palm Jumeirah Half Marathon 2027 | نصف ماراثون نخلة
+  جميرا 2027
+LOCATION:Palm Jumeirah Crescent\, Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/palm-jumeirah-half-marathon-2027-en.ht
+ ml
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/palm_jumeirah_half_marathon_8906
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+{
+  "name": "عاش يا وحش | 3aash Sports",
+  "short_name": "عاش يا وحش",
+  "description": "مبادرة مجتمعية مجانية في مصر: برامج تمارين من مدربين محترفين، وسباقات مصر والخليج. A free community initiative in Egypt: training programs from professional coaches, and races in Egypt and the Gulf.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#FFFFFF",
+  "theme_color": "#394F9F",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

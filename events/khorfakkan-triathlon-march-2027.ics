@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:khorfakkan-triathlon-march-2027@3aashsports.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:Oceanic Khorfakkan Triathlon\, March 2027 | ترايثلون أو
+ شيانيك خورفكان، مارس 2027
+LOCATION:Khorfakkan\, United Arab Emirates
+URL:https://3aashsports.com/events/khorfakkan-triathlon-march-2027-en.htm
+ l
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/oceanic_khorfakkan_triathlon_series_race_2_of_2_8732
+END:VEVENT
+END:VCALENDAR

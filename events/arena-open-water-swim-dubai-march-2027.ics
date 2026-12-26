@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:arena-open-water-swim-dubai-march-2027@3aashsports.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:ARENA Open Water Swim Dubai\, March 2027 | سباحة ARENA في 
+ المياه المفتوحة، دبي مارس 2027
+LOCATION:Al Mamzar Beach Park\, Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/arena-open-water-swim-dubai-march-2027
+ -en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/arena_open_water_swim_race_2_8725
+END:VEVENT
+END:VCALENDAR

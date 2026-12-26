@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:adnoc-al-dhannah-flat-out-2027@3aashsports.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:ADNOC Al Dhannah Flat Out 2027 | سباق الظنة فلات آ
+ وت — أدنوك 2027
+LOCATION:Ruwais Park 2\, Al Dhannah (Ruwais)\, United Arab Emirates
+URL:https://3aashsports.com/events/adnoc-al-dhannah-flat-out-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.adnocabudhab
+ imarathon.com/10k/
+END:VEVENT
+END:VCALENDAR

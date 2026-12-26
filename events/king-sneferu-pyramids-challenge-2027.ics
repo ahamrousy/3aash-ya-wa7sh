@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:king-sneferu-pyramids-challenge-2027@3aashsports.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:King Sneferu Pyramids Challenge 2027 | تحدي أهرامات ا
+ لملك سنفرو 2027
+LOCATION:Red Pyramid & Black Pyramid\, Dahshur\, Dahshur\, Giza\, Egypt
+URL:https://3aashsports.com/events/king-sneferu-pyramids-challenge-2027-e
+ n.html
+DESCRIPTION:Confirm the date with the organiser: https://www.egyptianmara
+ thon.com/
+END:VEVENT
+END:VCALENDAR

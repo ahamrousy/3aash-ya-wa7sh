@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ironman-70-3-doha-2027@3aashsports.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:IRONMAN 70.3 Doha 2027 | أيرونمان 70.3 الدوحة 2027
+LOCATION:Old Doha Port\, Doha\, Qatar
+URL:https://3aashsports.com/events/ironman-70-3-doha-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.ironman.com/
+ races/im703-doha
+END:VEVENT
+END:VCALENDAR

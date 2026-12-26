@@ -1,0 +1,541 @@
+[
+  {
+    "venue": "Merryland Park, Heliopolis",
+    "end_date": "",
+    "start_time": "06:00",
+    "timezone": "Africa/Cairo",
+    "registration_deadline": "2027-03-26",
+    "price_from": 600,
+    "price_to": 1500,
+    "currency": "EGP",
+    "price_note": {
+      "ar": "الأسعار من غير ضريبة. إيرلي بيرد لحد 6 ديسمبر: 600–950 ج.م، العادي 850–1200 ج.م، المتأخر 1200–1500 ج.م (Basic Kit أو Full Kit)",
+      "en": "Prices exclude VAT. Early bird until 6 Dec: EGP 600–950; normal EGP 850–1,200; late EGP 1,200–1,500 (Basic or Full kit)"
+    },
+    "official_website": "https://cairohalfmarathon.com/",
+    "organizer": "Ministry of Youth and Sports / Cairo Runners",
+    "minimum_age": null,
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "الـ 5 كم والفاميلي ران مناسبين لأي حد بيبدأ؛ الـ 21 كم محتاجة تمرين منتظم قبلها بكام شهر.",
+      "en": "The 5K fun run and family run suit complete beginners; the 21K needs a few months of regular training."
+    },
+    "last_verified": "2026-11-28",
+    "event_id": "cairo-half-marathon-2027",
+    "title": {
+      "ar": "نص ماراثون القاهرة 2027",
+      "en": "Cairo Half Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Egypt",
+    "city": "Cairo",
+    "start_date": "2027-04-02",
+    "registration_url": "https://registration.cairorunners.com/",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "distances": "Half marathon 21K, 10K, 5K fun run, family run",
+    "description": {
+      "ar": "جري الصبح بدري في ميريلاند بمصر الجديدة. فيه 21 و10 و5 كيلو وجري للعيلة، يعني كل البيت يقدر يشارك. سعر الإيرلي بيرد لحد 6 ديسمبر.",
+      "en": "An early-morning run from Merryland Park in Heliopolis, with 21K, 10K, a 5K fun run and a family run. Early-bird prices until 6 December."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://cairohalfmarathon.com/"
+  },
+  {
+    "venue": "Saqqara Necropolis (start and finish beneath the Step Pyramid)",
+    "end_date": "",
+    "start_time": "08:00",
+    "timezone": "Africa/Cairo",
+    "registration_deadline": "2027-01-28",
+    "price_from": 1200,
+    "price_to": 1800,
+    "currency": "EGP",
+    "price_note": {
+      "ar": "من غير ضريبة 14%. إيرلي بيرد لحد 21 ديسمبر: 1200 ج.م، العادي لحد 20 يناير: 1500 ج.م، المتأخر: 1800 ج.م. باص 400 ج.م، تصريح عربية 800 ج.م",
+      "en": "Excluding 14% VAT. Early bird until 21 Dec: EGP 1,200; general to 20 Jan: EGP 1,500; late: EGP 1,800. Bus pass EGP 400, car pass EGP 800"
+    },
+    "official_website": "https://www.thetrifactory.com/SaqqaraHalfMarathon",
+    "organizer": "The TriFactory",
+    "minimum_age": 8,
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "الـ 5 كم (من 8 سنين) مناسبة للمبتدئين؛ الـ 10 كم من 12 سنة والـ 21 كم من 16 سنة.",
+      "en": "The 5K (age 8+) suits beginners; the 10K is for ages 12+ and the 21K for ages 16+."
+    },
+    "last_verified": "2026-11-28",
+    "event_id": "saqqara-half-marathon-2027",
+    "title": {
+      "ar": "نص ماراثون سقارة 2027",
+      "en": "Saqqara Half Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Egypt",
+    "city": "Giza",
+    "start_date": "2027-02-05",
+    "registration_url": "https://www.premieronline.com/event/saqqara_half_marathon_2027_8946",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "distances": "5K, 10K, 21K",
+    "description": {
+      "ar": "تجري جوه منطقة آثار سقارة، والبداية والنهاية تحت هرم زوسر المدرّج. فيه 5 و10 و21 كيلو، وميدالية وتيشيرت لكل اللي يخلّص.",
+      "en": "Run inside the Saqqara archaeological site, starting and finishing beneath the Step Pyramid. 5K, 10K and 21K, with a medal and T-shirt for every finisher."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.thetrifactory.com/SaqqaraHalfMarathon"
+  },
+  {
+    "venue": "Al Khuwair Square",
+    "end_date": "2027-01-30",
+    "start_time": "",
+    "timezone": "Asia/Muscat",
+    "registration_deadline": "",
+    "price_from": null,
+    "price_to": null,
+    "currency": "",
+    "price_note": {
+      "ar": "الماراثون الكامل من 99 دولار؛ أسعار باقي المسافات على صفحة التسجيل",
+      "en": "Full marathon from USD 99; other distances priced on the registration page"
+    },
+    "official_website": "https://muscatmarathon.om/",
+    "organizer": "SABCO",
+    "minimum_age": null,
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "الـ 5 كم (ساعة كحد أقصى) والفان ران مناسبين للمبتدئين؛ الماراثون من 17 سنة وليه 6 ساعات.",
+      "en": "The 5K (1-hour cut-off) and fun run suit beginners; the marathon is 17+ with a 6-hour cut-off."
+    },
+    "last_verified": "2026-11-28",
+    "event_id": "muscat-marathon-2027",
+    "title": {
+      "ar": "ماراثون مسقط 2027",
+      "en": "Experience Oman Muscat Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Oman",
+    "city": "Muscat",
+    "start_date": "2027-01-29",
+    "registration_url": "https://in.njuko.com/experience-oman-muscat-marathon-2027",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "distances": "Marathon 42.2K, half 21.1K, 10K, 5K, open fun run, kids run",
+    "description": {
+      "ar": "يومين جري في مسقط من ميدان الخوير: ماراثون ونص ماراثون و10 و5 كيلو، وكمان فان ران مفتوح وجري للأطفال.",
+      "en": "Two days of running in Muscat from Al Khuwair Square: marathon, half, 10K and 5K, plus an open fun run and kids runs."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://muscatmarathon.om/"
+  },
+  {
+    "venue": "Race Village, Old Town Amphitheatre",
+    "end_date": "2027-01-22",
+    "start_time": "",
+    "timezone": "Asia/Riyadh",
+    "registration_deadline": "",
+    "price_from": 100,
+    "price_to": null,
+    "currency": "SAR",
+    "price_note": {
+      "ar": "من 100 ريال سعودي",
+      "en": "From SAR 100"
+    },
+    "official_website": "https://www.experiencealula.com/en/whats-on/events/alula-trail-race",
+    "organizer": "Royal Commission for AlUla (Experience AlUla)",
+    "minimum_age": 5,
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "الـ 3 كم وقت الغروب (من 13 سنة) والـ 10 كم مناسبين للبداية؛ الـ 50 و100 كم للناس المتمرّسة في التريل (من 18 سنة). جري الأطفال 1.6 كم من 5 لـ 12 سنة.",
+      "en": "The 3K sunset run (13+) and 10K are good starting points; 50K and 100K are for experienced trail runners (18+). Kids run 1.6K for ages 5–12."
+    },
+    "last_verified": "2026-11-28",
+    "event_id": "alula-trail-race-2027",
+    "title": {
+      "ar": "سباق العُلا للجري في الطبيعة 2027",
+      "en": "AlUla Trail Race 2027"
+    },
+    "sport": "Trail running",
+    "category": "running",
+    "country": "Saudi Arabia",
+    "city": "AlUla",
+    "start_date": "2027-01-21",
+    "registration_url": "",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "distances": "100K, 50K, 23K, 10K, 3K sunset run, 1.6K kids run",
+    "description": {
+      "ar": "جري وسط صخور وصحرا العُلا يومين. فيه من 1.6 كيلو للأطفال و3 كيلو وقت الغروب لحد 100 كيلو. صفحة الحجز الرسمية لسه ما اتأكدتش.",
+      "en": "Two days of trail running among AlUla's rocks and desert, from a 1.6K kids run and a 3K sunset run up to 100K. The booking link is not confirmed yet."
+    },
+    "registration_status": "unknown",
+    "verification_status": "partial",
+    "source_url": "https://www.experiencealula.com/en/whats-on/events/alula-trail-race"
+  },
+  {
+    "venue": "",
+    "end_date": "",
+    "timezone": "Asia/Riyadh",
+    "registration_deadline": "",
+    "price_from": null,
+    "price_to": null,
+    "currency": "",
+    "price_note": "",
+    "official_website": "https://sportsforall.com.sa/riyadh-marathon-2027",
+    "organizer": "Saudi Sports for All Federation",
+    "minimum_age": null,
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "الـ 5 كم للعيلة لكل الأعمار؛ الـ 10 كم من 17 سنة، النص من 18، والماراثون الكامل من 20 سنة.",
+      "en": "The 5K family fun run is for all ages; the 10K is 17+, the half 18+ and the full marathon 20+."
+    },
+    "last_verified": "2026-11-28",
+    "event_id": "riyadh-marathon-2027",
+    "title": {
+      "ar": "ماراثون الرياض 2027",
+      "en": "Riyadh Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "start_date": "2027-02-06",
+    "registration_url": "https://in.sportsforall-register.com/riyadh-marathon-20271794584940663",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "distances": "5K family fun run, 10K, 21K, 42K",
+    "description": {
+      "ar": "الميعاد الرسمي اتغيّر: يوم السباق السبت 6 فبراير 2027، ضمن مهرجان 5 أيام من 2 لـ 6 فبراير. التسجيل فتح، والسنة اللي فاتت كل الفئات كملت بسرعة.",
+      "en": "New official date: race day is Saturday 6 February 2027, within a five-day festival from 2 to 6 February. Registration is open; last year every category sold out."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://sportsforall.com.sa/riyadh-marathon-2027"
+  },
+  {
+    "venue": "IL Monte Galala",
+    "end_date": "2026-12-05",
+    "start_time": "",
+    "timezone": "Africa/Cairo",
+    "registration_deadline": "",
+    "price_from": 2000,
+    "price_to": 2500,
+    "currency": "EGP",
+    "price_note": {
+      "ar": "سعر التسجيل المتأخر: 2000 للحضور و2500 للمتسابقين، ومن غير ضريبة 14%",
+      "en": "Late-registration price: EGP 2,000 attendee, 2,500 competitor, excl. 14% VAT"
+    },
+    "official_website": "https://www.thetrifactory.com/",
+    "organizer": "The TriFactory",
+    "minimum_age": null,
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": "",
+    "last_verified": "2026-11-28",
+    "registration_url": "https://www.thetrifactory.com/ILMonteGalalaAdventureFestival",
+    "participation_type": "individual",
+    "event_type": "festival",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "distances": "Climbing: General & Advanced",
+    "event_id": "il-monte-galala-adventure-festival-2026",
+    "title": {
+      "ar": "مهرجان إل مونتي جلالة للمغامرة 2026",
+      "en": "IL Monte Galala Adventure Festival 2026"
+    },
+    "sport": "Climbing & adventure",
+    "category": "adventure",
+    "country": "Egypt",
+    "city": "Ain Sokhna",
+    "start_date": "2026-12-04",
+    "description": {
+      "ar": "يومين مغامرة على البحر الأحمر في السخنة: مسابقة تسلق فيها فئة \"عامة\" لكل المستويات ومناسبة لأول مرة، وفئة متقدمين، وتحديات تانية. جدول الأنشطة هيتعلن قريب.",
+      "en": "Two days of adventure on the Red Sea in Ain Sokhna: a climbing competition with a General category open to all levels (good for first-timers), an Advanced category and other challenges. Activity schedule to be announced."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.thetrifactory.com/ILMonteGalalaAdventureFestival"
+  },
+  {
+    "venue": "Red Pyramid & Black Pyramid, Dahshur",
+    "end_date": "",
+    "start_time": "",
+    "timezone": "Africa/Cairo",
+    "registration_deadline": "",
+    "price_from": null,
+    "price_to": null,
+    "currency": "",
+    "price_note": "",
+    "official_website": "https://www.egyptianmarathon.com/",
+    "organizer": "Egyptian Marathon",
+    "minimum_age": null,
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": "",
+    "last_verified": "2026-11-28",
+    "registration_url": "",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "unknown",
+    "distances": "5K, 10K",
+    "event_id": "king-sneferu-pyramids-challenge-2027",
+    "title": {
+      "ar": "تحدي أهرامات الملك سنفرو 2027",
+      "en": "King Sneferu Pyramids Challenge 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Egypt",
+    "city": "Dahshur, Giza",
+    "start_date": "2027-10-15",
+    "description": {
+      "ar": "سباق جديد في دهشور جنب الهرم الأحمر والهرم الأسود: 5 و10 كيلو. التسجيل والأسعار لسه ما اتعلنوش.",
+      "en": "A new race at Dahshur by the Red and Black Pyramids: 5K and 10K. Registration and prices not published yet."
+    },
+    "registration_status": "soon",
+    "verification_status": "partial",
+    "source_url": "https://www.egyptianmarathon.com/"
+  },
+  {
+    "venue": "Old Doha Port",
+    "end_date": "",
+    "start_time": "",
+    "timezone": "Asia/Qatar",
+    "registration_deadline": "",
+    "price_from": null,
+    "price_to": null,
+    "currency": "",
+    "price_note": "",
+    "official_website": "https://www.ironman.com/races/im703-doha",
+    "organizer": "IRONMAN / Qatar Tourism",
+    "minimum_age": null,
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": "",
+    "last_verified": "2026-11-28",
+    "registration_url": "",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "advanced",
+    "beginner_friendly": "no",
+    "distances": "1.9K swim, 90K bike, 21.1K run",
+    "event_id": "ironman-70-3-doha-2027",
+    "title": {
+      "ar": "أيرونمان 70.3 الدوحة 2027",
+      "en": "IRONMAN 70.3 Doha 2027"
+    },
+    "sport": "Triathlon",
+    "category": "multisport",
+    "country": "Qatar",
+    "city": "Doha",
+    "start_date": "2027-03-20",
+    "description": {
+      "ar": "أول أيرونمان 70.3 في قطر: سباحة 1.9 كيلو، عجل 90، وجري 21. للي متمرن كويس. فيه سباق أطفال IRONKIDS يوم 19 مارس.",
+      "en": "Qatar’s first IRONMAN 70.3: 1.9K swim, 90K bike, 21.1K run — for well-trained athletes. IRONKIDS race on 19 March."
+    },
+    "registration_status": "open",
+    "verification_status": "partial",
+    "source_url": "https://www.qatartourism.com/en/news-and-media/press-releases/registration-opens-for-ironman-70-3-doha-2027"
+  },
+  {
+    "venue": "",
+    "end_date": "",
+    "start_time": "",
+    "timezone": "Asia/Amman",
+    "registration_deadline": "",
+    "price_from": 595,
+    "price_to": 1450,
+    "currency": "USD",
+    "price_note": {
+      "ar": "باقات بالإقامة: 595 دولار (3 أيام لسكان المنطقة ومنهم مصر) أو 1450 (6 أيام)",
+      "en": "Packages with hotel: USD 595 (3-day regional, incl. Egypt residents) or 1,450 (6-day)"
+    },
+    "official_website": "https://petra-desert-marathon.com/",
+    "organizer": "Adventure Marathon",
+    "minimum_age": null,
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": "",
+    "last_verified": "2026-11-28",
+    "registration_url": "https://petra-desert-marathon.com/",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "intermediate",
+    "beginner_friendly": "no",
+    "distances": "25K, 42.2K",
+    "event_id": "petra-desert-marathon-2027",
+    "title": {
+      "ar": "ماراثون صحراء البتراء 2027",
+      "en": "Petra Desert Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Jordan",
+    "city": "Petra",
+    "start_date": "2027-09-04",
+    "description": {
+      "ar": "تبدأ من قلب مدينة البتراء الأثرية وتجري في الصحرا: 25 أو 42 كيلو. التسجيل للأجانب بباقة سفر فيها الفندق.",
+      "en": "Start in the heart of ancient Petra and run through the desert: 25K or 42.2K. Foreign runners register through a travel package with hotel."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://petra-desert-marathon.com/"
+  },
+  {
+    "venue": "",
+    "end_date": "",
+    "start_time": "",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "",
+    "price_from": 350,
+    "price_to": 350,
+    "currency": "AED",
+    "price_note": {
+      "ar": "التذاكر الأرخص خلصت؛ المتاح دلوقتي سعر الـ Last Minute بـ 350 درهم لحد ما الأماكن تخلص",
+      "en": "Earlier tiers sold out; the current Last Minute Sale is AED 350 until capacity is reached"
+    },
+    "official_website": "https://www.burj2burj.com/",
+    "organizer": "",
+    "minimum_age": null,
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "21 كيلو، فمحتاج تمرين جري منتظم قبلها. المنظّم عنده برنامج تمرين للمبتدئين.",
+      "en": "A 21.1K race, so regular run training beforehand is needed; the organiser offers a training programme for new runners."
+    },
+    "last_verified": "2026-11-28",
+    "event_id": "burj2burj-half-marathon-2027",
+    "title": {
+      "ar": "نص ماراثون برج 2 برج 2027",
+      "en": "Burj2Burj Half Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "start_date": "2027-01-24",
+    "registration_url": "https://in.njuko.com/burj2burj-2027",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "amateur",
+    "beginner_friendly": "yes",
+    "distances": "Half marathon 21.1K",
+    "description": {
+      "ar": "نص ماراثون في شوارع دبي وقدام أشهر معالمها. التسجيل مفتوح بس الأماكن محدودة، فلو ناوي سجّل بدري. مناسب لأول نص ماراثون ليك.",
+      "en": "A half marathon through Dubai's landmark skyline. Entries are open but capped, so sign up early. Suitable for a first half marathon."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.burj2burj.com/"
+  },
+  {
+    "venue": "",
+    "end_date": "2027-04-17",
+    "start_time": "",
+    "timezone": "Asia/Riyadh",
+    "registration_deadline": "",
+    "price_from": null,
+    "price_to": null,
+    "currency": "",
+    "price_note": {
+      "ar": "السعر مش منشور على صفحة المنظّم",
+      "en": "Price not stated on the organiser's page"
+    },
+    "official_website": "https://www.t100triathlon.com/saudi-arabia/participate/",
+    "organizer": "T100 Triathlon World Tour / World Triathlon",
+    "minimum_age": null,
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "السبرينت (750 م سباحة، 20 كم عجل، 5 كم جري) مناسب لأول ترايثلون، وفيه جري 5 كم و1 كم. الـ 100 كم محتاجة تمرين جامد.",
+      "en": "The sprint (750m swim, 20km bike, 5km run) suits a first triathlon, and there are 5K and 1K runs; the 100km race needs serious training."
+    },
+    "last_verified": "2026-11-28",
+    "event_id": "t100-saudi-arabia-jeddah-amateur-2027",
+    "title": {
+      "ar": "ترايثلون T100 السعودية – سباقات الهواة في جدة 2027",
+      "en": "T100 Saudi Arabia Amateur Races, Jeddah 2027"
+    },
+    "sport": "Triathlon",
+    "category": "multisport",
+    "country": "Saudi Arabia",
+    "city": "Jeddah",
+    "start_date": "2027-04-16",
+    "registration_url": "https://in.registrations.protriathletes.org/saudi-arabia-t100-2027",
+    "participation_type": "both",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "distances": "100km triathlon (2km swim, 80km bike, 18km run) + relay, Sprint triathlon (750m, 20km, 5km) + relay, 5K run, 1K run",
+    "description": {
+      "ar": "سباقات للهواة جنب سباق المحترفين T100 في جدة، والسباحة في البحر. فيه سبرينت ترايثلون للمبتدئين وتتابع لو عايز تشارك مع صحابك، وكمان جري 5 و1 كيلو.",
+      "en": "Amateur races alongside the pro T100 in Jeddah, with an ocean swim. Options include a beginner-friendly sprint triathlon, relays for teams, and 5K and 1K runs."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.t100triathlon.com/saudi-arabia/participate/"
+  },
+  {
+    "venue": "Wadi Rum desert",
+    "end_date": "2027-10-08",
+    "start_time": "",
+    "timezone": "Asia/Amman",
+    "registration_deadline": "",
+    "price_from": null,
+    "price_to": null,
+    "currency": "",
+    "price_note": "",
+    "official_website": "https://ultra-x.co/jordan/",
+    "organizer": "Ultra X",
+    "minimum_age": null,
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "سباق مراحل طويل في الصحرا، بس المنظّم بيقول إن أغلب المشاركين بيمشوا نص المسافة، والـ 110 كم معمولة للمشّايين وأول مرة.",
+      "en": "A long desert stage race, but the organiser says most entrants walk half the course; the 110km Challenge is designed for walkers and first-time multi-stage participants."
+    },
+    "last_verified": "2026-11-28",
+    "event_id": "ultra-x-jordan-2027",
+    "title": {
+      "ar": "ألترا إكس الأردن 2027 – وادي رم",
+      "en": "Ultra X Jordan 2027 – Wadi Rum"
+    },
+    "sport": "Ultra running / trekking",
+    "category": "adventure",
+    "country": "Jordan",
+    "city": "Wadi Rum",
+    "start_date": "2027-10-04",
+    "registration_url": "https://ultra-x.co/jordan/",
+    "participation_type": "individual",
+    "event_type": "adventure",
+    "difficulty": "advanced",
+    "beginner_friendly": "no",
+    "distances": "220km in 5 stages, 110km Jordan Challenge",
+    "description": {
+      "ar": "مغامرة 5 أيام في صحرا وادي رم، بتجري أو تمشي وتبات في معسكرات. فيه 220 كيلو أو تحدي 110 كيلو أسهل. للي عايز تحدي كبير.",
+      "en": "A five-day adventure across the Wadi Rum desert, running or walking between camps. Choose 220km or the easier 110km Challenge. For people wanting a big challenge."
+    },
+    "registration_status": "open",
+    "verification_status": "partial",
+    "source_url": "https://ultra-x.co/jordan/"
+  }
+]

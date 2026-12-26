@@ -1,0 +1,11 @@
+# 3aash Sports (عاش يا وحش) — 3aashsports.com
+# Search engines and AI assistants are both welcome. See /llms.txt for a summary.
+# The folders below hold developer files, not pages.
+User-agent: *
+Allow: /
+Disallow: /apps-script/
+Disallow: /docs/
+Disallow: /tools/
+Disallow: /*.md$
+
+Sitemap: https://3aashsports.com/sitemap.xml

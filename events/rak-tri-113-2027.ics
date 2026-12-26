@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:rak-tri-113-2027@3aashsports.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:RAK Tri 113 + 76 2027 | ترايثلون رأس الخيمة 113 
+ و76 لعام 2027
+LOCATION:Ras Al Khaimah\, United Arab Emirates
+URL:https://3aashsports.com/events/rak-tri-113-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/rak_tri_113_76_8726
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1335 @@
+[
+  {
+    "event_id": "sinai-mountain-challenge-2027",
+    "title": {
+      "ar": "تحدي جبال سيناء 2027",
+      "en": "Sinai Mountain Challenge 2027"
+    },
+    "sport": "Trail running",
+    "category": "running",
+    "country": "Egypt",
+    "city": "Saint Catherine",
+    "venue": "",
+    "start_date": "2027-04-29",
+    "end_date": "2027-05-01",
+    "start_time": "",
+    "timezone": "Africa/Cairo",
+    "registration_deadline": "",
+    "price_from": null,
+    "price_to": null,
+    "currency": "",
+    "price_note": "",
+    "registration_url": "",
+    "official_website": "https://ultraibex.com/our-races/",
+    "organizer": "Ultra Ibex",
+    "participation_type": "individual",
+    "event_type": "adventure",
+    "difficulty": "intermediate",
+    "beginner_friendly": "no",
+    "minimum_age": null,
+    "distances": "",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "يحتاج إلى لياقة جيدة وتدريب على صعود الجبال.",
+      "en": "Needs good fitness and practice on mountain climbs."
+    },
+    "description": {
+      "ar": "تحدٍّ للجري والمشي الجبلي في سيناء. أُعلن موعد نسخة 2027، ولم تُعلن مسافاتها ولا أسعارها بعد. كانت نسخة 2026 في محمية سانت كاترين بين 24 و30 كم، ومدتها القصوى 12 ساعة تكفي من يفضّل المشي.",
+      "en": "A mountain running and hiking challenge in Sinai. The 2027 date is announced; distances and prices are not published yet. The 2026 edition, in the St. Katherine Protectorate, offered 24 to 30 km with a 12-hour cut-off that also suits hikers."
+    },
+    "registration_status": "soon",
+    "verification_status": "partial",
+    "source_url": "https://ultraibex.com/our-races/",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "roody-50x-2027",
+    "title": {
+      "ar": "سباق رودي 50X في وادي دجلة 2027",
+      "en": "Roody 50X 2027"
+    },
+    "sport": "Trail running",
+    "category": "running",
+    "country": "Egypt",
+    "city": "Cairo",
+    "venue": "Wadi Degla Protectorate",
+    "start_date": "2027-10-23",
+    "end_date": "",
+    "start_time": "",
+    "timezone": "Africa/Cairo",
+    "registration_deadline": "",
+    "price_from": null,
+    "price_to": null,
+    "currency": "",
+    "price_note": "",
+    "registration_url": "",
+    "official_website": "https://ultraibex.com/our-races/",
+    "organizer": "Ultra Ibex",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "المسافات القصيرة مناسبة لمن يجرّب الجري في الطبيعة لأول مرة، والمسافات الطويلة للعدّائين المتمرّسين.",
+      "en": "The short distances suit first-time trail runners; the long ones are for experienced runners."
+    },
+    "description": {
+      "ar": "سباق جري في محمية وادي دجلة بالقاهرة. أُعلن موعد 2027، ولم يُفتح التسجيل بعد. كانت مسافات نسخة 2026: 5 و10 و28 و55 كم.",
+      "en": "A trail race in the Wadi Degla Protectorate, Cairo. The 2027 date is announced; registration is not open yet. The 2026 edition had 5K, 10K, 28K and 55K."
+    },
+    "registration_status": "soon",
+    "verification_status": "partial",
+    "source_url": "https://ultraibex.com/our-races/",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "kuwait-marathon-2027",
+    "title": {
+      "ar": "ماراثون الكويت 2027",
+      "en": "Kuwait Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Kuwait",
+    "city": "Kuwait City",
+    "venue": "Sheikh Jaber Al-Ahmad Al-Sabah Causeway",
+    "start_date": "2027-01-23",
+    "end_date": "",
+    "start_time": "07:15",
+    "timezone": "Asia/Kuwait",
+    "registration_deadline": "2027-01-21",
+    "price_from": 15,
+    "price_to": 30,
+    "currency": "KWD",
+    "price_note": {
+      "ar": "5 كم بـ 15 دينارًا، 10 كم بـ 16، 21 كم بـ 22، 42 كم بـ 30",
+      "en": "5K KWD 15, 10K KWD 16, 21K KWD 22, 42K KWD 30"
+    },
+    "registration_url": "https://forward.dsrpt.com.au/events/kuwait-marathon-2027",
+    "official_website": "https://forwarddsrpt.com/event-page/kuwait-marathon-2027",
+    "organizer": "Forward DSRPT",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "5K, 10K, 21K, 42K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 5 كم مناسبة للمبتدئين، والماراثون الكامل من سن 18.",
+      "en": "The 5K suits beginners; the full marathon is 18+."
+    },
+    "description": {
+      "ar": "سباق على جسر الشيخ جابر في الكويت بأربع مسافات. ينطلق 21 و42 كم الساعة 7:15، و5 و10 كم الساعة 7:45. لكل مشارك قميص وميدالية وتوقيت إلكتروني.",
+      "en": "A race on the Sheikh Jaber Causeway with four distances. The 21K and 42K start at 7:15, the 5K and 10K at 7:45. Every entry includes a shirt, a finisher medal and chip timing."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://forward.dsrpt.com.au/events/kuwait-marathon-2027",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "taking-souls-ultra-kuwait-2027",
+    "title": {
+      "ar": "تحدي Taking Souls Ultra في الكويت 2027",
+      "en": "Taking Souls Ultra Kuwait 2027"
+    },
+    "sport": "Ultra running",
+    "category": "running",
+    "country": "Kuwait",
+    "city": "Mishref",
+    "venue": "",
+    "start_date": "2027-03-19",
+    "end_date": "",
+    "start_time": "19:00",
+    "timezone": "Asia/Kuwait",
+    "registration_deadline": "",
+    "price_from": null,
+    "price_to": null,
+    "currency": "",
+    "price_note": "",
+    "registration_url": "",
+    "official_website": "https://forwarddsrpt.com/event-page/taking-souls-ultra",
+    "organizer": "Forward DSRPT",
+    "participation_type": "individual",
+    "event_type": "challenge",
+    "difficulty": "advanced",
+    "beginner_friendly": "no",
+    "minimum_age": null,
+    "distances": "",
+    "duration": {
+      "ar": "حتى يبقى عدّاء واحد",
+      "en": "Until one runner is left"
+    },
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "للعدّائين المتدرّبين على المسافات الطويلة.",
+      "en": "For runners trained for long distances."
+    },
+    "description": {
+      "ar": "لفة 6 كم كل ساعة، على رأس الساعة، حتى يبقى عدّاء واحد. يقول المنظّم إنه أول سباق من هذا النوع في الكويت، وإن التسجيل يُفتح قريبًا.",
+      "en": "A 6 km lap every hour, on the hour, until one runner is left. The organiser calls it the first race of its kind in Kuwait and says registration opens soon."
+    },
+    "registration_status": "soon",
+    "verification_status": "partial",
+    "source_url": "https://forwarddsrpt.com/events",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "the10k-gewan-island-doha-2027",
+    "title": {
+      "ar": "سباق The 10K في جزيرة جيوان بالدوحة 2027",
+      "en": "The 10K Sports Race, Doha 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Qatar",
+    "city": "Doha",
+    "venue": "Gewan Island (The Pearl)",
+    "start_date": "2027-01-02",
+    "end_date": "",
+    "start_time": "",
+    "timezone": "Asia/Qatar",
+    "registration_deadline": "",
+    "price_from": 170,
+    "price_to": null,
+    "currency": "QAR",
+    "price_note": {
+      "ar": "يبدأ الاشتراك من 170 ريالًا",
+      "en": "Entry starts from QAR 170"
+    },
+    "registration_url": "https://the10ksports.com/",
+    "official_website": "https://the10ksports.com/",
+    "organizer": "The 10K Sports Race",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "5K fun run, 10K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 5 كم لكل مستويات اللياقة، ومسافة 10 كم للعدّائين المتدرّبين.",
+      "en": "The 5K is open to all fitness levels; the 10K is for trained runners."
+    },
+    "description": {
+      "ar": "سباق طريق في جزيرة جيوان باللؤلؤة، بمسافتي 5 و10 كم، ومفتوح للجميع في قطر.",
+      "en": "A 5K and 10K road race through Gewan Island at The Pearl, open to everyone in Qatar."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://the10ksports.com/",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "dead-sea-ultra-marathon-2027",
+    "title": {
+      "ar": "ألترا ماراثون البحر الميت 2027",
+      "en": "Dead Sea Ultra Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Jordan",
+    "city": "Dead Sea",
+    "venue": "",
+    "start_date": "2027-04-02",
+    "end_date": "",
+    "start_time": "",
+    "timezone": "Asia/Amman",
+    "registration_deadline": "",
+    "price_from": null,
+    "price_to": null,
+    "currency": "",
+    "price_note": "",
+    "registration_url": "",
+    "official_website": "https://www.runjordan.com/",
+    "organizer": "Run Jordan",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "intermediate",
+    "beginner_friendly": "unknown",
+    "minimum_age": null,
+    "distances": "",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": "",
+    "description": {
+      "ar": "سباق في منطقة البحر الميت، أخفض نقطة على الأرض. الموعد من التقويم الرسمي لرابطة الماراثونات الدولية (AIMS)، وتشمل فئاته نصف ماراثون ومسافة أطول من الماراثون. لم نجد بعد تفاصيل التسجيل لنسخة 2027.",
+      "en": "A race by the Dead Sea, the lowest point on Earth. The date comes from the official calendar of AIMS, the international marathon association, which lists a half marathon and an ultra. We found no 2027 registration details yet."
+    },
+    "registration_status": "unknown",
+    "verification_status": "partial",
+    "source_url": "https://aims-worldrunning.org/races/696.html",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "amman-marathon-2027",
+    "title": {
+      "ar": "ماراثون عمّان الدولي 2027",
+      "en": "Amman International Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Jordan",
+    "city": "Amman",
+    "venue": "",
+    "start_date": "2027-10-01",
+    "end_date": "",
+    "start_time": "",
+    "timezone": "Asia/Amman",
+    "registration_deadline": "",
+    "price_from": null,
+    "price_to": null,
+    "currency": "",
+    "price_note": "",
+    "registration_url": "",
+    "official_website": "https://www.runjordan.com/",
+    "organizer": "Run Jordan",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "intermediate",
+    "beginner_friendly": "unknown",
+    "minimum_age": null,
+    "distances": "",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": "",
+    "description": {
+      "ar": "ماراثون في شوارع العاصمة الأردنية. الموعد من التقويم الرسمي لرابطة الماراثونات الدولية (AIMS)، وتشمل فئاته الماراثون ونصف الماراثون. لم نجد بعد تفاصيل التسجيل لنسخة 2027.",
+      "en": "A marathon through the streets of the Jordanian capital. The date comes from the official calendar of AIMS, the international marathon association, which lists a marathon and a half marathon. We found no 2027 registration details yet."
+    },
+    "registration_status": "unknown",
+    "verification_status": "partial",
+    "source_url": "https://aims-worldrunning.org/races/873.html",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "ironman-70-3-dhofar-2027",
+    "title": {
+      "ar": "أيرونمان 70.3 ظفار 2027",
+      "en": "IRONMAN 70.3 Dhofar 2027"
+    },
+    "sport": "Triathlon",
+    "category": "multisport",
+    "country": "Oman",
+    "city": "Salalah",
+    "venue": "",
+    "start_date": "2027-10-23",
+    "end_date": "",
+    "start_time": "",
+    "timezone": "Asia/Muscat",
+    "registration_deadline": "",
+    "price_from": null,
+    "price_to": null,
+    "currency": "",
+    "price_note": "",
+    "registration_url": "",
+    "official_website": "https://www.ironman.com/races/im703-dhofar",
+    "organizer": "IRONMAN",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "advanced",
+    "beginner_friendly": "no",
+    "minimum_age": null,
+    "distances": "1.9K swim, 90K bike, 21.1K run",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": "",
+    "description": {
+      "ar": "ترايثلون لمسافة نصف أيرونمان في صلالة. أُعلن الموعد، والتسجيل يُفتح قريبًا. للرياضيين المتدرّبين جيدًا.",
+      "en": "A half-distance IRONMAN triathlon in Salalah. The date is announced and registration opens soon. For well-trained athletes."
+    },
+    "registration_status": "soon",
+    "verification_status": "partial",
+    "source_url": "https://www.ironman.com/races/im703-dhofar",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "oman-triathlon-al-mussanah-2027",
+    "title": {
+      "ar": "بطولة عُمان للترايثلون: جولة المصنعة 2027",
+      "en": "Oman Triathlon Championship: Al Mussanah 2027"
+    },
+    "sport": "Triathlon",
+    "category": "multisport",
+    "country": "Oman",
+    "city": "Al Mussanah",
+    "venue": "",
+    "start_date": "2027-01-08",
+    "end_date": "",
+    "start_time": "08:00",
+    "timezone": "Asia/Muscat",
+    "registration_deadline": "2027-01-05",
+    "price_from": 12,
+    "price_to": 45,
+    "currency": "OMR",
+    "price_note": {
+      "ar": "فردي: سبرنت 12 ريالًا، أولمبي 15. الفريق كاملًا: 36 أو 45",
+      "en": "Individual: sprint OMR 12, Olympic OMR 15. Whole team: OMR 36 or 45"
+    },
+    "registration_url": "https://www.premieronline.com/event/al_azaiba_classic_triathlon_8706",
+    "official_website": "https://www.premieronline.com/event/al_azaiba_classic_triathlon_8706",
+    "organizer": "Oman Sports Zone",
+    "participation_type": "both",
+    "event_type": "race",
+    "difficulty": "intermediate",
+    "beginner_friendly": "unknown",
+    "minimum_age": null,
+    "distances": "Sprint triathlon, Olympic triathlon",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": "",
+    "description": {
+      "ar": "الجولة الخامسة والأخيرة من بطولة عُمان للترايثلون، في المصنعة. يمكنك المشاركة بمفردك أو ضمن فريق.",
+      "en": "The fifth and last round of the Oman Triathlon Championship, in Al Mussanah. Enter alone or as a team."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/al_azaiba_classic_triathlon_8706",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "peak-impact-jabal-akhdar-2027",
+    "title": {
+      "ar": "جري Peak Impact الخيري في الجبل الأخضر 2027",
+      "en": "Peak Impact Charity Mountain Run 2027"
+    },
+    "sport": "Trail running",
+    "category": "running",
+    "country": "Oman",
+    "city": "Jabal Al Akhdar",
+    "venue": "",
+    "start_date": "2027-01-15",
+    "end_date": "",
+    "start_time": "08:00",
+    "timezone": "Asia/Muscat",
+    "registration_deadline": "2027-01-10",
+    "price_from": 30,
+    "price_to": 120,
+    "currency": "OMR",
+    "price_note": {
+      "ar": "فردي 120 ريالًا؛ في فريق من 2: 70 للشخص؛ في فريق من 4: 30 للشخص",
+      "en": "Individual OMR 120; team of 2: OMR 70 each; team of 4: OMR 30 each"
+    },
+    "registration_url": "https://www.premieronline.com/event/peak_impact_8983",
+    "official_website": "https://www.premieronline.com/event/peak_impact_8983",
+    "organizer": "Environment Society of Oman",
+    "participation_type": "both",
+    "event_type": "charity",
+    "difficulty": "intermediate",
+    "beginner_friendly": "no",
+    "minimum_age": 18,
+    "distances": "21.1K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": "",
+    "description": {
+      "ar": "جري جبلي خيري في الجبل الأخضر بمناسبة يوم البيئة العُماني. يذهب الدخل إلى برامج جمعية البيئة العُمانية لحماية الطبيعة. يمكن تقسيم المسافة على فريق من شخصين أو أربعة.",
+      "en": "A charity mountain run on Jabal Al Akhdar for Oman Environment Day. The money raised supports the Environment Society of Oman. Teams of two or four can take part too."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/peak_impact_8983",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "umm-al-quwain-half-marathon-2027",
+    "title": {
+      "ar": "نصف ماراثون أم القيوين 2027",
+      "en": "Umm Al Quwain Half Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "United Arab Emirates",
+    "city": "Umm Al Quwain",
+    "venue": "",
+    "start_date": "2027-01-10",
+    "end_date": "",
+    "start_time": "06:00",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-01-07",
+    "price_from": 78.75,
+    "price_to": 204.75,
+    "currency": "AED",
+    "price_note": {
+      "ar": "ميل واحد 78.75 درهم، 5 كم 157.50، 10 كم 183.75، 21 كم 204.75 (شامل الضريبة)",
+      "en": "1 mile AED 78.75, 5K AED 157.50, 10K AED 183.75, 21K AED 204.75 (VAT included)"
+    },
+    "registration_url": "https://www.premieronline.com/event/umm_al_quwain_half_marathon_8506",
+    "official_website": "https://www.premieronline.com/event/umm_al_quwain_half_marathon_8506",
+    "organizer": "Department of Tourism and Archaeology, Umm Al Quwain",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": 5,
+    "distances": "21K, 10K, 5K, 1.6K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "الميل الواحد من سن 5، و5 كم من سن 9، و10 كم من سن 14، و21 كم من سن 18.",
+      "en": "The 1 mile is for ages 5+, the 5K 9+, the 10K 14+ and the 21K 18+."
+    },
+    "description": {
+      "ar": "النسخة الثالثة من السباق، على مسار سريع ومستوٍ ومعتمد من الاتحاد الدولي لألعاب القوى. يناسب كل المستويات، من ميل واحد حتى نصف ماراثون.",
+      "en": "The third edition, on a fast, flat course certified by World Athletics. There is a distance for every level, from one mile to a half marathon."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/umm_al_quwain_half_marathon_8506",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "tristar-half-marathon-dubai-2027",
+    "title": {
+      "ar": "نصف ماراثون تريستار دبي 2027",
+      "en": "Tristar Half Marathon Dubai 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "venue": "Expo City Dubai",
+    "start_date": "2027-01-10",
+    "end_date": "",
+    "start_time": "06:30",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-01-10",
+    "price_from": 20,
+    "price_to": 45,
+    "currency": "AED",
+    "price_note": {
+      "ar": "3 كم بـ 20 درهمًا، وباقي المسافات بـ 45. مجاني لمستخدمي الكراسي المتحركة ومرافقيهم",
+      "en": "3K AED 20; all other distances AED 45. Free for wheelchair users and their companion"
+    },
+    "registration_url": "https://www.premieronline.com/event/tristar_half_marathon_21km_10km_5km_3km_8677",
+    "official_website": "https://www.premieronline.com/event/tristar_half_marathon_21km_10km_5km_3km_8677",
+    "organizer": "Super Sports UAE",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "21.1K, 10K, 5K, 3K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافتا 3 و5 كم مناسبتان للمبتدئين، ومسافة 10 كم من سن 12، و21 كم من سن 18.",
+      "en": "The 3K and 5K suit beginners; the 10K is 12+ and the 21K 18+."
+    },
+    "description": {
+      "ar": "سباق مجتمعي بسعر منخفض في مدينة إكسبو دبي: اجرِ أو امشِ 3 أو 5 أو 10 أو 21 كم. مع ميدالية وقميص وأنشطة للعائلات.",
+      "en": "A low-cost community race at Expo City Dubai: run or walk 3K, 5K, 10K or 21K. With a medal, a shirt and family activities."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/tristar_half_marathon_21km_10km_5km_3km_8677",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "theeb8-abu-dhabi-2027",
+    "title": {
+      "ar": "تحدي THEEB8 للفرق في أبوظبي 2027",
+      "en": "THEEB8 Abu Dhabi 2027"
+    },
+    "sport": "Hybrid fitness",
+    "category": "fitness",
+    "country": "United Arab Emirates",
+    "city": "Abu Dhabi",
+    "venue": "Emirates Palace",
+    "start_date": "2027-01-09",
+    "end_date": "",
+    "start_time": "09:00",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2026-12-30",
+    "price_from": 1050,
+    "price_to": null,
+    "currency": "AED",
+    "price_note": {
+      "ar": "1050 درهمًا للفريق كاملًا (5 أشخاص)",
+      "en": "AED 1,050 for the whole team of five"
+    },
+    "registration_url": "https://www.premieronline.com/event/theeb8_8979",
+    "official_website": "https://www.premieronline.com/event/theeb8_8979",
+    "organizer": "ONEmotion Sporting Events",
+    "participation_type": "team",
+    "event_type": "challenge",
+    "difficulty": "intermediate",
+    "beginner_friendly": "no",
+    "minimum_age": 18,
+    "distances": "",
+    "duration": {
+      "ar": "8 ساعات",
+      "en": "8 hours"
+    },
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "للفرق المتدرّبة على الجري وأجهزة التجديف والتزلج.",
+      "en": "For teams used to running and to rowing and ski machines."
+    },
+    "description": {
+      "ar": "تحدي لياقة هجين لفرق من 5 أشخاص، بينهم امرأتان على الأقل. في كل ساعة، ولمدة 8 ساعات: جري 5 كم ثم أكبر مسافة ممكنة على جهاز التزلج أو التجديف.",
+      "en": "A hybrid fitness challenge for teams of five, at least two of them women. Every hour for 8 hours: a 5K run, then as much distance as possible on the SkiErg or RowErg."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/theeb8_8979",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "rak-tri-113-2027",
+    "title": {
+      "ar": "ترايثلون رأس الخيمة 113 و76 لعام 2027",
+      "en": "RAK Tri 113 + 76 2027"
+    },
+    "sport": "Triathlon",
+    "category": "multisport",
+    "country": "United Arab Emirates",
+    "city": "Ras Al Khaimah",
+    "venue": "",
+    "start_date": "2027-01-16",
+    "end_date": "",
+    "start_time": "07:00",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-01-15",
+    "price_from": 250.01,
+    "price_to": 595,
+    "currency": "AED",
+    "price_note": {
+      "ar": "فردي 595 درهمًا، وفي فريق تتابع 250.01 للشخص",
+      "en": "Individual AED 595; relay AED 250.01 per person"
+    },
+    "registration_url": "https://www.premieronline.com/event/rak_tri_113_76_8726",
+    "official_website": "https://www.premieronline.com/event/rak_tri_113_76_8726",
+    "organizer": "Super Sports UAE",
+    "participation_type": "both",
+    "event_type": "race",
+    "difficulty": "advanced",
+    "beginner_friendly": "no",
+    "minimum_age": 16,
+    "distances": "1.9K swim, 90K bike, 21.1K run / 1.9K swim, 60K bike, 14.1K run",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "للرياضيين المتدرّبين جيدًا. مسافة 113 من سن 18، ومسافة 76 من سن 16.",
+      "en": "For well-trained athletes. The 113 is 18+, the 76 is 16+."
+    },
+    "description": {
+      "ar": "ترايثلون طويل على مسار مستوٍ وسريع في رأس الخيمة، بمسافتين. ويمكن تقسيمه على فريق من شخصين أو ثلاثة.",
+      "en": "A long triathlon on a flat, fast course in Ras Al Khaimah, with two distances. Relay teams of two or three are welcome."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/rak_tri_113_76_8726",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "ras-al-khaimah-triathlon-2027",
+    "title": {
+      "ar": "ترايثلون رأس الخيمة 2027",
+      "en": "Ras Al Khaimah Triathlon 2027"
+    },
+    "sport": "Triathlon",
+    "category": "multisport",
+    "country": "United Arab Emirates",
+    "city": "Ras Al Khaimah",
+    "venue": "",
+    "start_date": "2027-01-17",
+    "end_date": "",
+    "start_time": "07:30",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-01-16",
+    "price_from": 175,
+    "price_to": 249.99,
+    "currency": "AED",
+    "price_note": {
+      "ar": "الكبار 249.99 درهم، وحتى سن 18 أو في فريق تتابع 175 للشخص",
+      "en": "Adults AED 249.99; up to age 18, or in a relay team, AED 175 per person"
+    },
+    "registration_url": "https://www.premieronline.com/event/ras_al_khaimah_triathlon_2026_8729",
+    "official_website": "https://www.premieronline.com/event/ras_al_khaimah_triathlon_2026_8729",
+    "organizer": "Super Sports UAE",
+    "participation_type": "both",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "Olympic triathlon, sprint triathlon, super sprint triathlon, junior triathlon",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "السوبر سبرنت هو الأقصر للكبار، وبداية جيدة لمن يجيد السباحة وركوب الدراجة.",
+      "en": "The super sprint is the shortest adult distance and a good start if you can swim and ride."
+    },
+    "description": {
+      "ar": "النسخة الثامنة من ترايثلون رأس الخيمة على مسار مستوٍ وطرق خالية من السيارات. مسافات لكل المستويات، منها سباق للأطفال وفرق تتابع.",
+      "en": "The 8th edition of this triathlon, on a flat course with traffic-free roads. Distances for every level, including a kids race and relay teams."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/ras_al_khaimah_triathlon_2026_8729",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "oceanman-dubai-2027",
+    "title": {
+      "ar": "أوشن مان دبي للسباحة 2027",
+      "en": "OCEANMAN Dubai 2027"
+    },
+    "sport": "Open-water swimming",
+    "category": "swimming",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "venue": "Al Mamzar Beach Park",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-24",
+    "start_time": "08:00",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-01-23",
+    "price_from": 176,
+    "price_to": 728,
+    "currency": "AED",
+    "price_note": {
+      "ar": "500 م للأطفال 220.50 درهم، 2 كم 309، 5 كم 375، 10 كم 485. سباق الفرق 176 للشخص",
+      "en": "Kids 500 m AED 220.50, 2K AED 309, 5K AED 375, 10K AED 485. Team race AED 176 per person"
+    },
+    "registration_url": "https://www.premieronline.com/event/oceanman_8745",
+    "official_website": "https://www.premieronline.com/event/oceanman_8745",
+    "organizer": "Super Sports UAE",
+    "participation_type": "both",
+    "event_type": "race",
+    "difficulty": "amateur",
+    "beginner_friendly": "yes",
+    "minimum_age": 7,
+    "distances": "10K, 5K, 2K, 500 m",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 2 كم من سن 10، و5 كم من سن 15، و10 كم من سن 16. تحتاج إلى سباحة المسافة براحة في المسبح أولًا.",
+      "en": "The 2K is 10+, the 5K 15+ and the 10K 16+. Be comfortable swimming the distance in a pool first."
+    },
+    "description": {
+      "ar": "سباحة في المياه المفتوحة على شاطئ الممزر على مدار يومين: 2 كم والأطفال يوم 23 يناير، و5 و10 كم يوم 24 يناير. ترحّب بمن يسبح في البحر لأول مرة.",
+      "en": "Two days of open-water swimming at Al Mamzar: the 2K and kids race on 23 January, the 5K and 10K on 24 January. First-time open-water swimmers are welcome."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/oceanman_8745",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "masfout-trail-run-2027",
+    "title": {
+      "ar": "سباق مصفوت الجبلي 2027",
+      "en": "Masfout Trail Run 2027"
+    },
+    "sport": "Trail running",
+    "category": "running",
+    "country": "United Arab Emirates",
+    "city": "Masfout",
+    "venue": "",
+    "start_date": "2027-01-24",
+    "end_date": "",
+    "start_time": "07:00",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-01-22",
+    "price_from": 150,
+    "price_to": 299,
+    "currency": "AED",
+    "price_note": "",
+    "registration_url": "https://www.premieronline.com/event/masfout_trail_run_2027_8532",
+    "official_website": "https://www.premieronline.com/event/masfout_trail_run_2027_8532",
+    "organizer": "Endurance Sports Services",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "intermediate",
+    "beginner_friendly": "no",
+    "minimum_age": null,
+    "distances": "24K, 10K",
+    "duration": "",
+    "equipment": {
+      "ar": "حذاء جري جبلي بثبات جيد، وحقيبة ماء، ووجبات خفيفة للطاقة",
+      "en": "Trail shoes with strong grip, a hydration pack and energy snacks"
+    },
+    "fitness_requirements": "",
+    "description": {
+      "ar": "جري في جبال مصفوت بعجمان: صعود حاد وممرات صخرية ومجاري مياه، بمسافتي 10 و24 كم.",
+      "en": "A run through the Masfout highlands in Ajman: steep climbs, rocky trails and water crossings, over 10K or 24K."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/masfout_trail_run_2027_8532",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "run-for-your-life-dubai-2027",
+    "title": {
+      "ar": "سباق Run for Your Life دبي 2027",
+      "en": "Run for Your Life Dubai 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "venue": "ISD Sports City",
+    "start_date": "2027-02-07",
+    "end_date": "",
+    "start_time": "06:00",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-02-06",
+    "price_from": 0,
+    "price_to": 36.23,
+    "currency": "AED",
+    "price_note": {
+      "ar": "الأطفال من 6 إلى 13 سنة (1 كم) مجانًا، والباقي 36.23 درهم حاليًا (سعر مبكر)",
+      "en": "Kids aged 6–13 (1K) free; others AED 36.23 for now (early bird)"
+    },
+    "registration_url": "https://www.premieronline.com/event/run_for_your_life_2027_powered_by_kcal_8962",
+    "official_website": "https://www.premieronline.com/event/run_for_your_life_2027_powered_by_kcal_8962",
+    "organizer": "Kcal",
+    "participation_type": "individual",
+    "event_type": "festival",
+    "difficulty": "complete_beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": 6,
+    "distances": "5K, 1K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مناسب لمن يبدأ الجري الآن.",
+      "en": "Suitable if you are just starting to run."
+    },
+    "description": {
+      "ar": "صباح رياضي للعائلات على مضمار جري: 1 كم أو 5 كم، ثم زومبا وتحديات خفيفة. لكل من يُكمل ميدالية وقميص.",
+      "en": "A family morning on a running track: 1K or 5K, then Zumba and light challenges. Every finisher gets a medal and a T-shirt."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/run_for_your_life_2027_powered_by_kcal_8962",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "step-of-life-dubai-2027",
+    "title": {
+      "ar": "ماراثون خطوة حياة دبي 2027",
+      "en": "Step of Life Marathon Dubai 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "venue": "Al Mamzar Beach",
+    "start_date": "2027-02-27",
+    "end_date": "",
+    "start_time": "16:30",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-02-25",
+    "price_from": 0,
+    "price_to": 0,
+    "currency": "AED",
+    "price_note": {
+      "ar": "مجاني",
+      "en": "Free"
+    },
+    "registration_url": "https://www.hopasports.com/en/event/step-of-life-marathon/register",
+    "official_website": "https://www.hopasports.com/en/event/step-of-life-marathon",
+    "organizer": "Islamic Affairs and Charitable Activities Department, Dubai",
+    "participation_type": "individual",
+    "event_type": "festival",
+    "difficulty": "complete_beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "5K, 3K, 1.5K, 1K kids run, 500 m",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مناسب للمبتدئين والعائلات.",
+      "en": "Suitable for beginners and families."
+    },
+    "description": {
+      "ar": "يوم جري مجاني على شاطئ الممزر، ورغم اسمه فأطول مسافة فيه 5 كم. وفيه 1 كم للأطفال و500 متر لأصحاب الهمم.",
+      "en": "A free running day at Al Mamzar Beach. Despite the name, the longest distance is 5K. There is a 1K for kids and a 500 m for people of determination."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.hopasports.com/en/event/step-of-life-marathon",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "khorfakkan-triathlon-march-2027",
+    "title": {
+      "ar": "ترايثلون أوشيانيك خورفكان، مارس 2027",
+      "en": "Oceanic Khorfakkan Triathlon, March 2027"
+    },
+    "sport": "Triathlon",
+    "category": "multisport",
+    "country": "United Arab Emirates",
+    "city": "Khorfakkan",
+    "venue": "",
+    "start_date": "2027-03-14",
+    "end_date": "",
+    "start_time": "06:30",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-03-12",
+    "price_from": 160,
+    "price_to": 295,
+    "currency": "AED",
+    "price_note": {
+      "ar": "سعر مبكر حاليًا: الكبار 260 درهمًا، ومن 13 إلى 15 سنة 190",
+      "en": "Early bird for now: adults AED 260, ages 13–15 AED 190"
+    },
+    "registration_url": "https://www.premieronline.com/event/oceanic_khorfakkan_triathlon_series_race_2_of_2_8732",
+    "official_website": "https://www.premieronline.com/event/oceanic_khorfakkan_triathlon_series_race_2_of_2_8732",
+    "organizer": "Endurance Sports Services",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "Olympic triathlon, sprint triathlon, super sprint triathlon, junior triathlon",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "السوبر سبرنت مناسب كبداية: سباحة 375 م، ودراجة 16.4 كم، وجري 2.5 كم.",
+      "en": "The super sprint is a good start: 375 m swim, 16.4 km bike, 2.5 km run."
+    },
+    "description": {
+      "ar": "سباحة في بحر خورفكان الهادئ، ثم دراجات في المدينة، ثم جري على الكورنيش. مسافات من المبتدئين حتى المتقدّمين.",
+      "en": "A swim in the calm sea at Khorfakkan, a bike ride through the city and a run on the corniche. Distances from beginner to advanced."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/oceanic_khorfakkan_triathlon_series_race_2_of_2_8732",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "arena-open-water-swim-dubai-march-2027",
+    "title": {
+      "ar": "سباحة ARENA في المياه المفتوحة، دبي مارس 2027",
+      "en": "ARENA Open Water Swim Dubai, March 2027"
+    },
+    "sport": "Open-water swimming",
+    "category": "swimming",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "venue": "Al Mamzar Beach Park",
+    "start_date": "2027-03-20",
+    "end_date": "",
+    "start_time": "08:00",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-03-20",
+    "price_from": 75,
+    "price_to": 75,
+    "currency": "AED",
+    "price_note": {
+      "ar": "75 درهمًا حاليًا (سعر مبكر)",
+      "en": "AED 75 for now (early bird)"
+    },
+    "registration_url": "https://www.premieronline.com/event/arena_open_water_swim_race_2_8725",
+    "official_website": "https://www.premieronline.com/event/arena_open_water_swim_race_2_8725",
+    "organizer": "Super Sports UAE",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": 5,
+    "distances": "5K, 2.5K, 1.6K, 800 m, 400 m, 200 m",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 400 م بداية جيدة للكبار. ومسافة 200 م للأطفال والناشئين.",
+      "en": "The 400 m is a good start for adults. The 200 m is for juniors."
+    },
+    "description": {
+      "ar": "سباحة في مياه الممزر الهادئة من 200 م حتى 5 كم، مع منقذين في الماء. باشتراك واحد يمكنك دخول أكثر من سباق من المسافات القصيرة.",
+      "en": "Swims in the calm water of Al Mamzar from 200 m to 5 km, with lifeguards on the water. One entry lets you swim several of the shorter races."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/arena_open_water_swim_race_2_8725",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "dubai-investments-green-run-2027",
+    "title": {
+      "ar": "الجري الأخضر لدبي للاستثمار 2027",
+      "en": "Dubai Investments Green Run 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "venue": "Dubai Investments Park",
+    "start_date": "2027-03-21",
+    "end_date": "",
+    "start_time": "06:00",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-03-17",
+    "price_from": 30,
+    "price_to": 80,
+    "currency": "AED",
+    "price_note": {
+      "ar": "3 كم: 55 درهمًا للكبار و30 للناشئين. 5 كم: 80 و50. تُضاف رسوم خدمة 5%",
+      "en": "3K: adults AED 55, youth AED 30. 5K: AED 80 and AED 50. A 5% service fee is added"
+    },
+    "registration_url": "https://www.hopasports.com/en/event/dubai-investments-green-run-2027-3km-and-5km/register",
+    "official_website": "https://www.hopasports.com/en/event/dubai-investments-green-run-2027-3km-and-5km",
+    "organizer": "Dubai Investments",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "complete_beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "5K, 3K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مناسب لكل الأعمار والقدرات، ويمكنك مشي 3 كم.",
+      "en": "For all ages and abilities; you can walk the 3K."
+    },
+    "description": {
+      "ar": "جري مجتمعي يدعو إلى حماية البيئة: 3 كم جريًا أو مشيًا، و5 كم جريًا، مع أنشطة للعائلات.",
+      "en": "A community run for the environment: a 3K walk or run and a 5K run, with family activities."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.hopasports.com/en/event/dubai-investments-green-run-2027-3km-and-5km",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "palm-jumeirah-half-marathon-2027",
+    "title": {
+      "ar": "نصف ماراثون نخلة جميرا 2027",
+      "en": "Palm Jumeirah Half Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "venue": "Palm Jumeirah Crescent",
+    "start_date": "2027-03-21",
+    "end_date": "",
+    "start_time": "06:00",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-03-18",
+    "price_from": 89.25,
+    "price_to": 240.45,
+    "currency": "AED",
+    "price_note": {
+      "ar": "سعر مبكر حاليًا: 1 كم بـ 89.25 درهم، 10 كم بـ 187.95، 21 كم بـ 240.45",
+      "en": "Early bird for now: 1K AED 89.25, 10K AED 187.95, 21K AED 240.45"
+    },
+    "registration_url": "https://www.premieronline.com/event/palm_jumeirah_half_marathon_8906",
+    "official_website": "https://www.premieronline.com/event/palm_jumeirah_half_marathon_8906",
+    "organizer": "5 Events Managements",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "amateur",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "21K, 10K, 1K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 10 كم من سن 15، و21 كم من سن 18. و1 كم للأطفال من 3 إلى 14 سنة ولأصحاب الهمم.",
+      "en": "The 10K is 15+ and the 21K 18+. The 1K is for kids aged 3–14 and people of determination."
+    },
+    "description": {
+      "ar": "النسخة الأولى من سباق على هلال نخلة جميرا في دبي. يُخصَّص جزء من كل اشتراك مدفوع لزراعة الأشجار في الإمارات.",
+      "en": "The first edition of a race along the Crescent of Palm Jumeirah. Part of every paid entry goes to planting trees in the UAE."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/palm_jumeirah_half_marathon_8906",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "expo-city-dubai-half-marathon-2027",
+    "title": {
+      "ar": "نصف ماراثون مدينة إكسبو دبي 2027",
+      "en": "Expo City Dubai Half Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "venue": "Expo City Dubai",
+    "start_date": "2027-03-28",
+    "end_date": "",
+    "start_time": "06:00",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-03-26",
+    "price_from": 158,
+    "price_to": 236,
+    "currency": "AED",
+    "price_note": {
+      "ar": "5 كم بـ 158 درهمًا، 10 كم بـ 184، 16 كم بـ 210، 21 كم بـ 236",
+      "en": "5K AED 158, 10K AED 184, 16K AED 210, 21K AED 236"
+    },
+    "registration_url": "",
+    "official_website": "https://www.hopasports.com/en/event/expo-city-dubai-half-marathon-2027",
+    "organizer": "Promoseven Sports Marketing",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "21K, 16K, 10K, 5K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 5 كم مناسبة للمبتدئين والعائلات.",
+      "en": "The 5K suits beginners and families."
+    },
+    "description": {
+      "ar": "النسخة الرابعة من السباق في مدينة إكسبو دبي. يُفتح التسجيل يوم 1 فبراير 2027.",
+      "en": "The 4th edition of this race at Expo City Dubai. Registration opens on 1 February 2027."
+    },
+    "registration_status": "soon",
+    "verification_status": "partial",
+    "source_url": "https://www.hopasports.com/en/event/expo-city-dubai-half-marathon-2027",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "sharjah-triathlon-2027",
+    "title": {
+      "ar": "ترايثلون الشارقة 2027",
+      "en": "Sharjah Triathlon 2027"
+    },
+    "sport": "Triathlon",
+    "category": "multisport",
+    "country": "United Arab Emirates",
+    "city": "Sharjah",
+    "venue": "New Sharjah Corniche",
+    "start_date": "2027-04-04",
+    "end_date": "",
+    "start_time": "06:15",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-04-03",
+    "price_from": 150,
+    "price_to": 210,
+    "currency": "AED",
+    "price_note": {
+      "ar": "الكبار 210 دراهم، والأطفال حتى 12 سنة 150، وفي فريق 180 للشخص",
+      "en": "Adults AED 210, children up to 12 AED 150, team entry AED 180 per person"
+    },
+    "registration_url": "https://www.premieronline.com/event/sharjah_triathlon_8921",
+    "official_website": "https://www.premieronline.com/event/sharjah_triathlon_8921",
+    "organizer": "Endurance Sports Services",
+    "participation_type": "both",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "Olympic triathlon, sprint triathlon, super sprint triathlon, junior triathlon",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "السوبر سبرنت هو الأقصر للكبار، ومناسب لأول ترايثلون.",
+      "en": "The super sprint is the shortest adult distance and suits a first triathlon."
+    },
+    "description": {
+      "ar": "النسخة الخامسة من ترايثلون الشارقة في موقعه الجديد على الكورنيش، بمسار مستوٍ وطرق خالية من السيارات. يرحّب بمن يجرّب الترايثلون لأول مرة.",
+      "en": "The 5th Sharjah Triathlon, at its new home on the corniche, with a flat course and traffic-free cycling. First-timers are welcome."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/sharjah_triathlon_8921",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "event_id": "jais-ride-2027",
+    "title": {
+      "ar": "جولة جيس للدراجات 2027",
+      "en": "Jais Ride 2027"
+    },
+    "sport": "Road cycling",
+    "category": "cycling",
+    "country": "United Arab Emirates",
+    "city": "Ras Al Khaimah",
+    "venue": "Jebel Jais",
+    "start_date": "2027-04-10",
+    "end_date": "",
+    "start_time": "06:00",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-04-09",
+    "price_from": 150,
+    "price_to": 150,
+    "currency": "AED",
+    "price_note": "",
+    "registration_url": "https://www.premieronline.com/event/jais_ride_2026_8356",
+    "official_website": "https://www.premieronline.com/event/jais_ride_2026_8356",
+    "organizer": "Super Sports UAE",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "intermediate",
+    "beginner_friendly": "no",
+    "minimum_age": 14,
+    "distances": "",
+    "duration": "",
+    "equipment": {
+      "ar": "دراجة طريق وخوذة",
+      "en": "Road bike and helmet"
+    },
+    "fitness_requirements": {
+      "ar": "للدرّاجين من المستوى المتوسط إلى المتقدّم، من سن 14.",
+      "en": "For intermediate to advanced cyclists aged 14 and over."
+    },
+    "description": {
+      "ar": "سباق صعود بالدراجات على جبل جيس في رأس الخيمة، يبدأ من أسفل الجبل، وفيه جوائز خاصة لمراحل السرعة والصعود.",
+      "en": "A cycling climb up Jebel Jais in Ras Al Khaimah, starting at the foot of the mountain, with special awards for the sprint and climbing stages."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/jais_ride_2026_8356",
+    "last_verified": "2026-12-26"
+  },
+  {
+    "venue": "The Venue, next to Kingdom Arena",
+    "end_date": "",
+    "timezone": "Asia/Riyadh",
+    "registration_deadline": "2027-01-31",
+    "price_from": 65,
+    "price_to": 156,
+    "currency": "SAR",
+    "price_note": {
+      "ar": "5 كم بـ 65 ريالًا، 10 كم بـ 89، 21 كم بـ 125، 42 كم بـ 156 (شامل الضريبة)",
+      "en": "5K SAR 65, 10K SAR 89, 21K SAR 125, 42K SAR 156 (VAT included)"
+    },
+    "official_website": "https://sportsforall.com.sa/riyadh-marathon-2027",
+    "organizer": "Saudi Sports for All Federation",
+    "minimum_age": null,
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 5 كم للعائلة لكل الأعمار، ومسافة 10 كم من سن 17، ونصف الماراثون من سن 18، والماراثون الكامل من سن 20.",
+      "en": "The 5K family fun run is for all ages; the 10K is 17+, the half 18+ and the full marathon 20+."
+    },
+    "last_verified": "2026-12-26",
+    "event_id": "riyadh-marathon-2027",
+    "title": {
+      "ar": "ماراثون الرياض 2027",
+      "en": "Riyadh Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Saudi Arabia",
+    "city": "Riyadh",
+    "start_date": "2027-02-06",
+    "registration_url": "https://in.sportsforall-register.com/riyadh-marathon-20271794584940663",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "distances": "5K family fun run, 10K, 21K, 42K",
+    "description": {
+      "ar": "يوم السباق السبت 6 فبراير 2027، ضمن مهرجان من 5 أيام (من 2 إلى 6 فبراير). التسجيل مفتوح حتى 31 يناير أو حتى اكتمال العدد.",
+      "en": "Race day is Saturday 6 February 2027, within a five-day festival from 2 to 6 February. Registration is open until 31 January, or until it is full."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://in.sportsforall-register.com/riyadh-marathon-20271794584940663",
+    "start_time": "06:00"
+  },
+  {
+    "venue": "Al Khuwair Square",
+    "end_date": "2027-01-30",
+    "start_time": "",
+    "timezone": "Asia/Muscat",
+    "registration_deadline": "",
+    "price_from": 23.4,
+    "price_to": 109.25,
+    "currency": "USD",
+    "price_note": {
+      "ar": "42 كم بـ 109.25 دولار، 21 كم بـ 91.05، 10 كم بـ 80.65، 5 كم بـ 42.90، الجري الترفيهي 33.80، الأطفال 23.40",
+      "en": "42K USD 109.25, 21K 91.05, 10K 80.65, 5K 42.90, fun run 33.80, kids 23.40"
+    },
+    "official_website": "https://muscatmarathon.om/",
+    "organizer": "SABCO",
+    "minimum_age": null,
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 5 كم (ساعة كحد أقصى) والجري الترفيهي مناسبان للمبتدئين، والماراثون من سن 17 وحدّه الأقصى 6 ساعات.",
+      "en": "The 5K (1-hour cut-off) and fun run suit beginners; the marathon is 17+ with a 6-hour cut-off."
+    },
+    "last_verified": "2026-12-26",
+    "event_id": "muscat-marathon-2027",
+    "title": {
+      "ar": "ماراثون مسقط 2027",
+      "en": "Experience Oman Muscat Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Oman",
+    "city": "Muscat",
+    "start_date": "2027-01-29",
+    "registration_url": "https://in.njuko.com/experience-oman-muscat-marathon-2027",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "distances": "Marathon 42.2K, half 21.1K, 10K, 5K, open fun run, kids run",
+    "description": {
+      "ar": "يومان من الجري في مسقط من ميدان الخوير: ماراثون ونصف ماراثون و10 و5 كم، مع جري ترفيهي مفتوح للجميع وجري للأطفال.",
+      "en": "Two days of running in Muscat from Al Khuwair Square: marathon, half, 10K and 5K, plus an open fun run and kids runs."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://in.njuko.com/experience-oman-muscat-marathon-2027"
+  },
+  {
+    "venue": "Lusail Boulevard",
+    "end_date": "",
+    "start_time": "06:15",
+    "timezone": "Asia/Qatar",
+    "registration_deadline": "",
+    "price_from": 50,
+    "price_to": 150,
+    "currency": "QAR",
+    "price_note": {
+      "ar": "1 كم للأطفال بـ 50 ريالًا، 5 كم بـ 100، 10 كم بـ 125، 21 كم بـ 150",
+      "en": "Kids 1K QAR 50, 5K QAR 100, 10K QAR 125, 21K QAR 150"
+    },
+    "official_website": "https://suffix.events/en/events/details/916",
+    "organizer": "Qatar Olympic Committee",
+    "minimum_age": 6,
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 5 كم مناسبة للمبتدئين، ومسافة 21 كم تحتاج إلى أشهر من التدريب المنتظم. الأطفال من سن 6 إلى 14 يجرون 1 كم.",
+      "en": "The 5K suits beginners; the 21K needs a few months of regular training. Kids aged 6–14 run 1K."
+    },
+    "last_verified": "2026-12-26",
+    "event_id": "qoc-half-marathon-2027",
+    "title": {
+      "ar": "نصف ماراثون اللجنة الأولمبية القطرية 2027",
+      "en": "QOC Half Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Qatar",
+    "city": "Lusail",
+    "start_date": "2027-01-29",
+    "registration_url": "https://suffix.events/en/events/details/916",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "distances": "21K, 10K, 5K; kids 1K (ages 6-14) and 5K (ages 15-17)",
+    "description": {
+      "ar": "النسخة الثالثة من السباق في درب لوسيل بقطر: 21 و10 و5 كم للكبار، و1 كم للأطفال. التسجيل مفتوح على صفحة السباق.",
+      "en": "The third edition of this run on Lusail Boulevard, Qatar, with 21K, 10K and 5K for adults and a 1K for kids. Registration is open on the race page."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://suffix.events/en/events/details/916"
+  }
+]

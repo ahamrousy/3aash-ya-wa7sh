@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:qoc-half-marathon-2027@3aashsports.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:QOC Half Marathon 2027 | نصف ماراثون اللجنة ال
+ أولمبية القطرية 2027
+LOCATION:Lusail Boulevard\, Lusail\, Qatar
+URL:https://3aashsports.com/events/qoc-half-marathon-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://suffix.events/en
+ /events/details/916
+END:VEVENT
+END:VCALENDAR

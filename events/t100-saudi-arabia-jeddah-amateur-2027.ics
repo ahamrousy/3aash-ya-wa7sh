@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:t100-saudi-arabia-jeddah-amateur-2027@3aashsports.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270418
+SUMMARY:T100 Saudi Arabia Amateur Races\, Jeddah 2027 | ترايثلون 
+ T100 السعودية – سباقات الهواة في جدة 2027
+LOCATION:Jeddah\, Saudi Arabia
+URL:https://3aashsports.com/events/t100-saudi-arabia-jeddah-amateur-2027-
+ en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.t100triathlo
+ n.com/saudi-arabia/participate/
+END:VEVENT
+END:VCALENDAR

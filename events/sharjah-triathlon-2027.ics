@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sharjah-triathlon-2027@3aashsports.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:Sharjah Triathlon 2027 | ترايثلون الشارقة 2027
+LOCATION:New Sharjah Corniche\, Sharjah\, United Arab Emirates
+URL:https://3aashsports.com/events/sharjah-triathlon-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/sharjah_triathlon_8921
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:riyadh-marathon-2027@3aashsports.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Riyadh Marathon 2027 | ماراثون الرياض 2027
+LOCATION:The Venue\, next to Kingdom Arena\, Riyadh\, Saudi Arabia
+URL:https://3aashsports.com/events/riyadh-marathon-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://sportsforall.com
+ .sa/riyadh-marathon-2027
+END:VEVENT
+END:VCALENDAR

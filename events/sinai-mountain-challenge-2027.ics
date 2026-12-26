@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sinai-mountain-challenge-2027@3aashsports.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270502
+SUMMARY:Sinai Mountain Challenge 2027 | تحدي جبال سيناء 2027
+LOCATION:Saint Catherine\, Egypt
+URL:https://3aashsports.com/events/sinai-mountain-challenge-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://ultraibex.com/ou
+ r-races/
+END:VEVENT
+END:VCALENDAR

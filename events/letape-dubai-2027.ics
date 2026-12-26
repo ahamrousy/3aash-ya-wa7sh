@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:letape-dubai-2027@3aashsports.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270322
+SUMMARY:L’Étape Dubai by Tour de France 2027 | ليتاب دبي — 
+ تور دو فرانس 2027
+LOCATION:Dubai Design District (d3)\, Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/letape-dubai-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://dubai.letapeseri
+ es.com/
+END:VEVENT
+END:VCALENDAR

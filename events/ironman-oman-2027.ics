@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ironman-oman-2027@3aashsports.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:IRONMAN Oman 2027 (full distance) | أيرونمان عُمان 2
+ 027 (المسافة الكاملة)
+LOCATION:Muscat\, Oman
+URL:https://3aashsports.com/events/ironman-oman-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.ironman.com/
+ races/im-oman
+END:VEVENT
+END:VCALENDAR

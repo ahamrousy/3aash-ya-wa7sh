@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:roody-50x-2027@3aashsports.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:Roody 50X 2027 | سباق رودي 50X في وادي دجلة 202
+ 7
+LOCATION:Wadi Degla Protectorate\, Cairo\, Egypt
+URL:https://3aashsports.com/events/roody-50x-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://ultraibex.com/ou
+ r-races/
+END:VEVENT
+END:VCALENDAR

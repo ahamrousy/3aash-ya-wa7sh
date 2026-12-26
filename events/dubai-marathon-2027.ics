@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dubai-marathon-2027@3aashsports.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:26th Dubai Marathon | ماراثون دبي الـ 26
+LOCATION:Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/dubai-marathon-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.dubaimaratho
+ n.org/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:run-for-your-life-dubai-2027@3aashsports.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Run for Your Life Dubai 2027 | سباق Run for Your Life دبي 
+ 2027
+LOCATION:ISD Sports City\, Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/run-for-your-life-dubai-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/run_for_your_life_2027_powered_by_kcal_8962
+END:VEVENT
+END:VCALENDAR

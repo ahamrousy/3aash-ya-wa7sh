@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oman-desert-marathon-2027@3aashsports.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Oman Desert Marathon 2027 | ماراثون عُمان الصحر
+ اوي 2027
+LOCATION:Al Wasil Fort\, Bidiyah\, Oman
+URL:https://3aashsports.com/events/oman-desert-marathon-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://omandesertmarath
+ on.com/
+END:VEVENT
+END:VCALENDAR

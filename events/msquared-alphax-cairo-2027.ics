@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:msquared-alphax-cairo-2027@3aashsports.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:M squared | AlphaX Cairo 2027 | إم سكوير ألفا إكس 
+ القاهرة 2027
+LOCATION:Cairo International Convention Centre\, Nasr City\, Cairo\, Egyp
+ t
+URL:https://3aashsports.com/events/msquared-alphax-cairo-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://competitioncorne
+ r.net/events/23058
+END:VEVENT
+END:VCALENDAR

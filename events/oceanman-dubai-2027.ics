@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oceanman-dubai-2027@3aashsports.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:OCEANMAN Dubai 2027 | أوشن مان دبي للسباحة 2027
+LOCATION:Al Mamzar Beach Park\, Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/oceanman-dubai-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/oceanman_8745
+END:VEVENT
+END:VCALENDAR

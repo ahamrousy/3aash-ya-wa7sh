@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:challenge-sir-bani-yas-2027@3aashsports.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:Challenge Al Mugheirah 2027 (formerly Sir Bani Yas) | تحدي ا
+ لمغيرة للترايثلون 2027 (صير بني ياس سابقً
+ ا)
+LOCATION:Al Mugheirah Bay\, Al Dhafra\, Al Mugheirah\, United Arab Emirat
+ es
+URL:https://3aashsports.com/events/challenge-sir-bani-yas-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.challenge-al
+ mugheirah.com/en
+END:VEVENT
+END:VCALENDAR

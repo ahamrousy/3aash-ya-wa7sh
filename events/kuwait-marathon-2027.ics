@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kuwait-marathon-2027@3aashsports.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Kuwait Marathon 2027 | ماراثون الكويت 2027
+LOCATION:Sheikh Jaber Al-Ahmad Al-Sabah Causeway\, Kuwait City\, Kuwait
+URL:https://3aashsports.com/events/kuwait-marathon-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://forwarddsrpt.com
+ /event-page/kuwait-marathon-2027
+END:VEVENT
+END:VCALENDAR

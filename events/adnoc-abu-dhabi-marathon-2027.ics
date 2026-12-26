@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:adnoc-abu-dhabi-marathon-2027@3aashsports.com
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:ADNOC Abu Dhabi Marathon 2027 | ماراثون أبوظبي — 
+ أدنوك 2027
+LOCATION:Corniche\, Abu Dhabi\, United Arab Emirates
+URL:https://3aashsports.com/events/adnoc-abu-dhabi-marathon-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.adnocabudhab
+ imarathon.com/
+END:VEVENT
+END:VCALENDAR

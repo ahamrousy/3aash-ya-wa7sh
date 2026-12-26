@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:umm-al-quwain-half-marathon-2027@3aashsports.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Umm Al Quwain Half Marathon 2027 | نصف ماراثون أم ا
+ لقيوين 2027
+LOCATION:Umm Al Quwain\, United Arab Emirates
+URL:https://3aashsports.com/events/umm-al-quwain-half-marathon-2027-en.ht
+ ml
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/umm_al_quwain_half_marathon_8506
+END:VEVENT
+END:VCALENDAR

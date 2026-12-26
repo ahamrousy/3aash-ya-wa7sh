@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ironman-70-3-muscat-2027@3aashsports.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:IRONMAN 70.3 Muscat 2027 | أيرونمان 70.3 مسقط 2027
+LOCATION:Muscat\, Oman
+URL:https://3aashsports.com/events/ironman-70-3-muscat-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.ironman.com/
+ races/im703-oman
+END:VEVENT
+END:VCALENDAR

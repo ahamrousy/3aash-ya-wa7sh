@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ultra-x-jordan-2027@3aashsports.com
+DTSTAMP:20261128T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271009
+SUMMARY:Ultra X Jordan 2027 – Wadi Rum | ألترا إكس الأردن
+  2027 – وادي رم
+LOCATION:Wadi Rum desert\, Wadi Rum\, Jordan
+URL:https://3aashsports.com/events/ultra-x-jordan-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://ultra-x.co/jorda
+ n/
+END:VEVENT
+END:VCALENDAR

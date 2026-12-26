@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:burj2burj-half-marathon-2027@3aashsports.com
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Burj2Burj Half Marathon 2027 | نصف ماراثون برج 2 ب
+ رج 2027
+LOCATION:Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/burj2burj-half-marathon-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.burj2burj.co
+ m/
+END:VEVENT
+END:VCALENDAR

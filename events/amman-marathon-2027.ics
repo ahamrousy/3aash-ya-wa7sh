@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:amman-marathon-2027@3aashsports.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Amman International Marathon 2027 | ماراثون عمّان ا
+ لدولي 2027
+LOCATION:Amman\, Jordan
+URL:https://3aashsports.com/events/amman-marathon-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.runjordan.co
+ m/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:step-of-life-dubai-2027@3aashsports.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Step of Life Marathon Dubai 2027 | ماراثون خطوة حيا
+ ة دبي 2027
+LOCATION:Al Mamzar Beach\, Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/step-of-life-dubai-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.hopasports.c
+ om/en/event/step-of-life-marathon
+END:VEVENT
+END:VCALENDAR

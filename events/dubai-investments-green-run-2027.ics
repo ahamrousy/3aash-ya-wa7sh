@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dubai-investments-green-run-2027@3aashsports.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Dubai Investments Green Run 2027 | الجري الأخضر لدب
+ ي للاستثمار 2027
+LOCATION:Dubai Investments Park\, Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/dubai-investments-green-run-2027-en.ht
+ ml
+DESCRIPTION:Confirm the date with the organiser: https://www.hopasports.c
+ om/en/event/dubai-investments-green-run-2027-3km-and-5km
+END:VEVENT
+END:VCALENDAR

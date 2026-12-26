@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:taking-souls-ultra-kuwait-2027@3aashsports.com
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Taking Souls Ultra Kuwait 2027 | تحدي Taking Souls Ultra في
+  الكويت 2027
+LOCATION:Mishref\, Kuwait
+URL:https://3aashsports.com/events/taking-souls-ultra-kuwait-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://forwarddsrpt.com
+ /event-page/taking-souls-ultra
+END:VEVENT
+END:VCALENDAR
