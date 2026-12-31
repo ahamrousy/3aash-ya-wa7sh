@@ -99,6 +99,76 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/about.html"/>
   </url>
   <url>
+    <loc>https://3aashsports.com/questions.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/questions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/questions-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/questions.html"/>
+  </url>
+  <url>
+    <loc>https://3aashsports.com/questions-en.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/questions.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/questions-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/questions.html"/>
+  </url>
+  <url>
+    <loc>https://3aashsports.com/groups/running.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/groups/running.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/groups/running-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/groups/running.html"/>
+  </url>
+  <url>
+    <loc>https://3aashsports.com/groups/running-en.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/groups/running.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/groups/running-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/groups/running.html"/>
+  </url>
+  <url>
+    <loc>https://3aashsports.com/groups/cycling.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/groups/cycling.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/groups/cycling-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/groups/cycling.html"/>
+  </url>
+  <url>
+    <loc>https://3aashsports.com/groups/cycling-en.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/groups/cycling.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/groups/cycling-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/groups/cycling.html"/>
+  </url>
+  <url>
+    <loc>https://3aashsports.com/groups/swimming.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/groups/swimming.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/groups/swimming-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/groups/swimming.html"/>
+  </url>
+  <url>
+    <loc>https://3aashsports.com/groups/swimming-en.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/groups/swimming.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/groups/swimming-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/groups/swimming.html"/>
+  </url>
+  <url>
+    <loc>https://3aashsports.com/groups/triathlon.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/groups/triathlon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/groups/triathlon-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/groups/triathlon.html"/>
+  </url>
+  <url>
+    <loc>https://3aashsports.com/groups/triathlon-en.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/groups/triathlon.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/groups/triathlon-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/groups/triathlon.html"/>
+  </url>
+  <url>
     <loc>https://3aashsports.com/training-groups.html</loc>
     <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/training-groups.html"/>

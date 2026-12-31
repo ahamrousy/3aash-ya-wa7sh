@@ -196,7 +196,9 @@
 
   /* 9. The WhatsApp button leaves while scrolling down (it would cover the text) and is back on the first scroll up.
         Inside the bottom bar it has its own place, so there it stays. The CSS does this on phones only. */
-  var fab = d.querySelector('.fab'), lastY = window.pageYOffset;
+  var fab = d.querySelector('.fab'), lastY = window.pageYOffset, head = d.querySelector('.hdr__wa');
+  /* The header has the same button, so this one appears when the header has scrolled away. */
+  if (fab && head && 'IntersectionObserver' in window) new IntersectionObserver(function (r) { fab.classList.toggle('is-top', r[0].isIntersecting); }).observe(head);
   if (fab) window.addEventListener('scroll', function () {
     var y = window.pageYOffset, end = window.innerHeight + y >= d.documentElement.scrollHeight - 120;
     if (Math.abs(y - lastY) < 12) return;

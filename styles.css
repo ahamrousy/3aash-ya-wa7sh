@@ -222,6 +222,43 @@ html:not(.js) .js-only { display: none; }                                       
 .hdr .hdr__a[aria-current] { color: var(--accent-dark); text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: .45em; }
 .hdr a.hdr__a--login { color: var(--accent-dark); }
 .hdr__cta { display: none; }
+/* WhatsApp, in the header of every page */
+.hdr a.hdr__wa { display: inline-flex; align-items: center; gap: 6px; min-height: var(--tap); padding-inline: var(--s3); border-radius: 999px; background: #147A3D; color: #fff; font-weight: 600; font-size: 1.0625rem; text-decoration: none; white-space: nowrap; }
+.hdr a.hdr__wa:hover { background: #0F6231; }
+.hdr__wa svg { width: 22px; height: 22px; fill: currentColor; flex: none; }
+@media (max-width: 59.99rem) { .hdr a.hdr__a--login { display: none; } .hdr__end > a.hdr__a { padding-inline: var(--s2); } }
+@media (min-width: 60rem) {
+  .hdr__in { gap: var(--s3); } .hdr__nav { gap: 0; } .hdr__end { gap: var(--s1); }
+  .hdr a.hdr__a, .hdr button.hdr__a { padding-inline: var(--s2); font-size: 1rem; white-space: nowrap; }
+  .hdr__cta { margin-inline-start: var(--s1); padding-inline: var(--s4); white-space: nowrap; }
+}
+/* …and as the first thing under the headline of the home page */
+.wahero { display: grid; grid-template-columns: 52px minmax(0, 1fr); align-items: center; gap: var(--s2) var(--s4); margin-block-end: var(--s3); padding: 1rem 1.125rem; border-radius: 20px; background: #147A3D; color: #fff; text-decoration: none; transition: transform .15s ease, box-shadow .15s ease; }
+.wahero:hover { background: #0F6231; color: #fff; }
+.wahero:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.wahero svg { width: 52px; height: 52px; fill: currentColor; }
+.wahero__t strong { display: block; font-family: var(--font-head); font-weight: 400; font-size: 1.5rem; line-height: 1.3; }
+.wahero__t > span { display: block; font-size: 1.0625rem; line-height: 1.45; }
+.wahero__b { display: none; }
+@media (max-width: 24.5rem) { .wahero { grid-template-columns: 44px minmax(0, 1fr); gap: 0 var(--s3); } .wahero svg { width: 44px; height: 44px; } .wahero__t strong:lang(en) { font-size: 1.375rem; } }
+@media (min-width: 48rem) {
+  .wahero { grid-template-columns: 64px minmax(0, 1fr) auto; margin-block-end: var(--s5); padding: 1.25rem 1.75rem; }
+  .wahero svg { width: 64px; height: 64px; }
+  .wahero__t strong { font-size: clamp(1.5rem, .8rem + 1.7vw, 2.25rem); }
+  .wahero__t > span { font-size: 1.125rem; }
+  .wahero__b { display: inline-flex; align-items: center; min-height: 52px; padding-inline: var(--s5); border-radius: 999px; background: #fff; color: #0F6231; font-weight: 600; font-size: 1.125rem; }
+  .wahero:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+}
+.sports { padding-block-start: var(--s4); }
+.rhero__wa { margin: var(--s4) 0 0; }
+.rhero__wa .btn--wa { border-color: #fff; }
+@media (max-width: 47.99rem) { .rhero__wa .btn--wa { width: 100%; line-height: 1.3; } }
+/* How each country asks the same question (questions.html) */
+.ask__also { margin-block: 0 var(--s5); font-size: 1rem; }
+.ask__also summary { cursor: pointer; min-height: var(--tap); display: flex; align-items: center; color: var(--accent-dark); font-weight: 600; text-decoration: underline; text-underline-offset: .22em; }
+.ask__also dl { margin: 0; display: grid; gap: var(--s1); }
+.ask__also dl > div { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: var(--s2); }
+.ask__also dt { font-weight: 600; } .ask__also dd { margin: 0; }
 @media (max-width: 47.99rem) { .hdr a.hdr__a--wide { display: none; } }
 
 .menu > summary { list-style: none; width: var(--tap); height: var(--tap); display: grid; place-items: center; cursor: pointer; border-radius: 10px; }
@@ -756,8 +793,13 @@ nav.crumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wra
 }
 @media (max-width: 59.99rem) {
   .fab { transition: transform .2s ease, visibility .2s; }
+  /* On a phone: with its words, in the middle of the bottom edge, where the thumb is. In the bottom bar it is the icon alone. */
+  :where(body:has(.hdr__wa)) .fabbox .fab { inset-inline: 0; margin-inline: auto; width: max-content; grid-auto-flow: column; gap: var(--s2); padding-inline: var(--s5); border-radius: 28px; text-decoration: none; }
+  :where(body:has(.hdr__wa)) .fabbox .fab__t { display: inline; font-weight: 600; font-size: 1.0625rem; }
   .fab.is-away:not(:focus-visible) { transform: translateY(110px); visibility: hidden; }
 }
+/* While the header with its own WhatsApp button is on the screen, one is enough. */
+.fab.is-top:not(:focus-visible) { transform: translateY(110px); visibility: hidden; }
 .btn--wa { background: #147A3D; color: #fff; border-color: #147A3D; gap: var(--s2); }
 .btn--wa:hover { background: #0F6231; color: #fff; }
 .btn--wa svg { width: 22px; height: 22px; fill: currentColor; flex: none; }
@@ -783,7 +825,8 @@ body[data-screen="form"] .consent, body[data-screen="done"] .consent { display: 
   .stick--two { display: flex; } .stick--two .btn { padding-inline: var(--s3); line-height: 1.25; text-align: center; }
   /* The WhatsApp button sits inside the bar, not on top of the text above it. */
   .stick { padding-inline-end: 84px; }
-  .stick.is-on ~ .fabbox .fab { transform: translateY(8px); }
+  .stick.is-on ~ .fabbox .fab { transform: translateY(8px); inset-inline: auto var(--s4); width: 56px; padding: 0; border-radius: 50%; }
+  .stick.is-on ~ .fabbox .fab__t { display: none; }
 }
 
 /* ===========================================================================
@@ -923,7 +966,7 @@ html[dir="rtl"] .time3 { justify-content: flex-end; }
 .formnav { position: sticky; inset-block-end: 0; z-index: 5; margin-block-start: var(--s6); margin-inline: -20px; padding: var(--s3) 20px calc(var(--s3) + env(safe-area-inset-bottom)); background: var(--bg); border-block-start: 1px solid var(--line); }
 .formnav .btn { width: 100%; }
 /* Below this width the button and the "next" bar would meet: the bar leaves it room. */
-@media (max-width: 59.99rem) { .formnav { padding-inline-end: 84px; } body[data-screen="form"] .fab { inset-block-end: calc(11px + env(safe-area-inset-bottom)); } }
+@media (max-width: 59.99rem) { .formnav { padding-inline-end: 84px; } body[data-screen="form"] .fab { inset-block-end: calc(11px + env(safe-area-inset-bottom)); inset-inline: auto var(--s4); width: 56px; padding: 0; border-radius: 50%; } body[data-screen="form"] .fab__t { display: none; } }
 
 .rev { display: grid; gap: var(--s4); margin-block: var(--s5); }
 .rev__group { border: 2px solid var(--line); border-radius: var(--radius); padding: var(--s3) var(--s4); background: var(--surface); }

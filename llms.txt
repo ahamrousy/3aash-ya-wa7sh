@@ -24,6 +24,11 @@ Arabic is the main language; every public page has an English half.
 - [About](https://3aashsports.com/about-en.html): who runs it, who writes the programs, how race information is checked. Arabic: https://3aashsports.com/about.html
 - [Find a race](https://3aashsports.com/events-en.html): every upcoming race and sports event, with filters. Arabic: https://3aashsports.com/events.html
 - [Find a training group](https://3aashsports.com/training-groups-en.html): running, cycling, swimming and triathlon groups, academies and pools in Egypt, with place, time, cost, contact and whether newcomers are welcome. Arabic: https://3aashsports.com/training-groups.html
+- [Running clubs and walking groups in Cairo and Egypt](https://3aashsports.com/groups/running-en.html): 50 running and walking groups and meeting points in Egypt, from New Cairo, Maadi and Zayed to Alexandria: place, time, cost and who welcomes newcomers. Arabic: https://3aashsports.com/groups/running.html
+- [Cycling groups in Cairo and Egypt](https://3aashsports.com/groups/cycling-en.html): 12 cycling groups in Cairo, Alexandria and Sharqia: place, time, cost, and which ones welcome newcomers or rent bikes. Arabic: https://3aashsports.com/groups/cycling.html
+- [Swimming lessons and pools in Cairo and Egypt](https://3aashsports.com/groups/swimming-en.html): 15 swimming academies and pools in Egypt, in New Cairo, Nasr City, Maadi, Zayed and Alexandria: for adults, children and women, and who to contact. Arabic: https://3aashsports.com/groups/swimming.html
+- [Triathlon training in Egypt](https://3aashsports.com/groups/triathlon-en.html): 5 triathlon academies and groups in Cairo, Alexandria and online, which ones take beginners, and the next triathlons in Egypt. Arabic: https://3aashsports.com/groups/triathlon.html
+- [Your questions about races, groups and training programs](https://3aashsports.com/questions-en.html): Short answers: where to find a running race in Egypt and the Gulf, how to enter, which running, cycling and swimming groups to join, and how to get a free training program. Arabic, with the same questions in Egyptian, Gulf and North African dialects: https://3aashsports.com/questions.html
 - [Privacy policy](https://3aashsports.com/privacy-en.html). Arabic: https://3aashsports.com/privacy.html
 
 ## Races by country and distance
