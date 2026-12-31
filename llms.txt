@@ -1,6 +1,6 @@
 # 3aash Sports (عاش يا وحش)
 
-> 3aash Sports is a free community initiative in Egypt, founded by Dr. Ahmed Amrousy — an engineer and endurance athlete, not a coach. It helps people who do not exercise take their first steps towards a regularly active life. You fill in a 6-step form, and professional coaches write an exercise program around your goal, your time and your health. You follow your sessions in your account on the site. When you are ready, you can find a race or sports event in Egypt and the Gulf on the Find a race page.
+> 3aash Sports is a free community initiative in Egypt, founded by Eng. Ahmed Amrousy — an engineer and endurance athlete, not a coach. It helps people who do not exercise take their first steps towards a regularly active life. You fill in a 6-step form, and professional coaches write an exercise program around your goal, your time and your health. You follow your sessions in your account on the site. When you are ready, you can find a race or sports event in Egypt and the Gulf on the Find a race page.
 
 Names: 3aash Sports in English, عاش يا وحش in Arabic (also written 3aash Ya Wa7sh). It is one initiative. Website: https://3aashsports.com/
 Arabic is the main language; every public page has an English half.
@@ -9,9 +9,9 @@ Arabic is the main language; every public page has an English half.
 - A free community initiative in Egypt — not a gym or a coaching business.
 - Built for complete beginners, and open to anyone aged 12 and up.
 - Exercise programs are written by professional coaches — never generated automatically.
-- The founder, Dr. Ahmed Amrousy, is an engineer and endurance athlete, not a coach.
+- The founder, Eng. Ahmed Amrousy, is an engineer and endurance athlete, not a coach.
 - Find a race lists races and sports events in Egypt and the Gulf, with their official links.
-- Founder: Dr. Ahmed Amrousy (أحمد عمروسي). An engineer and endurance athlete: triathlete, marathoner and half-Ironman finisher. Ahmed knows what it takes to train around a job and real responsibilities.
+- Founder: Eng. Ahmed Amrousy (أحمد عمروسي). An engineer and endurance athlete: triathlete, marathoner and half-Ironman finisher. Ahmed knows what it takes to train around a job and real responsibilities.
 - Coaching: The programs themselves are written and followed up by professional coaches, not one template handed to everyone.
 - Who can join: Anyone aged 12 and up, at any level. Under 18s need a guardian’s name, number and consent.
 - Cost: Nothing. 3aash Sports is a free community initiative and you do not pay for your program. If you enter a race, its fee goes to the organiser.
