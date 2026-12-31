@@ -11,6 +11,7 @@
      6. the share button on a race page
      7. the contact details on the privacy page
      8. visit statistics (Google Analytics), only after the visitor accepts
+     9. moving the WhatsApp button out of the way while someone reads on a phone
    ========================================================================== */
 (function () {
   'use strict';
@@ -189,9 +190,19 @@
     d.addEventListener('ayw:sent', function () { count('sign_up'); });       // the form was accepted; no details go with it
     d.addEventListener('click', function (e) {
       var a = e.target.closest && e.target.closest('a[href*="wa.me/"], a[href*="api.whatsapp.com"]');
-      if (a) count('whatsapp_click');
+      if (a) count(/wa\.me\/\?text/.test(a.href) ? 'whatsapp_share' : 'whatsapp_click');
     });
   }
+
+  /* 9. The WhatsApp button leaves while scrolling down (it would cover the text) and is back on the first scroll up.
+        Inside the bottom bar it has its own place, so there it stays. The CSS does this on phones only. */
+  var fab = d.querySelector('.fab'), lastY = window.pageYOffset;
+  if (fab) window.addEventListener('scroll', function () {
+    var y = window.pageYOffset, end = window.innerHeight + y >= d.documentElement.scrollHeight - 120;
+    if (Math.abs(y - lastY) < 12) return;
+    fab.classList.toggle('is-away', y > lastY && y > 160 && !end && !d.querySelector('.stick.is-on'));
+    lastY = y;
+  }, { passive: true });
 
   window.AYWSite = { saved: saved, paintSaved: paintSaved, today: today };
 })();

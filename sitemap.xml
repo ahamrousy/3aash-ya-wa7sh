@@ -71,6 +71,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/first-5k.html"/>
   </url>
   <url>
+    <loc>https://3aashsports.com/race-registration.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/race-registration.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/race-registration-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/race-registration.html"/>
+  </url>
+  <url>
+    <loc>https://3aashsports.com/race-registration-en.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/race-registration.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/race-registration-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/race-registration.html"/>
+  </url>
+  <url>
     <loc>https://3aashsports.com/about.html</loc>
     <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/about.html"/>
@@ -111,6 +125,20 @@
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/races/egypt.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/races/egypt-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/races/egypt.html"/>
+  </url>
+  <url>
+    <loc>https://3aashsports.com/races/cairo.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/races/cairo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/races/cairo-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/races/cairo.html"/>
+  </url>
+  <url>
+    <loc>https://3aashsports.com/races/cairo-en.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/races/cairo.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/races/cairo-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/races/cairo.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/races/uae.html</loc>
@@ -310,14 +338,14 @@
   </url>
   <url>
     <loc>https://3aashsports.com/events/oman-triathlon-al-mussanah-2027.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/oman-triathlon-al-mussanah-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/oman-triathlon-al-mussanah-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/oman-triathlon-al-mussanah-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/oman-triathlon-al-mussanah-2027-en.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/oman-triathlon-al-mussanah-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/oman-triathlon-al-mussanah-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/oman-triathlon-al-mussanah-2027.html"/>
@@ -450,14 +478,14 @@
   </url>
   <url>
     <loc>https://3aashsports.com/events/doha-marathon-2027.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/doha-marathon-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/doha-marathon-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/doha-marathon-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/doha-marathon-2027-en.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/doha-marathon-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/doha-marathon-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/doha-marathon-2027.html"/>
@@ -478,14 +506,14 @@
   </url>
   <url>
     <loc>https://3aashsports.com/events/peak-impact-jabal-akhdar-2027.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/peak-impact-jabal-akhdar-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/peak-impact-jabal-akhdar-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/peak-impact-jabal-akhdar-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/peak-impact-jabal-akhdar-2027-en.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/peak-impact-jabal-akhdar-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/peak-impact-jabal-akhdar-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/peak-impact-jabal-akhdar-2027.html"/>
@@ -520,14 +548,14 @@
   </url>
   <url>
     <loc>https://3aashsports.com/events/rak-tri-113-2027.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/rak-tri-113-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/rak-tri-113-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/rak-tri-113-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/rak-tri-113-2027-en.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/rak-tri-113-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/rak-tri-113-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/rak-tri-113-2027.html"/>
@@ -548,14 +576,14 @@
   </url>
   <url>
     <loc>https://3aashsports.com/events/ras-al-khaimah-triathlon-2027.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/ras-al-khaimah-triathlon-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/ras-al-khaimah-triathlon-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/ras-al-khaimah-triathlon-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/ras-al-khaimah-triathlon-2027-en.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/ras-al-khaimah-triathlon-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/ras-al-khaimah-triathlon-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/ras-al-khaimah-triathlon-2027.html"/>
@@ -702,14 +730,14 @@
   </url>
   <url>
     <loc>https://3aashsports.com/events/muscat-marathon-2027.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/muscat-marathon-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/muscat-marathon-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/muscat-marathon-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/muscat-marathon-2027-en.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/muscat-marathon-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/muscat-marathon-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/muscat-marathon-2027.html"/>
@@ -730,14 +758,14 @@
   </url>
   <url>
     <loc>https://3aashsports.com/events/challenge-sir-bani-yas-2027.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/challenge-sir-bani-yas-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/challenge-sir-bani-yas-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/challenge-sir-bani-yas-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/challenge-sir-bani-yas-2027-en.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/challenge-sir-bani-yas-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/challenge-sir-bani-yas-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/challenge-sir-bani-yas-2027.html"/>
@@ -870,14 +898,14 @@
   </url>
   <url>
     <loc>https://3aashsports.com/events/swimstar-one-mile-egypt-2027.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/swimstar-one-mile-egypt-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/swimstar-one-mile-egypt-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/swimstar-one-mile-egypt-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/swimstar-one-mile-egypt-2027-en.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/swimstar-one-mile-egypt-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/swimstar-one-mile-egypt-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/swimstar-one-mile-egypt-2027.html"/>
@@ -898,42 +926,42 @@
   </url>
   <url>
     <loc>https://3aashsports.com/events/ironman-70-3-muscat-2027.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/ironman-70-3-muscat-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/ironman-70-3-muscat-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/ironman-70-3-muscat-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/ironman-70-3-muscat-2027-en.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/ironman-70-3-muscat-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/ironman-70-3-muscat-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/ironman-70-3-muscat-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/ironstar-113-egypt-2027.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/ironstar-113-egypt-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/ironstar-113-egypt-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/ironstar-113-egypt-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/ironstar-113-egypt-2027-en.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/ironstar-113-egypt-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/ironstar-113-egypt-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/ironstar-113-egypt-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/ironstar-olympic-egypt-2027.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/ironstar-olympic-egypt-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/ironstar-olympic-egypt-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/ironstar-olympic-egypt-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/ironstar-olympic-egypt-2027-en.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/ironstar-olympic-egypt-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/ironstar-olympic-egypt-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/ironstar-olympic-egypt-2027.html"/>
@@ -1164,14 +1192,14 @@
   </url>
   <url>
     <loc>https://3aashsports.com/events/letape-dubai-2027.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/letape-dubai-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/letape-dubai-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/letape-dubai-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/letape-dubai-2027-en.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/letape-dubai-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/letape-dubai-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/letape-dubai-2027.html"/>
@@ -1276,28 +1304,28 @@
   </url>
   <url>
     <loc>https://3aashsports.com/events/cairo-half-marathon-2027.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/cairo-half-marathon-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/cairo-half-marathon-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/cairo-half-marathon-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/cairo-half-marathon-2027-en.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/cairo-half-marathon-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/cairo-half-marathon-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/cairo-half-marathon-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/dead-sea-ultra-marathon-2027.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/dead-sea-ultra-marathon-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/dead-sea-ultra-marathon-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/dead-sea-ultra-marathon-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/dead-sea-ultra-marathon-2027-en.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/dead-sea-ultra-marathon-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/dead-sea-ultra-marathon-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/dead-sea-ultra-marathon-2027.html"/>
@@ -1332,14 +1360,14 @@
   </url>
   <url>
     <loc>https://3aashsports.com/events/jais-ride-2027.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/jais-ride-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/jais-ride-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/jais-ride-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/jais-ride-2027-en.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/jais-ride-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/jais-ride-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/jais-ride-2027.html"/>
@@ -1388,70 +1416,70 @@
   </url>
   <url>
     <loc>https://3aashsports.com/events/sinai-mountain-challenge-2027.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/sinai-mountain-challenge-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/sinai-mountain-challenge-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/sinai-mountain-challenge-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/sinai-mountain-challenge-2027-en.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/sinai-mountain-challenge-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/sinai-mountain-challenge-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/sinai-mountain-challenge-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/petra-desert-marathon-2027.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/petra-desert-marathon-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/petra-desert-marathon-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/petra-desert-marathon-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/petra-desert-marathon-2027-en.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/petra-desert-marathon-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/petra-desert-marathon-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/petra-desert-marathon-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/amman-marathon-2027.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/amman-marathon-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/amman-marathon-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/amman-marathon-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/amman-marathon-2027-en.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/amman-marathon-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/amman-marathon-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/amman-marathon-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/ultra-x-jordan-2027.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/ultra-x-jordan-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/ultra-x-jordan-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/ultra-x-jordan-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/ultra-x-jordan-2027-en.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/ultra-x-jordan-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/ultra-x-jordan-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/ultra-x-jordan-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/king-sneferu-pyramids-challenge-2027.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/king-sneferu-pyramids-challenge-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/king-sneferu-pyramids-challenge-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/king-sneferu-pyramids-challenge-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/king-sneferu-pyramids-challenge-2027-en.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/king-sneferu-pyramids-challenge-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/king-sneferu-pyramids-challenge-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/king-sneferu-pyramids-challenge-2027.html"/>
@@ -1472,28 +1500,28 @@
   </url>
   <url>
     <loc>https://3aashsports.com/events/ironman-70-3-dhofar-2027.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/ironman-70-3-dhofar-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/ironman-70-3-dhofar-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/ironman-70-3-dhofar-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/ironman-70-3-dhofar-2027-en.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/ironman-70-3-dhofar-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/ironman-70-3-dhofar-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/ironman-70-3-dhofar-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/roody-50x-2027.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/roody-50x-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/roody-50x-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/roody-50x-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/roody-50x-2027-en.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/roody-50x-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/roody-50x-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/roody-50x-2027.html"/>
@@ -1514,42 +1542,42 @@
   </url>
   <url>
     <loc>https://3aashsports.com/events/sharm-el-sheikh-half-marathon-2027.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/sharm-el-sheikh-half-marathon-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/sharm-el-sheikh-half-marathon-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/sharm-el-sheikh-half-marathon-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/sharm-el-sheikh-half-marathon-2027-en.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/sharm-el-sheikh-half-marathon-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/sharm-el-sheikh-half-marathon-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/sharm-el-sheikh-half-marathon-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/el-gouna-half-marathon-2027.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/el-gouna-half-marathon-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/el-gouna-half-marathon-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/el-gouna-half-marathon-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/el-gouna-half-marathon-2027-en.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/el-gouna-half-marathon-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/el-gouna-half-marathon-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/el-gouna-half-marathon-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/ironman-oman-2027.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/ironman-oman-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/ironman-oman-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/ironman-oman-2027.html"/>
   </url>
   <url>
     <loc>https://3aashsports.com/events/ironman-oman-2027-en.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://3aashsports.com/events/ironman-oman-2027.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://3aashsports.com/events/ironman-oman-2027-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://3aashsports.com/events/ironman-oman-2027.html"/>

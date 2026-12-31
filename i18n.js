@@ -846,6 +846,7 @@ window.I18N = {
     'guides.1.t'  : 'إزاي تبدأ رياضة من الصفر',
     'guides.1.d'  : 'خطة بسيطة لأول 4 أسابيع، لو عمرك ما اتمرنت أو بقالك سنين واقف.',
     'guides.2.t'  : 'أول 5 كيلو: برنامج جري للمبتدئين',
+    'guides.3.t': 'إزاي تسجّل في سباق؟',
     'guides.2.d'  : 'من المشي لجري 5 كيلو متواصلين في حوالي 8 أسابيع.',
 
     /* --- menu, home page (2026 redesign) --------------------------------------- */
@@ -995,6 +996,7 @@ window.I18N = {
     'nav.crumbs'        : 'مسار الصفحة',
     'ft.wa'             : 'واتساب',
     'hub.egypt'         : 'سباقات مصر',
+    'hub.cairo'         : 'سباقات القاهرة والجيزة',
     'hub.uae'           : 'سباقات الإمارات',
     'hub.saudi-arabia'  : 'سباقات السعودية',
     'hub.qatar'         : 'سباقات قطر',
@@ -1864,6 +1866,7 @@ window.I18N = {
     'guides.1.t'  : 'How to start exercising from zero',
     'guides.1.d'  : 'A simple plan for your first 4 weeks if you have never trained, or stopped years ago.',
     'guides.2.t'  : 'Your first 5K: a beginner running plan',
+    'guides.3.t': 'How to enter a race',
     'guides.2.d'  : 'From walking to running 5 km non-stop in about 8 weeks.',
 
     /* --- menu, home page (2026 redesign) --------------------------------------- */
@@ -2013,6 +2016,7 @@ window.I18N = {
     'nav.crumbs'        : 'Breadcrumb',
     'ft.wa'             : 'WhatsApp',
     'hub.egypt'         : 'Races in Egypt',
+    'hub.cairo'         : 'Races in Cairo and Giza',
     'hub.uae'           : 'Races in the UAE',
     'hub.saudi-arabia'  : 'Races in Saudi Arabia',
     'hub.qatar'         : 'Races in Qatar',

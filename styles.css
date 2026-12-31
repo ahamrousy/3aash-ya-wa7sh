@@ -745,6 +745,22 @@ nav.crumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wra
 .fab:hover { background: #0F7438; }
 .fab:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 50%; }
 .fab svg { width: 30px; height: 30px; fill: currentColor; }
+.fab__t { display: none; }
+/* Words next to the icon where there is room; on a phone the icon alone, and out of the way while reading down (site.js). */
+@media (min-width: 60rem) {
+  .fab { width: auto; grid-auto-flow: column; gap: var(--s2); padding-inline: var(--s4); border-radius: 28px; text-decoration: none; }
+  .fab:focus-visible { border-radius: 28px; }
+  .fab__t { display: inline; font-weight: 600; font-size: 1rem; }
+  /* A race page has its registration box on that side, so there the button (and the question above it) goes to the other. */
+  body:has(.race__side) .fab { inset-inline: var(--s4) auto; }
+}
+@media (max-width: 59.99rem) {
+  .fab { transition: transform .2s ease, visibility .2s; }
+  .fab.is-away:not(:focus-visible) { transform: translateY(110px); visibility: hidden; }
+}
+.btn--wa { background: #147A3D; color: #fff; border-color: #147A3D; gap: var(--s2); }
+.btn--wa:hover { background: #0F6231; color: #fff; }
+.btn--wa svg { width: 22px; height: 22px; fill: currentColor; flex: none; }
 /* The end of the page can always be scrolled clear of the button. */
 @media (max-width: 59.99rem) { .ftr { padding-block-end: calc(5.75rem + env(safe-area-inset-bottom)); } }
 
@@ -755,6 +771,7 @@ nav.crumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wra
 .consent__row .btn { flex: 1 1 0; }
 body[data-screen="form"] .consent, body[data-screen="done"] .consent { display: none; }
 @media (max-width: 59.99rem) { .consent { inset-inline: var(--s3); max-width: none; padding: var(--s3) var(--s4); inset-block-end: calc(5.25rem + env(safe-area-inset-bottom)); } }
+@media (min-width: 60rem) { body:has(.race__side) .consent { inset-block-end: calc(var(--s4) + 72px); } }
 @media print { .consent { display: none; } }
 
 /* Phone-only "let's start" bar: site.js shows it once the hero button is out of sight. */
