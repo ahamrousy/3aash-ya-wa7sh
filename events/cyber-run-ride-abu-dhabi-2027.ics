@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cyber-run-ride-abu-dhabi-2027@3aashsports.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:Cyber Run & Ride Abu Dhabi 2027 | سباق وجولة سايبر 
+ في أبوظبي 2027
+LOCATION:Corniche\, Abu Dhabi\, United Arab Emirates
+URL:https://3aashsports.com/events/cyber-run-ride-abu-dhabi-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://in.adsc.events/c
+ rr_v2
+END:VEVENT
+END:VCALENDAR

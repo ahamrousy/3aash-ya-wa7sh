@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:flat-white-triathlon-doha-2027@3aashsports.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Flat White Triathlon Doha 2027 | ترايثلون فلات واي
+ ت في الدوحة 2027
+LOCATION:Doha\, Qatar
+URL:https://3aashsports.com/events/flat-white-triathlon-doha-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://my.raceresult.co
+ m/441708/
+END:VEVENT
+END:VCALENDAR

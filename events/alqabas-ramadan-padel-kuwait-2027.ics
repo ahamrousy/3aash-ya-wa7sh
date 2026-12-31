@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:alqabas-ramadan-padel-kuwait-2027@3aashsports.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:AlQabas Ramadan Padel Tournament 2027 | بطولة القبس ا
+ لرمضانية للبادل 2027
+LOCATION:Al Yousifi Padel\, Dasman\, Kuwait City\, Kuwait
+URL:https://3aashsports.com/events/alqabas-ramadan-padel-kuwait-2027-en.h
+ tml
+DESCRIPTION:Confirm the date with the organiser: https://suffix.events/en
+ /events/details/930
+END:VEVENT
+END:VCALENDAR

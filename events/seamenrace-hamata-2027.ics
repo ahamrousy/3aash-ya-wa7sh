@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:seamenrace-hamata-2027@3aashsports.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270417
+SUMMARY:Seamenrace Hamata Kitesurfing 2027 | مهرجان وسباق Seam
+ enrace للكايت سيرف في حماطة 2027
+LOCATION:Kite Village Hamata\, Hamata\, Egypt
+URL:https://3aashsports.com/events/seamenrace-hamata-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://kite-village.com
+ /events
+END:VEVENT
+END:VCALENDAR

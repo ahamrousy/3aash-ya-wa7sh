@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oakrun-doha-2027@3aashsports.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:OAKRUN Doha 2027 | سباق أوك رن في الدوحة 2027
+LOCATION:Old Doha Port\, Doha\, Qatar
+URL:https://3aashsports.com/events/oakrun-doha-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://my.raceresult.co
+ m/382840/
+END:VEVENT
+END:VCALENDAR

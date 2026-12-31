@@ -33,7 +33,8 @@
     'Doha': 'الدوحة', 'Lusail': 'لوسيل', 'Muscat': 'مسقط', 'Bidiyah': 'بدية', 'Salalah': 'صلالة',
     'Petra': 'البتراء', 'Wadi Rum': 'وادي رم', 'Amman': 'عمّان', 'Aqaba': 'العقبة', 'Dead Sea': 'البحر الميت',
     'Kuwait City': 'مدينة الكويت', 'Manama': 'المنامة', 'Erbil': 'أربيل', 'Baghdad': 'بغداد',
-    'Saint Catherine': 'سانت كاترين', 'Mishref': 'مشرف', 'Al Mussanah': 'المصنعة', 'Jabal Al Akhdar': 'الجبل الأخضر', 'Umm Al Quwain': 'أم القيوين', 'Masfout': 'مصفوت', 'Khorfakkan': 'خورفكان'
+    'Saint Catherine': 'سانت كاترين', 'Mishref': 'مشرف', 'Al Mussanah': 'المصنعة', 'Jabal Al Akhdar': 'الجبل الأخضر', 'Umm Al Quwain': 'أم القيوين', 'Masfout': 'مصفوت', 'Khorfakkan': 'خورفكان',
+    'Hamata': 'حماطة', 'Madinah': 'المدينة المنورة', 'Al Ahsa': 'الأحساء', 'Fahaheel': 'الفحيحيل'
   };
 
   /* Arabic names of venues and organisers, spelled as in the event files. One that is not here stays in English
@@ -48,7 +49,13 @@
     'Race Village, Old Town Amphitheatre': 'قرية السباق، مدرج البلدة القديمة', 'Al Wasil Fort': 'حصن الواصل', 'Al Khuwair Square': 'ميدان الخوير', 'Wadi Rum desert': 'صحراء وادي رم',
     'Wadi Degla Protectorate': 'محمية وادي دجلة', 'Sheikh Jaber Al-Ahmad Al-Sabah Causeway': 'جسر الشيخ جابر الأحمد الصباح', 'Gewan Island (The Pearl)': 'جزيرة جيوان (اللؤلؤة)',
     'Expo City Dubai': 'مدينة إكسبو دبي', 'Emirates Palace': 'قصر الإمارات', 'Al Mamzar Beach Park': 'حديقة شاطئ الممزر', 'Al Mamzar Beach': 'شاطئ الممزر', 'ISD Sports City': 'آي إس دي سبورتس سيتي',
-    'Dubai Investments Park': 'مجمع دبي للاستثمار', 'Palm Jumeirah Crescent': 'هلال نخلة جميرا', 'New Sharjah Corniche': 'كورنيش الشارقة الجديد', 'Jebel Jais': 'جبل جيس', 'The Venue, next to Kingdom Arena': 'ذا فينيو، بجوار المملكة أرينا'
+    'Dubai Investments Park': 'مجمع دبي للاستثمار', 'Palm Jumeirah Crescent': 'هلال نخلة جميرا', 'New Sharjah Corniche': 'كورنيش الشارقة الجديد', 'Jebel Jais': 'جبل جيس', 'The Venue, next to Kingdom Arena': 'ذا فينيو، بجوار المملكة أرينا',
+    'NewGiza Sports Club': 'نادي نيو جيزة الرياضي', 'Sharm Padel Hub': 'شرم بادل هب', 'Kite Village Hamata': 'كايت فيليدج حماطة', 'Kite Beach': 'كايت بيتش', 'Yas Bay': 'ياس باي',
+    'The Ripe Market, Academy Park': 'سوق رايب، أكاديمي بارك', 'University City': 'المدينة الجامعية', 'Abu Dhabi Cycling Club, Hudayriyat Island': 'نادي أبوظبي للدراجات، جزيرة الحديريات',
+    '321Sports, Hudayriyat Island': '321 سبورتس، جزيرة الحديريات', 'Jebel Yanas': 'جبل ينس', 'Meydan': 'ميدان', 'Meydan Royal Bridge': 'جسر ميدان الملكي', 'Media One Hotel': 'فندق ميديا ون',
+    'Melia Desert Palm Hotel': 'فندق ميليا ديزرت بالم', 'Mushrif Park': 'حديقة مشرف', 'King Abdullah Environmental Park': 'متنزه الملك عبدالله البيئي', 'Al Shaqab': 'الشقب', 'Al Kout': 'الكوت',
+    'Poseidon Swim Club, Adailiya': 'نادي بوسيدون للسباحة، العديلية', 'Shuwaikh Beach': 'شاطئ الشويخ', 'Al Yousifi Padel, Dasman': 'اليوسفي بادل، دسمان', 'Al Hamra Tower': 'برج الحمراء',
+    'Wadi Qurum': 'وادي القرم', 'Muscat Speedway': 'مسقط سبيدواي'
   };
   var ORG_AR = {
     'Ministry of Youth and Sports / Cairo Runners': 'وزارة الشباب والرياضة / Cairo Runners', 'Royal Commission for AlUla (Experience AlUla)': 'الهيئة الملكية لمحافظة العُلا (Experience AlUla)',
@@ -56,7 +63,10 @@
     'Spinneys': 'سبينس', 'Dubai Marathon': 'ماراثون دبي', 'RAK Half Marathon': 'نصف ماراثون رأس الخيمة', 'Qatar Olympic Committee': 'اللجنة الأولمبية القطرية',
     'IRONMAN / Qatar Tourism': 'IRONMAN / قطر للسياحة', 'Oman Desert Marathon': 'ماراثون عُمان الصحراوي',
     'Environment Society of Oman': 'جمعية البيئة العُمانية', 'Department of Tourism and Archaeology, Umm Al Quwain': 'دائرة السياحة والآثار في أم القيوين',
-    'Islamic Affairs and Charitable Activities Department, Dubai': 'دائرة الشؤون الإسلامية والعمل الخيري بدبي', 'Dubai Investments': 'دبي للاستثمار'
+    'Islamic Affairs and Charitable Activities Department, Dubai': 'دائرة الشؤون الإسلامية والعمل الخيري بدبي', 'Dubai Investments': 'دبي للاستثمار',
+    'The TriFactory / Ahmed Bahaa El-Din Association': 'The TriFactory / جمعية أحمد بهاء الدين', 'International Padel Federation (FIP)': 'الاتحاد الدولي للبادل (FIP)', 'Abu Dhabi Sports Council': 'مجلس أبوظبي الرياضي',
+    'The Big Heart Foundation': 'مؤسسة القلب الكبير', 'Make-A-Wish UAE / Gulf Multi Sport': 'مؤسسة تحقيق أمنية / Gulf Multi Sport', 'Media One Hotel': 'فندق ميديا ون', 'Ma’alem Madinah Marathon': 'ماراثون معالم المدينة',
+    'Al Moosa Health Group': 'مجموعة الموسى الصحية', 'Qatar Triathlon Federation': 'الاتحاد القطري للترايثلون', 'Poseidon Swim Club': 'نادي بوسيدون للسباحة', 'Oman Skating Committee / Alpha X Sports': 'اللجنة العُمانية للتزلج / Alpha X Sports'
   };
   /** The venue without the town at its end when the town follows anyway ("Red Pyramid, Dahshur" + "Dahshur, Giza"). */
   function venueName(e, lang) {
@@ -138,7 +148,7 @@
     ['super sprint triathlon', 'ترايثلون سوبر سبرنت'], ['olympic triathlon', 'ترايثلون أولمبي'], ['junior triathlon', 'ترايثلون ناشئين'], ['sprint triathlon', 'ترايثلون سبرنت'], ['triathlon', 'ترايثلون'], ['duathlon', 'دواثلون'], ['aquathlon', 'أكواثلون'],
     ['family fun run', 'جري عائلي ترفيهي'], ['open fun run', 'جري ترفيهي مفتوح'], ['fun run', 'جري ترفيهي'], ['family run', 'جري عائلي'], ['sunset run', 'جري وقت الغروب'], ['trail run', 'جري في الطبيعة'],
     ['kids run', 'جري أطفال'], ['kids race', 'سباق أطفال'], ['family ride', 'جولة عائلية'], ['kids ride', 'جولة أطفال'], ['fun ride', 'جولة ترفيهية'], ['walk', 'مشي'],
-    ['open-water swim', 'سباحة في المياه المفتوحة'], ['swim', 'سباحة'], ['bike', 'دراجات'], ['ride', 'دراجات'], ['run', 'جري'], ['relay', 'تتابع'], ['Jordan Challenge', 'تحدي الأردن']
+    ['open-water swim', 'سباحة في المياه المفتوحة'], ['swim', 'سباحة'], ['bike', 'دراجات'], ['ride', 'دراجات'], ['run', 'جري'], ['relay', 'تتابع'], ['Jordan Challenge', 'تحدي الأردن'], ['steps', 'درجة'], ['floors', 'طابقًا']
   ];
   var DIST_MORE = [
     [/\(build-up rides ([\d.]+) كم and ([\d.]+) كم before it\)/i, '(تسبقها جولتا تحضير $1 و$2 كم)'], [/\(ages (\d+)\s*[-–]\s*(\d+)\)/gi, '(من سن $1 إلى $2)'], [/\bages? (\d+)\+/gi, 'من سن $1'],

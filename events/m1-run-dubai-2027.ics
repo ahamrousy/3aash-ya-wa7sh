@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:m1-run-dubai-2027@3aashsports.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:M1 Run Dubai 2027 | سباق صعود الدرج M1 في دبي 2
+ 027
+LOCATION:Media One Hotel\, Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/m1-run-dubai-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/m1_run_2027_13th_edition_8930
+END:VEVENT
+END:VCALENDAR

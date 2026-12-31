@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tam-peak-race-kuwait-2027@3aashsports.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:Tam Peak Race Kuwait 2027 | سباق صعود برج الحمرا
+ ء في الكويت 2027
+LOCATION:Al Hamra Tower\, Kuwait City\, Kuwait
+URL:https://3aashsports.com/events/tam-peak-race-kuwait-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://suffix.events/en
+ /events/details/909
+END:VEVENT
+END:VCALENDAR

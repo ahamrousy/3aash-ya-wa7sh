@@ -27,30 +27,30 @@ Arabic is the main language; every public page has an English half.
 - [Privacy policy](https://3aashsports.com/privacy-en.html). Arabic: https://3aashsports.com/privacy.html
 
 ## Races by country and distance
-- [Running races and marathons in Egypt 2027](https://3aashsports.com/races/egypt-en.html): Dates for 14 events in Egypt in 2027 (Luxor, Cairo, Sharm El Sheikh and Giza), with distances, prices, registration status and the organiser’s official link for each one. Arabic: https://3aashsports.com/races/egypt.html
-- [Running races and sports events in the UAE 2027](https://3aashsports.com/races/uae-en.html): THEEB8 Abu Dhabi, Tristar Half Marathon Dubai, Umm Al Quwain Half Marathon and more: 25 events coming up in the UAE, with dates, distances, registration status and official links. Arabic: https://3aashsports.com/races/uae.html
-- [Running races and triathlons in Saudi Arabia 2027](https://3aashsports.com/races/saudi-arabia-en.html): AlUla Trail Race, Riyadh Marathon, T100 Saudi Arabia Amateur Races, Jeddah: 3 events in Saudi Arabia, with dates, distances, registration status and official links. Arabic: https://3aashsports.com/races/saudi-arabia.html
-- [Running races and triathlons in Qatar 2027](https://3aashsports.com/races/qatar-en.html): When and where are races held in Qatar? The 10K Sports Race, Doha, Doha Marathon by Ooredoo, QOC Half Marathon, with dates, registration status and official links. Arabic: https://3aashsports.com/races/qatar.html
-- [Running races and triathlons in Oman 2027](https://3aashsports.com/races/oman-en.html): Oman Triathlon Championship: Al Mussanah, Oman Desert Marathon, Peak Impact Charity Mountain Run: 7 events coming up in Oman in 2027, with dates, distances, registration status and official links. Arabic: https://3aashsports.com/races/oman.html
-- [Upcoming marathons in Egypt and the Gulf 2027](https://3aashsports.com/races/marathons-en.html): Full marathons coming up in Egypt, the UAE, Saudi Arabia, Qatar, Oman, Jordan and Kuwait: 9 races with dates, registration status, official links and how long to prepare. Arabic: https://3aashsports.com/races/marathons.html
-- [Half marathons in Egypt and the Gulf 2027](https://3aashsports.com/races/half-marathons-en.html): 19 races with a half marathon in Egypt, the UAE, Saudi Arabia, Qatar, Oman and Kuwait, with dates, registration status and official links, and how to prepare for your first 21 km. Arabic: https://3aashsports.com/races/half-marathons.html
-- [5K and 10K races in Egypt and the Gulf 2027](https://3aashsports.com/races/5k-10k-en.html): 28 races with a 5K or 10K in Egypt, the UAE, Saudi Arabia, Qatar, Oman and Kuwait: dates, registration status and official links, and which distance to choose for a first race. Arabic: https://3aashsports.com/races/5k-10k.html
-- [Triathlons in Egypt and the Gulf 2027](https://3aashsports.com/races/triathlons-en.html): 13 triathlons in Egypt, the UAE, Saudi Arabia, Qatar and Oman, from Olympic to full distance, with dates, registration status and official links. Arabic: https://3aashsports.com/races/triathlons.html
+- [Running races and marathons in Egypt 2027](https://3aashsports.com/races/egypt-en.html): Dates for 18 events in Egypt in 2027 (Luxor, Cairo, Giza and Sharm El Sheikh), with distances, prices, registration status and the organiser’s official link for each one. Arabic: https://3aashsports.com/races/egypt.html
+- [Running races and sports events in the UAE 2027](https://3aashsports.com/races/uae-en.html): Cyber Run & Ride Abu Dhabi, THEEB8 Abu Dhabi, Trellis Hospital Community Run 3, Dubai, January and more: 42 events coming up in the UAE, with dates, distances, registration status and official links. Arabic: https://3aashsports.com/races/uae.html
+- [Running races and triathlons in Saudi Arabia 2027](https://3aashsports.com/races/saudi-arabia-en.html): Ma’alem Madinah Marathon, AlUla Trail Race, Al Ahsa Runs Half Marathon: 5 events in Saudi Arabia, with dates, distances, registration status and official links. Arabic: https://3aashsports.com/races/saudi-arabia.html
+- [Running races and triathlons in Qatar 2027](https://3aashsports.com/races/qatar-en.html): When and where are races held in Qatar? The 10K Sports Race, Doha, Flat White Triathlon Doha, Doha Marathon by Ooredoo, with dates, registration status and official links. Arabic: https://3aashsports.com/races/qatar.html
+- [Running races and triathlons in Oman 2027](https://3aashsports.com/races/oman-en.html): Oman Triathlon Championship: Al Mussanah, Oman Desert Marathon, Peak Impact Charity Mountain Run: 9 events coming up in Oman in 2027, with dates, distances, registration status and official links. Arabic: https://3aashsports.com/races/oman.html
+- [Upcoming marathons in Egypt and the Gulf 2027](https://3aashsports.com/races/marathons-en.html): Full marathons coming up in Egypt, the UAE, Saudi Arabia, Qatar, Oman, Jordan and Kuwait: 10 races with dates, registration status, official links and how long to prepare. Arabic: https://3aashsports.com/races/marathons.html
+- [Half marathons in Egypt and the Gulf 2027](https://3aashsports.com/races/half-marathons-en.html): 23 races with a half marathon in Egypt, the UAE, Saudi Arabia, Qatar, Oman and Kuwait, with dates, registration status and official links, and how to prepare for your first 21 km. Arabic: https://3aashsports.com/races/half-marathons.html
+- [5K and 10K races in Egypt and the Gulf 2027](https://3aashsports.com/races/5k-10k-en.html): 49 races with a 5K or 10K in Egypt, the UAE, Saudi Arabia, Qatar, Oman and Kuwait: dates, registration status and official links, and which distance to choose for a first race. Arabic: https://3aashsports.com/races/5k-10k.html
+- [Triathlons in Egypt and the Gulf 2027](https://3aashsports.com/races/triathlons-en.html): 15 triathlons in Egypt, the UAE, Saudi Arabia, Qatar and Oman, from Olympic to full distance, with dates, registration status and official links. Arabic: https://3aashsports.com/races/triathlons.html
 
 ## Guides
 - [How to start exercising from zero](https://3aashsports.com/start-exercising-en.html): Never trained, or stopped years ago? Start with 15–20 minutes of brisk walking three times a week. A 4-week plan, home strength moves, and when to ask your doctor. Arabic: https://3aashsports.com/start-exercising.html
 - [Your first 5K: a beginner running plan](https://3aashsports.com/first-5k-en.html): From walking to running 5 km non-stop in about 8 weeks: three run-walk sessions a week. The week-by-week plan, shoes and heat, and how to choose your first 5K race in Egypt. Arabic: https://3aashsports.com/first-5k.html
 
-## Training groups in Egypt (last checked 23 December 2026)
+## Training groups in Egypt (last checked 31 December 2026)
 These are independent groups and academies, not run by 3aash Sports. Times change, so confirm with the organiser. Contacts are on [the page](https://3aashsports.com/training-groups-en.html).
 - 1000 Running Points (1000 نقطة جري), a Ministry of Youth and Sports initiative since 6 November 2026: free running and walking meet-ups every Friday; the first phase has 38 points in 21 governorates.
 - Outrunners Club: running. Mostly New Cairo and Rehab; the place changes every week. Friday mornings, check-in 7:45, and a track session on Tuesdays. Free. Newcomers welcome.
 - JAthletes: running. Hyde Out, Hyde Park, New Cairo. Every Tuesday, 7:30 pm. Free. Newcomers welcome.
 - MVMNT: running. New Cairo, a different place each week. Every Friday, meet 9:00, run 9:30 am. Cost not stated, ask them. Newcomers welcome.
-- Run & Roast: running. New Cairo; the place is posted on Instagram. Every Friday, meet 8:30 am. Cost not stated, ask them. Newcomers? Not stated, ask them.
+- Run & Roast: running. New Cairo; the place is posted on Instagram. Every Friday, meet 8:30 am. Cost not stated, ask them. Newcomers welcome.
 - Madinaty Runners: running. Madinaty: Central Park or 929 The Strip. Mondays and Fridays; the time is shared in the WhatsApp group. Cost not stated, ask them. Newcomers? Not stated, ask them.
 - ARCairo (adidas Runners Cairo): running. New Cairo and Sheikh Zayed; each place is announced. Dates are posted on Instagram. Cost not stated, ask them. Newcomers welcome.
-- Alpha Running Club: running. New Cairo. Dates are posted on Instagram. Cost not stated, ask them. Newcomers welcome.
+- Alpha Running Club: running. New Cairo and Wadi Degla; the place changes. Dates are posted on Instagram. Cost not stated, ask them. Newcomers welcome.
 - Project Run Club: running. New Cairo: Waterway 1 and O1. Friday or Saturday, warm-up 7:30 am (summer times). Cost not stated, ask them. Newcomers? Not stated, ask them. No recent activity seen, confirm first.
 - Egreeha Run Club: running. Cairo; the place is not on their page. Wednesday 7:00 pm and Friday 9:00 am. Free on Wednesdays; Fridays need the club bandana or a ticket. You need a referral from a member.
 - In Motion Club: running. Mostly Mamsha El Zamalek, sometimes Hyde Park New Cairo. Saturday mornings, gather 7:30, start 8:00. Free. Newcomers welcome.
@@ -59,19 +59,19 @@ These are independent groups and academies, not run by 3aash Sports. Times chang
 - Zamalek Runners: running. Zamalek. Friday, 7:00 am. Cost not stated, ask them. Newcomers? Not stated, ask them. No recent activity seen, confirm first.
 - Run Qairo: running. Many places, including the Nile in Zamalek. See the schedule on Instagram. Cost not stated, ask them. Newcomers? Not stated, ask them.
 - Sub 3 Club: running. Zamalek: the Gezira Youth Centre track and around it. Mon, Wed and Fri 6:30 am, Sat 6:45 am; the schedule is posted weekly. Cost not stated, ask them. For experienced people.
-- NGRY Running Club: running. New Giza, sometimes Zamalek. Fridays, around 9:00 am. Cost not stated, ask them. Newcomers? Not stated, ask them.
+- NGRY Running Club: running. New Giza, sometimes Zamalek. Fridays, around 9:00 or 10:00 am. Cost not stated, ask them. Newcomers? Not stated, ask them.
 - Power Up Running: running. Sheikh Zayed. Every Friday, 8:00 am. Cost not stated, ask them. Newcomers? Not stated, ask them.
 - MRC: running. Mokattam. Every Monday; the time is announced on WhatsApp and Strava. Free. Newcomers welcome.
 - Unbound Run: running. Mostly Mokattam, sometimes Maadi and New Cairo. Friday, 9:00 am; check the next date. Cost not stated, ask them. Newcomers welcome.
-- Jawa Fitness Club: running. Maadi, at CAC. Every Friday, 8:00 am. Cost not stated, ask them. Newcomers? Not stated, ask them.
+- Jawa Fitness Club: running. Maadi; the place changes: CAC or a café on Street 9. 8:00 am, on a Friday or a Saturday. Cost not stated, ask them. Newcomers? Not stated, ask them.
 - Go Run Club: running. Maadi Degla, in front of Grand Mall. Dates are posted on Instagram. Cost not stated, ask them. Newcomers? Not stated, ask them.
 - iFLAG Run Club: running. Maadi; the meeting point is sent to people who register. Dates are posted on Instagram. Cost not stated, ask them. Newcomers? Not stated, ask them.
-- Wadi Ibex: running. Wadi Degla Protectorate, Zahraa El Maadi entrance. Every Saturday 6:30 am, and one full-moon Friday a month at 5:30 pm. A small protectorate entry fee. Newcomers welcome.
-- Cairo Hash House Harriers: running, walking. Maadi: Ace Club, Midan Victoria. Every Friday; the time is not published. Cost not stated, ask them. Newcomers? Not stated, ask them. No recent activity seen, confirm first.
-- Maadi Athletes: running, triathlon. Maadi. No weekly schedule published. Cost not stated, ask them. Newcomers? Not stated, ask them.
+- Wadi Ibex: running. Wadi Degla Protectorate, Zahraa El Maadi entrance. Every Saturday at 6:30 or 7:00 am, see the week’s post, and one full-moon Friday a month at 5:30 pm. A small protectorate entry fee. Newcomers welcome.
+- Cairo Hash House Harriers: running, walking. Maadi: Ace Club, Midan Victoria. Every Friday; the last time they gave was 4:00 pm (October 2026), so check first. Cost not stated, ask them. Newcomers welcome. No recent activity seen, confirm first.
+- Maadi Athletes: running, triathlon. Maadi. No weekly schedule published. Cost not stated, ask them. Newcomers? Not stated, ask them. No recent activity seen, confirm first.
 - Ignite Run Club: running. Cairo; the place is not published. Schedule not published; ask when you register. Cost not stated, ask them. Newcomers welcome.
 - Runner’s High Movement: running. Cairo; the place is posted on Instagram. Fridays; the time is announced each week. Cost not stated, ask them. Newcomers? Not stated, ask them.
-- Show Up: running. New Cairo, Dokki and other places. Dates are posted on Instagram. Cost not stated, ask them. Newcomers welcome.
+- Show Up: running. New Cairo, Dokki, Nasr City and other places. Dates are posted on Instagram. Cost not stated, ask them. Newcomers welcome.
 - (not) a run club: running. Sheikh Zayed and October, from Seven Fortunes cafés. Saturday, 9:00 am. Cost not stated, ask them. Newcomers? Not stated, ask them. No recent activity seen, confirm first.
 - Run for Her (HERS): running. The last one was at Mamsha Ahl Misr. No fixed day; dates are posted on Instagram. Cost not stated, ask them. Newcomers? Not stated, ask them.
 - Cairo Morning Club: walking, cycling. Different places in Cairo. Dates are posted on Instagram. Cost not stated, ask them. Newcomers? Not stated, ask them.
@@ -82,6 +82,7 @@ These are independent groups and academies, not run by 3aash Sports. Times chang
 - Montazah Runners (منتزه رانرز): running. Montazah, Alexandria. Fridays and Tuesdays, according to an old article on their site. Cost not stated, ask them. Newcomers welcome. No recent activity seen, confirm first.
 - Suez Runners: running, walking. The parking at the start of the Corniche, on the Renaissance cinema side. Friday 7:30 am, and Tuesday 6:45 pm in Port Tawfik. Cost not stated, ask them. Newcomers welcome.
 - Dahab Run Club: running. Dahab: from the Light House to the Laguna. Every Saturday, 7:30 am (6:45 from June to September). Free or by donation. Newcomers welcome.
+- Mansoura Runners (منصورة رانرز): running. Hawar Sports Club, the lower Mashaya, behind the main gate. Sunday, Tuesday, Thursday and Friday, 6:30 am. Free. Newcomers welcome.
 - Hurghada Runners: running. Hurghada. No dates published; ask on Strava. Cost not stated, ask them. Newcomers? Not stated, ask them.
 - Rehab Cycling Team (RCT): cycling. The cinema parking, Mall 1, Rehab. Saturday afternoon easy ride for beginners; Friday morning longer training ride for over-16s. Free. Newcomers welcome.
 - Tagamo3 Cycleholics: cycling. New Cairo. Monday 7:30 pm, and also Friday and Saturday. The Monday ride is free; rental and lessons are paid. Newcomers welcome.
@@ -92,6 +93,7 @@ These are independent groups and academies, not run by 3aash Sports. Times chang
 - Bike Zone Egypt: cycling. Cairo; each place is announced. Dates are posted on their page. Cost not stated, ask them. Newcomers? Not stated, ask them.
 - Soft Roads: cycling. Alexandria. Every Friday. Cost not stated, ask them. Newcomers welcome.
 - Alex Bike Forever: cycling. Alexandria. The day is not published. Cost not stated, ask them. Newcomers? Not stated, ask them.
+- United Leaders Cycling Group: cycling. San Stefano, Alexandria. Friday, Saturday and Sunday; the time is not published. Cost not stated, ask them. Newcomers? Not stated, ask them.
 - Zag Cyclists: cycling. Their base next to the railway station, Zagazig. Friday, meet 8:00, move 8:30 am. 100 EGP with a bike, water and vest; you can bring your own bike. Newcomers welcome.
 - Cairo Cyclists Club: cycling. The front gate of CAC, Maadi. Friday between 5 and 6 am, depending on the season. Cost not stated, ask them. For experienced people. No recent activity seen, confirm first.
 - MS Swimming Academy: swimming. Sheikh Zayed (El Karma Club), Nasr City (Police Guest House), Maadi (Olympic Center), New Cairo (Vertex), Heliopolis (The Guard hotel). Full timetable and booking on their site. Paid, ask for the price. Beginners welcome.
@@ -114,53 +116,90 @@ These are independent groups and academies, not run by 3aash Sports. Times chang
 - Velocity Triathlon: triathlon, running, swimming, cycling. Alexandria Sporting Club. Times after you register. Paid, ask for the price. Beginners welcome.
 - Tenacity Coaching: triathlon. Online. Around your schedule. Paid, ask for the price. Beginners welcome.
 
-## Upcoming races and events (list updated 26 December 2026; each race page gives the date its details were last checked)
+## Upcoming races and events (list updated 31 December 2026; each race page gives the date its details were last checked)
 - [The 10K Sports Race, Doha 2027](https://3aashsports.com/events/the10k-gewan-island-doha-2027-en.html): 2 January 2027, Doha, Qatar, 5 and 10 km
+- [Cyber Run & Ride Abu Dhabi 2027](https://3aashsports.com/events/cyber-run-ride-abu-dhabi-2027-en.html): 8 January 2027, Abu Dhabi, United Arab Emirates, 5, 10, 15, 21.1 and 40 km
 - [34th Egyptian Luxor Marathon](https://3aashsports.com/events/egyptian-luxor-marathon-2027-en.html): 8 January 2027, Luxor, Egypt, 5, 12, 21.1 and 42.2 km
+- [Flat White Triathlon Doha 2027](https://3aashsports.com/events/flat-white-triathlon-doha-2027-en.html): 8 January 2027, Doha, Qatar
+- [Ma’alem Madinah Marathon 2027](https://3aashsports.com/events/madinah-marathon-2027-en.html): 8 January 2027, Madinah, Saudi Arabia, 1, 5, 10, 21.1 and 42.2 km
 - [M squared | AlphaX Cairo 2027](https://3aashsports.com/events/msquared-alphax-cairo-2027-en.html): 8 January 2027, Cairo, Egypt
 - [Oman Triathlon Championship: Al Mussanah 2027](https://3aashsports.com/events/oman-triathlon-al-mussanah-2027-en.html): 8 January 2027, Al Mussanah, Oman
+- [Al Kout Run Kuwait 2027](https://3aashsports.com/events/al-kout-run-kuwait-2027-en.html): 9 January 2027, Fahaheel, Kuwait, 5 and 10 km
+- [Kuwait Sports Day 2027](https://3aashsports.com/events/kuwait-sports-day-2027-en.html): 9 January 2027, Kuwait City, Kuwait, 5 km
 - [Oman Desert Marathon 2027](https://3aashsports.com/events/oman-desert-marathon-2027-en.html): 9 January 2027, Bidiyah, Oman, 2.5, 5, 10, 21.1 and 42.2 km
 - [THEEB8 Abu Dhabi 2027](https://3aashsports.com/events/theeb8-abu-dhabi-2027-en.html): 9 January 2027, Abu Dhabi, United Arab Emirates
+- [Trellis Hospital Community Run 3, Dubai, January 2027](https://3aashsports.com/events/trellis-community-run-3-dubai-2027-en.html): 10 January 2027, Dubai, United Arab Emirates, 2.5, 5, 10 and 15 km
+- [Tristar Community Run Abu Dhabi 2027](https://3aashsports.com/events/tristar-community-run-abu-dhabi-2027-en.html): 10 January 2027, Abu Dhabi, United Arab Emirates, 1, 2.5 and 5 km
+- [Tristar Community Run Fujairah 2027](https://3aashsports.com/events/tristar-community-run-fujairah-2027-en.html): 10 January 2027, Fujairah, United Arab Emirates, 1, 3 and 5 km
 - [Tristar Half Marathon Dubai 2027](https://3aashsports.com/events/tristar-half-marathon-dubai-2027-en.html): 10 January 2027, Dubai, United Arab Emirates, 3, 5, 10 and 21.1 km
 - [Umm Al Quwain Half Marathon 2027](https://3aashsports.com/events/umm-al-quwain-half-marathon-2027-en.html): 10 January 2027, Umm Al Quwain, United Arab Emirates, 1.6, 5, 10 and 21.1 km
 - [Doha Marathon by Ooredoo 2027](https://3aashsports.com/events/doha-marathon-2027-en.html): 15 January 2027, Doha, Qatar, 5, 10, 21.1 and 42.2 km
+- [HYBRDX Dubai 2027](https://3aashsports.com/events/hybrdx-dubai-2027-en.html): 15 January 2027, Dubai, United Arab Emirates
 - [Peak Impact Charity Mountain Run 2027](https://3aashsports.com/events/peak-impact-jabal-akhdar-2027-en.html): 15 January 2027, Jabal Al Akhdar, Oman, 21.1 km
+- [The Run for Upper Egypt 2027](https://3aashsports.com/events/run-for-upper-egypt-2027-en.html): 15 January 2027, Giza, Egypt, 5 and 10 km
+- [Poseidon New Year Swim Challenge Kuwait 2027](https://3aashsports.com/events/poseidon-new-year-swim-kuwait-2027-en.html): 16 January 2027, Kuwait City, Kuwait
 - [RAK Tri 113 + 76 2027](https://3aashsports.com/events/rak-tri-113-2027-en.html): 16 January 2027, Ras Al Khaimah, United Arab Emirates
 - [26th Dubai Marathon](https://3aashsports.com/events/dubai-marathon-2027-en.html): 17 January 2027, Dubai, United Arab Emirates, 4, 10 and 42.2 km
 - [Ras Al Khaimah Triathlon 2027](https://3aashsports.com/events/ras-al-khaimah-triathlon-2027-en.html): 17 January 2027, Ras Al Khaimah, United Arab Emirates
 - [AlUla Trail Race 2027](https://3aashsports.com/events/alula-trail-race-2027-en.html): 21 January 2027, AlUla, Saudi Arabia, 1.6, 3, 10, 23, 50 and 100 km
+- [Al Ahsa Runs Half Marathon 2027](https://3aashsports.com/events/ahsa-run-half-marathon-2027-en.html): 23 January 2027, Al Ahsa, Saudi Arabia, 1, 5 and 21.1 km
+- [Khatwa Youth Run Sharjah 2027](https://3aashsports.com/events/khatwa-youth-run-sharjah-2027-en.html): 23 January 2027, Sharjah, United Arab Emirates, 1, 2.5 and 5 km
+- [KPC Run Kuwait 2027](https://3aashsports.com/events/kpc-run-kuwait-2027-en.html): 23 January 2027, Kuwait City, Kuwait, 5 km
 - [Kuwait Marathon 2027](https://3aashsports.com/events/kuwait-marathon-2027-en.html): 23 January 2027, Kuwait City, Kuwait, 5, 10, 21.1 and 42.2 km
 - [OCEANMAN Dubai 2027](https://3aashsports.com/events/oceanman-dubai-2027-en.html): 23 January 2027, Dubai, United Arab Emirates
 - [Burj2Burj Half Marathon 2027](https://3aashsports.com/events/burj2burj-half-marathon-2027-en.html): 24 January 2027, Dubai, United Arab Emirates, 21.1 km
+- [Make-A-Wish Run Abu Dhabi 2027](https://3aashsports.com/events/make-a-wish-run-abu-dhabi-2027-en.html): 24 January 2027, Abu Dhabi, United Arab Emirates, 3, 5 and 10 km
 - [Masfout Trail Run 2027](https://3aashsports.com/events/masfout-trail-run-2027-en.html): 24 January 2027, Masfout, United Arab Emirates, 10 and 24 km
+- [FIP Beyond Padel Sharm El Sheikh 2027](https://3aashsports.com/events/fip-beyond-sharm-el-sheikh-2027-en.html): 28 January 2027, Sharm El Sheikh, Egypt
 - [Experience Oman Muscat Marathon 2027](https://3aashsports.com/events/muscat-marathon-2027-en.html): 29 January 2027, Muscat, Oman, 5, 10, 21.1 and 42.2 km
 - [QOC Half Marathon 2027](https://3aashsports.com/events/qoc-half-marathon-2027-en.html): 29 January 2027, Lusail, Qatar, 1, 5, 10 and 21.1 km
 - [Challenge Al Mugheirah 2027 (formerly Sir Bani Yas)](https://3aashsports.com/events/challenge-sir-bani-yas-2027-en.html): 30 January 2027, Al Mugheirah, United Arab Emirates
+- [G.O.A.T. Ultra Trail Race Ras Al Khaimah 2027](https://3aashsports.com/events/goat-ultra-trail-ras-al-khaimah-2027-en.html): 30 January 2027, Ras Al Khaimah, United Arab Emirates, 2, 5, 10, 20, 30, 50 and 100 km
+- [OnePulse Abu Dhabi 2027](https://3aashsports.com/events/onepulse-abu-dhabi-2027-en.html): 30 January 2027, Abu Dhabi, United Arab Emirates
 - [Ras Al Khaimah Half Marathon 2027](https://3aashsports.com/events/ras-al-khaimah-half-marathon-2027-en.html): 30 January 2027, Ras Al Khaimah, United Arab Emirates, 2, 5, 10 and 21.1 km
+- [SKECHERS Performance Run 2, Dubai, January 2027](https://3aashsports.com/events/skechers-performance-run-2-dubai-2027-en.html): 31 January 2027, Dubai, United Arab Emirates, 3, 5, 10 and 16 km
 - [IRONLADY Egypt 2027 — women’s 5 km](https://3aashsports.com/events/ironlady-egypt-2027-en.html): 5 February 2027, Sharm El Sheikh, Egypt, 5 km
 - [MANSTAR Egypt 2027 — 5 km](https://3aashsports.com/events/manstar-egypt-2027-en.html): 5 February 2027, Sharm El Sheikh, Egypt, 5 km
+- [Oman Roller Race 2027](https://3aashsports.com/events/oman-roller-race-2027-en.html): 5 February 2027, Muscat, Oman
 - [Saqqara Half Marathon 2027](https://3aashsports.com/events/saqqara-half-marathon-2027-en.html): 5 February 2027, Giza, Egypt, 5, 10 and 21.1 km
+- [STARKIDS Egypt 2027](https://3aashsports.com/events/starkids-egypt-2027-en.html): 5 February 2027, Sharm El Sheikh, Egypt
 - [SWIMSTAR One Mile Egypt 2027](https://3aashsports.com/events/swimstar-one-mile-egypt-2027-en.html): 5 February 2027, Sharm El Sheikh, Egypt
+- [Doha 2 Khor Relay Race (D2K) 2027](https://3aashsports.com/events/doha-2-khor-relay-2027-en.html): 6 February 2027, Doha, Qatar, 33 km
 - [IRONMAN 70.3 Muscat 2027](https://3aashsports.com/events/ironman-70-3-muscat-2027-en.html): 6 February 2027, Muscat, Oman
 - [IRONSTAR 113 Egypt 2027](https://3aashsports.com/events/ironstar-113-egypt-2027-en.html): 6 February 2027, Sharm El Sheikh, Egypt
 - [IRONSTAR Olympic Distance Egypt 2027](https://3aashsports.com/events/ironstar-olympic-egypt-2027-en.html): 6 February 2027, Sharm El Sheikh, Egypt
+- [M1 Run Dubai 2027](https://3aashsports.com/events/m1-run-dubai-2027-en.html): 6 February 2027, Dubai, United Arab Emirates
 - [Riyadh Marathon 2027](https://3aashsports.com/events/riyadh-marathon-2027-en.html): 6 February 2027, Riyadh, Saudi Arabia, 5, 10, 21.1 and 42.2 km
+- [Sugar Rush Colour Run Doha 2027](https://3aashsports.com/events/sugar-rush-colour-run-doha-2027-en.html): 6 February 2027, Doha, Qatar, 2.5 and 5 km
+- [Desert Palm X-Country Run 2, Dubai, February 2027](https://3aashsports.com/events/desert-palm-cross-country-february-2027-en.html): 7 February 2027, Dubai, United Arab Emirates, 3, 5, 10 and 15 km
 - [Run for Your Life Dubai 2027](https://3aashsports.com/events/run-for-your-life-dubai-2027-en.html): 7 February 2027, Dubai, United Arab Emirates, 1 and 5 km
 - [Spinneys Dubai 92 Cycle Challenge 2027](https://3aashsports.com/events/spinneys-dubai-92-cycle-challenge-2027-en.html): 7 February 2027, Dubai, United Arab Emirates
+- [NBK Ramadan Challenge Kuwait 2027](https://3aashsports.com/events/nbk-ramadan-challenge-kuwait-2027-en.html): 12 February 2027, Kuwait City, Kuwait
+- [AlQabas Ramadan Padel Tournament 2027](https://3aashsports.com/events/alqabas-ramadan-padel-kuwait-2027-en.html): 13 February 2027, Kuwait City, Kuwait
+- [Trellis Hospital Community Run 4, Dubai, February 2027](https://3aashsports.com/events/trellis-community-run-4-dubai-2027-en.html): 13 February 2027, Dubai, United Arab Emirates, 2.5, 5, 10 and 15 km
+- [Escape the City Muscat 2027](https://3aashsports.com/events/escape-the-city-muscat-2027-en.html): 25 February 2027, Muscat, Oman
 - [Step of Life Marathon Dubai 2027](https://3aashsports.com/events/step-of-life-dubai-2027-en.html): 27 February 2027, Dubai, United Arab Emirates, 1, 1.5, 3 and 5 km
+- [SKECHERS Performance Night Run 3, Dubai, March 2027](https://3aashsports.com/events/skechers-night-run-dubai-march-2027-en.html): 3 March 2027, Dubai, United Arab Emirates, 3, 5 and 10 km
 - [Oceanic Khorfakkan Triathlon, March 2027](https://3aashsports.com/events/khorfakkan-triathlon-march-2027-en.html): 14 March 2027, Khorfakkan, United Arab Emirates
 - [Taking Souls Ultra Kuwait 2027](https://3aashsports.com/events/taking-souls-ultra-kuwait-2027-en.html): 19 March 2027, Mishref, Kuwait
 - [ARENA Open Water Swim Dubai, March 2027](https://3aashsports.com/events/arena-open-water-swim-dubai-march-2027-en.html): 20 March 2027, Dubai, United Arab Emirates
 - [IRONMAN 70.3 Doha 2027](https://3aashsports.com/events/ironman-70-3-doha-2027-en.html): 20 March 2027, Doha, Qatar
 - [L’Étape Dubai by Tour de France 2027](https://3aashsports.com/events/letape-dubai-2027-en.html): 20 March 2027, Dubai, United Arab Emirates
+- [Saracen Race Kuwait 2027](https://3aashsports.com/events/saracen-race-kuwait-2027-en.html): 20 March 2027, Kuwait City, Kuwait
+- [SKECHERS Beach Park Run 2, Dubai, March 2027](https://3aashsports.com/events/skechers-beach-park-run-dubai-march-2027-en.html): 20 March 2027, Dubai, United Arab Emirates, 2.5, 5 and 10 km
 - [Dubai Investments Green Run 2027](https://3aashsports.com/events/dubai-investments-green-run-2027-en.html): 21 March 2027, Dubai, United Arab Emirates, 3 and 5 km
+- [GRIT+TONIC Triathlon Mamzar Race 2, Dubai, March 2027](https://3aashsports.com/events/grit-tonic-triathlon-mamzar-march-2027-en.html): 21 March 2027, Dubai, United Arab Emirates
 - [Palm Jumeirah Half Marathon 2027](https://3aashsports.com/events/palm-jumeirah-half-marathon-2027-en.html): 21 March 2027, Dubai, United Arab Emirates, 1, 10 and 21.1 km
 - [Expo City Dubai Half Marathon 2027](https://3aashsports.com/events/expo-city-dubai-half-marathon-2027-en.html): 28 March 2027, Dubai, United Arab Emirates, 5, 10, 16 and 21.1 km
+- [Mushrif Park Run 1, Dubai, March 2027](https://3aashsports.com/events/mushrif-park-run-dubai-march-2027-en.html): 28 March 2027, Dubai, United Arab Emirates, 3, 5, 10 and 16 km
 - [Cairo Half Marathon 2027](https://3aashsports.com/events/cairo-half-marathon-2027-en.html): 2 April 2027, Cairo, Egypt, 5, 10 and 21.1 km
 - [Dead Sea Ultra Marathon 2027](https://3aashsports.com/events/dead-sea-ultra-marathon-2027-en.html): 2 April 2027, Dead Sea, Jordan
+- [OAKRUN Doha 2027](https://3aashsports.com/events/oakrun-doha-2027-en.html): 3 April 2027, Doha, Qatar, 1.5, 5 and 10 km
 - [Sharjah Triathlon 2027](https://3aashsports.com/events/sharjah-triathlon-2027-en.html): 4 April 2027, Sharjah, United Arab Emirates
 - [Jais Ride 2027](https://3aashsports.com/events/jais-ride-2027-en.html): 10 April 2027, Ras Al Khaimah, United Arab Emirates
+- [Seamenrace Hamata Kitesurfing 2027](https://3aashsports.com/events/seamenrace-hamata-2027-en.html): 12 April 2027, Hamata, Egypt
 - [T100 Saudi Arabia Amateur Races, Jeddah 2027](https://3aashsports.com/events/t100-saudi-arabia-jeddah-amateur-2027-en.html): 16 April 2027, Jeddah, Saudi Arabia
+- [Tam Peak Race Kuwait 2027](https://3aashsports.com/events/tam-peak-race-kuwait-2027-en.html): 24 April 2027, Kuwait City, Kuwait
 - [Sinai Mountain Challenge 2027](https://3aashsports.com/events/sinai-mountain-challenge-2027-en.html): 29 April 2027, Saint Catherine, Egypt
 - [Petra Desert Marathon 2027](https://3aashsports.com/events/petra-desert-marathon-2027-en.html): 4 September 2027, Petra, Jordan, 25 and 42.2 km
 - [Amman International Marathon 2027](https://3aashsports.com/events/amman-marathon-2027-en.html): 1 October 2027, Amman, Jordan

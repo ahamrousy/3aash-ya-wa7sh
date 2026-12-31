@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:skechers-beach-park-run-dubai-march-2027@3aashsports.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:SKECHERS Beach Park Run 2\, Dubai\, March 2027 | سباق سكي
+ تشرز في حديقة شاطئ الممزر، مارس 2027
+LOCATION:Al Mamzar Beach Park\, Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/skechers-beach-park-run-dubai-march-20
+ 27-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/skechers_beach_park_run_2_8751
+END:VEVENT
+END:VCALENDAR

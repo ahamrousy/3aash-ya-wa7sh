@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sugar-rush-colour-run-doha-2027@3aashsports.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Sugar Rush Colour Run Doha 2027 | سباق الألوان الخ
+ يري Sugar Rush في الدوحة 2027
+LOCATION:Al Shaqab\, Doha\, Qatar
+URL:https://3aashsports.com/events/sugar-rush-colour-run-doha-2027-en.htm
+ l
+DESCRIPTION:Confirm the date with the organiser: https://www.z-adventures
+ .org/sugar-rush.html
+END:VEVENT
+END:VCALENDAR

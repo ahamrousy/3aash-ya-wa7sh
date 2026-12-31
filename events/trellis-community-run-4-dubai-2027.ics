@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:trellis-community-run-4-dubai-2027@3aashsports.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:Trellis Hospital Community Run 4\, Dubai\, February 2027 | سبا
+ ق تريليس المجتمعي في دبي، فبراير 2027
+LOCATION:The Ripe Market\, Academy Park\, Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/trellis-community-run-4-dubai-2027-en.
+ html
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/community_run_the_ripe_market_run_4_202627_8796
+END:VEVENT
+END:VCALENDAR

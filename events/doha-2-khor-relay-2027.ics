@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:doha-2-khor-relay-2027@3aashsports.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Doha 2 Khor Relay Race (D2K) 2027 | سباق الدوحة – ا
+ لخور D2K 2027
+LOCATION:Doha\, Qatar
+URL:https://3aashsports.com/events/doha-2-khor-relay-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://my.raceresult.co
+ m/438714/
+END:VEVENT
+END:VCALENDAR

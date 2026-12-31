@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fip-beyond-sharm-el-sheikh-2027@3aashsports.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270131
+SUMMARY:FIP Beyond Padel Sharm El Sheikh 2027 | بطولة FIP Beyond ل
+ لبادل في شرم الشيخ 2027
+LOCATION:Sharm Padel Hub\, Sharm El Sheikh\, Egypt
+URL:https://3aashsports.com/events/fip-beyond-sharm-el-sheikh-2027-en.htm
+ l
+DESCRIPTION:Confirm the date with the organiser: https://www.padelfip.com
+ /events/fip-beyond-b3-sharm-el-sheikh-2027/
+END:VEVENT
+END:VCALENDAR

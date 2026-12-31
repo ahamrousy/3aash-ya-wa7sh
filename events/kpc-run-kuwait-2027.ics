@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:kpc-run-kuwait-2027@3aashsports.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:KPC Run Kuwait 2027 | سباق KPC في الكويت 2027
+LOCATION:Shuwaikh Beach\, Kuwait City\, Kuwait
+URL:https://3aashsports.com/events/kpc-run-kuwait-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://suffix.events/en
+ /events/details/943
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:oman-roller-race-2027@3aashsports.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Oman Roller Race 2027 | سباق عُمان للتزلج بالع
+ جلات 2027
+LOCATION:Muscat Speedway\, Muscat\, Oman
+URL:https://3aashsports.com/events/oman-roller-race-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://my.raceresult.co
+ m/441403/
+END:VEVENT
+END:VCALENDAR

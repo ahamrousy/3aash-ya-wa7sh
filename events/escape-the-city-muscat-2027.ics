@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:escape-the-city-muscat-2027@3aashsports.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270227
+SUMMARY:Escape the City Muscat 2027 | سباق الحواجز Escape the 
+ City في مسقط 2027
+LOCATION:Wadi Qurum\, Muscat\, Oman
+URL:https://3aashsports.com/events/escape-the-city-muscat-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/escape_the_city_muscat_8956
+END:VEVENT
+END:VCALENDAR

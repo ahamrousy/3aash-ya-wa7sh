@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nbk-ramadan-challenge-kuwait-2027@3aashsports.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270222
+SUMMARY:NBK Ramadan Challenge Kuwait 2027 | تحدي بنك الكويت 
+ الوطني الرمضاني 2027
+LOCATION:Kuwait City\, Kuwait
+URL:https://3aashsports.com/events/nbk-ramadan-challenge-kuwait-2027-en.h
+ tml
+DESCRIPTION:Confirm the date with the organiser: https://suffix.events/en
+ /events/details/917
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:saracen-race-kuwait-2027@3aashsports.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Saracen Race Kuwait 2027 | سباق ساراسن للحواجز 
+ في الكويت 2027
+LOCATION:Kuwait City\, Kuwait
+URL:https://3aashsports.com/events/saracen-race-kuwait-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://suffix.events/en
+ /events/details/867
+END:VEVENT
+END:VCALENDAR

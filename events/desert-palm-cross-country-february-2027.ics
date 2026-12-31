@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:desert-palm-cross-country-february-2027@3aashsports.com
+DTSTAMP:20261231T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Desert Palm X-Country Run 2\, Dubai\, February 2027 | سباق د
+ يزرت بالم الريفي في دبي، فبراير 2027
+LOCATION:Melia Desert Palm Hotel\, Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/desert-palm-cross-country-february-202
+ 7-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/desert_palm_x_country_run_2_8749
+END:VEVENT
+END:VCALENDAR
