@@ -18,10 +18,10 @@
     'Egypt': ['EG', 'مصر'], 'United Arab Emirates': ['AE', 'الإمارات'], 'Saudi Arabia': ['SA', 'السعودية'],
     'Qatar': ['QA', 'قطر'], 'Oman': ['OM', 'عُمان'], 'Kuwait': ['KW', 'الكويت'], 'Bahrain': ['BH', 'البحرين'],
     'Jordan': ['JO', 'الأردن'], 'Iraq': ['IQ', 'العراق'], 'Yemen': ['YE', 'اليمن'], 'Lebanon': ['LB', 'لبنان'],
-    'Morocco': ['MA', 'المغرب'], 'Tunisia': ['TN', 'تونس'], 'Turkey': ['TR', 'تركيا']
+    'Morocco': ['MA', 'المغرب'], 'Algeria': ['DZ', 'الجزائر'], 'Tunisia': ['TN', 'تونس'], 'Libya': ['LY', 'ليبيا'], 'Sudan': ['SD', 'السودان'], 'Turkey': ['TR', 'تركيا']
   };
   /* The order countries are offered in: home first, then by number of races listed. */
-  var COUNTRY_ORDER = ['Egypt', 'United Arab Emirates', 'Saudi Arabia', 'Qatar', 'Oman', 'Jordan', 'Kuwait', 'Bahrain', 'Iraq', 'Yemen', 'Lebanon'];
+  var COUNTRY_ORDER = ['Egypt', 'United Arab Emirates', 'Saudi Arabia', 'Qatar', 'Oman', 'Jordan', 'Kuwait', 'Bahrain', 'Morocco', 'Algeria', 'Tunisia', 'Libya', 'Sudan', 'Iraq', 'Yemen', 'Lebanon'];
 
   var CITY_AR = {
     'Cairo': 'القاهرة', 'Giza': 'الجيزة', 'Dahshur, Giza': 'دهشور، الجيزة', 'El Gouna': 'الجونة', 'Sharm El Sheikh': 'شرم الشيخ',
@@ -32,6 +32,9 @@
     'Riyadh': 'الرياض', 'Jeddah': 'جدة', 'AlUla': 'العُلا', 'Dammam': 'الدمام', 'Khobar': 'الخبر', 'Al Khobar': 'الخبر', 'Taif': 'الطائف',
     'Doha': 'الدوحة', 'Lusail': 'لوسيل', 'Muscat': 'مسقط', 'Bidiyah': 'بدية', 'Salalah': 'صلالة',
     'Petra': 'البتراء', 'Wadi Rum': 'وادي رم', 'Amman': 'عمّان', 'Aqaba': 'العقبة', 'Dead Sea': 'البحر الميت',
+    'Casablanca': 'الدار البيضاء', 'Rabat': 'الرباط', 'Marrakech': 'مراكش', 'Agadir': 'أكادير', 'Tangier': 'طنجة', 'Fes': 'فاس', 'Ouarzazate': 'ورزازات', 'Essaouira': 'الصويرة',
+    'Algiers': 'الجزائر العاصمة', 'Oran': 'وهران', 'Constantine': 'قسنطينة', 'Annaba': 'عنابة', 'Tunis': 'تونس العاصمة', 'Carthage': 'قرطاج', 'Sousse': 'سوسة', 'Sfax': 'صفاقس', 'Djerba': 'جربة', 'Hammamet': 'الحمامات',
+    'Tripoli': 'طرابلس', 'Benghazi': 'بنغازي', 'Misrata': 'مصراتة', 'Khartoum': 'الخرطوم', 'Port Sudan': 'بورتسودان',
     'Kuwait City': 'مدينة الكويت', 'Manama': 'المنامة', 'Erbil': 'أربيل', 'Baghdad': 'بغداد',
     'Saint Catherine': 'سانت كاترين', 'Mishref': 'مشرف', 'Al Mussanah': 'المصنعة', 'Jabal Al Akhdar': 'الجبل الأخضر', 'Umm Al Quwain': 'أم القيوين', 'Masfout': 'مصفوت', 'Khorfakkan': 'خورفكان',
     'Hamata': 'حماطة', 'Madinah': 'المدينة المنورة', 'Al Ahsa': 'الأحساء', 'Fahaheel': 'الفحيحيل'

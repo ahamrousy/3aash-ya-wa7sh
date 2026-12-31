@@ -30,6 +30,7 @@
   var ALIAS = {
     'Egypt': 'egypt masr مصر', 'United Arab Emirates': 'uae emirates الامارات', 'Saudi Arabia': 'ksa saudi السعوديه المملكه',
     'Oman': 'oman سلطنه عمان', 'Qatar': 'qatar قطر', 'Jordan': 'jordan الاردن',
+    'Morocco': 'morocco maroc المغرب', 'Algeria': 'algeria algerie الجزائر', 'Tunisia': 'tunisia tunisie تونس', 'Libya': 'libya libye ليبيا', 'Sudan': 'sudan السودان',
     running: 'run running race marathon جري ركض سباق ماراثون مارثون', cycling: 'cycling bike ride عجل دراجات', swimming: 'swim swimming سباحه عوم',
     multisport: 'triathlon tri ironman duathlon ترايثلون ثلاثي ايرونمان ايرون مان', fitness: 'fitness crossfit لياقه'
   };
