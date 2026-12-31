@@ -772,6 +772,8 @@ nav.crumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wra
 .ftr__top { display: grid; gap: var(--s6); }
 .ftr__legal { border-block-start: 1px solid rgba(255,255,255,.18); padding-block-start: var(--s4); display: flex; flex-wrap: wrap; gap: var(--s1) var(--s5); justify-content: space-between; font-size: 1rem; }
 .ftr__legal p { margin: 0; }
+.ftr__dev a { display: inline-block; padding-block: 8px; margin-block: -8px; font-weight: 600; text-decoration: underline; text-underline-offset: .22em; }
+body[data-screen="form"] .ftr__dev, body[data-screen="done"] .ftr__dev { display: none; }
 .ftr--app { padding-block-start: var(--s5); }
 @media (min-width: 60rem) { .ftr--app { padding-block-end: var(--s5); } } .ftr--app p { margin: 0; }
 .ftr .ftr__row { display: flex; flex-wrap: wrap; gap: 0 var(--s5); margin-block-end: var(--s2); }
@@ -805,6 +807,7 @@ nav.crumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wra
 .btn--wa svg { width: 22px; height: 22px; fill: currentColor; flex: none; }
 /* The end of the page can always be scrolled clear of the button. */
 @media (max-width: 59.99rem) { .ftr { padding-block-end: calc(5.75rem + env(safe-area-inset-bottom)); } }
+@media (min-width: 60rem) { .ftr:not(.ftr--app) { padding-block-end: 5.75rem; } }
 
 /* The visit-statistics question (site.js). It stays above the bar and the WhatsApp button, and out of the form. */
 .consent { position: fixed; z-index: 26; inset-inline-start: var(--s4); inset-block-end: calc(var(--s4) + env(safe-area-inset-bottom)); max-width: 26rem; background: var(--surface); color: var(--ink); border: 1px solid var(--line-2); border-radius: var(--radius); box-shadow: var(--shadow); padding: var(--s4); font-size: 1rem; line-height: 1.5; }
@@ -835,7 +838,7 @@ body[data-screen="form"] .consent, body[data-screen="done"] .consent { display: 
 body[data-screen="form"] :is(.hdr__nav, .hdr__cta, .menu, .hdr__a--login, .stick, .ftr__top),
 body[data-screen="done"] :is(.hdr__nav, .hdr__cta, .menu, .hdr__a--login, .stick, .ftr__top) { display: none; }
 body[data-screen="form"] .ftr, body[data-screen="done"] .ftr { padding-block-start: var(--s4); }
-@media (min-width: 60rem) { body[data-screen="form"] .ftr, body[data-screen="done"] .ftr { padding-block-end: var(--s4); } }
+@media (min-width: 60rem) { body[data-screen="form"] .ftr.ftr, body[data-screen="done"] .ftr.ftr { padding-block-end: var(--s4); } }
 body[data-screen="form"] .ftr__legal, body[data-screen="done"] .ftr__legal { border: 0; padding: 0; }
 
 #screen-form { padding-block: var(--s4) var(--s6); }

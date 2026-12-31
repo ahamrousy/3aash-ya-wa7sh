@@ -317,6 +317,7 @@ window.I18N = {
     'footer.ig'      : 'إنستجرام',
     'footer.rights'  : 'عاش يا وحش',
     'footer.made'    : 'بيانات استمارتك عند فريقنا بس. ومفيش إعلانات هنا.',
+    'footer.dev'     : 'تصميم وتطوير',
 
     /* --- privacy page ----------------------------------------------------- */
     'pp.title'     : 'سياسة الخصوصية',
@@ -1348,6 +1349,7 @@ window.I18N = {
     'footer.ig'      : 'Instagram',
     'footer.rights'  : '3aash Sports',
     'footer.made'    : 'Your form data stays with our team only. No ads here.',
+    'footer.dev'     : 'Developed by',
 
     /* --- privacy page ----------------------------------------------------- */
     'pp.title'     : 'Privacy policy',
