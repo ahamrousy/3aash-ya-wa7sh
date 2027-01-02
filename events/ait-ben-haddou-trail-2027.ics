@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ait-ben-haddou-trail-2027@3aashsports.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270329
+SUMMARY:Morocco Trail Aït Ben Haddou 2027 | سباق آيت بن حدو 
+ الجبلي 2027
+LOCATION:Ksar Aït Ben Haddou\, Ouarzazate\, Morocco
+URL:https://3aashsports.com/events/ait-ben-haddou-trail-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://moroccotrail.com
+ /
+END:VEVENT
+END:VCALENDAR

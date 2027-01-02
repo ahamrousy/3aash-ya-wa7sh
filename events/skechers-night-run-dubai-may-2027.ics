@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:skechers-night-run-dubai-may-2027@3aashsports.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:SKECHERS Performance Night Run 5\, Dubai\, May 2027 | سباق س
+ كيتشرز الليلي في دبي، مايو 2027
+LOCATION:Meydan Royal Bridge\, Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/skechers-night-run-dubai-may-2027-en.h
+ tml
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/skechers_performance_night_run_5_8770
+END:VEVENT
+END:VCALENDAR

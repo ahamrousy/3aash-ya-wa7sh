@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:skechers-performance-run-3-dubai-2027@3aashsports.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:SKECHERS Performance Run 3 Dubai 2027 | سباق سكيتشرز P
+ erformance Run 3 في دبي 2027
+LOCATION:Meydan\, Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/skechers-performance-run-3-dubai-2027-
+ en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/skechers_performance_run_3_8756
+END:VEVENT
+END:VCALENDAR

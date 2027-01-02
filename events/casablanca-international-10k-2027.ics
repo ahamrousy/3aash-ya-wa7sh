@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:casablanca-international-10k-2027@3aashsports.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Casablanca International 10K 2027 | سباق الدار البي
+ ضاء الدولي 10 كم 2027
+LOCATION:Casablanca\, Morocco
+URL:https://3aashsports.com/events/casablanca-international-10k-2027-en.h
+ tml
+DESCRIPTION:Confirm the date with the organiser: https://www.10km-casabla
+ nca.ma/
+END:VEVENT
+END:VCALENDAR

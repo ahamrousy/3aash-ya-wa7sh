@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bouskoura-trail-2027@3aashsports.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:Bouskoura Forest Trail 2027 | سباق غابة بوسكورة 24
+  كم 2027
+LOCATION:Bouskoura Forest\, Casablanca\, Morocco
+URL:https://3aashsports.com/events/bouskoura-trail-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://bouskourasportfe
+ stival.com
+END:VEVENT
+END:VCALENDAR

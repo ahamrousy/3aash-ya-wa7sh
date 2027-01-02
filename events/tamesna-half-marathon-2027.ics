@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:tamesna-half-marathon-2027@3aashsports.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Tamesna International Half Marathon 2027 | نصف ماراثون 
+ تامسنا الدولي 2027
+LOCATION:Avenue Mohammed VI\, Portes de Tamesna\, Tamesna\, Morocco
+URL:https://3aashsports.com/events/tamesna-half-marathon-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://marathontamesna.
+ com/
+END:VEVENT
+END:VCALENDAR

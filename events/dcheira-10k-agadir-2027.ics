@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dcheira-10k-agadir-2027@3aashsports.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Dcheira 10K\, Agadir 2027 | سباق الدشيرة 10 كم في 
+ أكادير 2027
+LOCATION:Salle Omnisports\, Dcheira El Jihadia\, Agadir\, Morocco
+URL:https://3aashsports.com/events/dcheira-10k-agadir-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://10kmdcheira.com/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ultra-trail-amizmiz-2027@3aashsports.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270426
+SUMMARY:Ultra Trail Amizmiz 2027 | سباق أمزميز الجبلي 202
+ 7
+LOCATION:Amizmiz\, Morocco
+URL:https://3aashsports.com/events/ultra-trail-amizmiz-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.trailmaroc.c
+ om/ultra-trail-amizmiz/presentation.html
+END:VEVENT
+END:VCALENDAR

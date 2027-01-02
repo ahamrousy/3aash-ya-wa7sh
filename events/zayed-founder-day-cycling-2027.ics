@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:zayed-founder-day-cycling-2027@3aashsports.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Zayed The Founder Day Cycling Race 2027 | سباق يوم زاي
+ د المؤسس للدراجات 2027
+LOCATION:Hudayriyat Island\, Abu Dhabi\, United Arab Emirates
+URL:https://3aashsports.com/events/zayed-founder-day-cycling-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.hopasports.c
+ om/en/event/zayed-the-founder-day-cycling-race-2027
+END:VEVENT
+END:VCALENDAR

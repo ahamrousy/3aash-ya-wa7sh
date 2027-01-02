@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agafay-desert-trail-2027@3aashsports.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271122
+SUMMARY:Trail Marrakech Desert Agafay 2027 | سباق صحراء أكفا
+ ي للجري والدراجات 2027
+LOCATION:Camp Le Bédouin\, Agafay desert\, Marrakech\, Morocco
+URL:https://3aashsports.com/events/agafay-desert-trail-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.trailmaroc.c
+ om/
+END:VEVENT
+END:VCALENDAR

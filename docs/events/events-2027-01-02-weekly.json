@@ -1,0 +1,1955 @@
+[
+  {
+    "event_id": "marrakech-marathon-2027",
+    "title": {
+      "ar": "ماراثون مراكش الدولي 2027",
+      "en": "Marrakech International Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Marrakech",
+    "venue": "Avenue de la Ménara",
+    "start_date": "2027-01-30",
+    "end_date": "2027-01-31",
+    "start_time": "",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": 50,
+    "price_to": 300,
+    "currency": "MAD",
+    "price_note": {
+      "ar": "للمغاربة: نصف ماراثون 250 درهمًا، ماراثون 300. للأجانب: 60 و80 يورو. سباق 5 كم: 50 درهمًا في الموقع أو 5 يورو على الإنترنت",
+      "en": "Moroccans: half MAD 250, marathon MAD 300. Foreigners: EUR 60 and 80. The 5K: MAD 50 on site or EUR 5 online"
+    },
+    "registration_url": "https://www.marathonmarrakech.ma/registration",
+    "official_website": "https://www.marathonmarrakech.ma/",
+    "organizer": "Association Le Grand Atlas",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "42.2K, 21.1K, 5K",
+    "duration": {
+      "ar": "الحد الأقصى 5 ساعات ونصف للماراثون و3 ساعات لنصف الماراثون",
+      "en": "Limit: 5 h 30 min for the marathon, 3 h for the half"
+    },
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "سباق 5 كم مفتوح للجميع. نصف الماراثون يحتاج إلى أشهر من التدريب المنتظم.",
+      "en": "The 5K is open to everyone. The half marathon needs a few months of regular training."
+    },
+    "description": {
+      "ar": "الدورة 37 من أشهر ماراثون في المغرب، على مسار مستوٍ بين أسوار المدينة وحدائق المنارة والنخيل. سباق الجميع 5 كم يوم السبت 30 يناير الساعة 9:00 أمام الكتبية، والماراثون يوم الأحد 31 يناير الساعة 7:00 ونصف الماراثون الساعة 8:30.",
+      "en": "The 37th edition of Morocco’s best-known marathon, on a flat course past the city walls, the Menara gardens and the palm grove. The 5K for everyone is on Saturday 30 January at 9:00, facing the Koutoubia; on Sunday 31 January the marathon starts at 7:00 and the half at 8:30."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.marathonmarrakech.ma/course",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "tamesna-half-marathon-2027",
+    "title": {
+      "ar": "نصف ماراثون تامسنا الدولي 2027",
+      "en": "Tamesna International Half Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Tamesna",
+    "venue": "Avenue Mohammed VI, Portes de Tamesna",
+    "start_date": "2027-01-10",
+    "end_date": "",
+    "start_time": "10:00",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": 150,
+    "price_to": 150,
+    "currency": "MAD",
+    "price_note": "",
+    "registration_url": "https://inscription.racetimermorocco.com/evenement/EVT0089-8%C3%A8me-%C3%A9dition-du-semimarathon-international--de-tamesna",
+    "official_website": "https://marathontamesna.com/",
+    "organizer": "Semi Marathon Tamesna International",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "21.1K, 10K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 10 كم تحتاج إلى أسابيع قليلة من الجري المنتظم.",
+      "en": "The 10K needs a few weeks of regular running."
+    },
+    "description": {
+      "ar": "الدورة التاسعة في مدينة تامسنا قرب الرباط، بمسافتي 21.1 و10 كم. استلام الأرقام من متجر ديكاتلون حي الرياض في الرباط من 1 إلى 9 يناير، من 9:00 إلى 19:00.",
+      "en": "The 9th edition in Tamesna, near Rabat, over 21.1K and 10K. Collect your bib at Decathlon Hay Riad in Rabat from 1 to 9 January, 9:00 to 19:00."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://marathontamesna.com/inscription/",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "casa-downtown-race-2027",
+    "title": {
+      "ar": "سباق وسط الدار البيضاء 2027",
+      "en": "Casa Downtown Race 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Casablanca",
+    "venue": "Place Nevada",
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-10",
+    "start_time": "",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "2027-01-06",
+    "price_from": 140,
+    "price_to": 280,
+    "currency": "MAD",
+    "price_note": {
+      "ar": "5 أو 10 كم بـ 170 درهمًا، سباق الأطفال 140، ثنائي العائلة 280",
+      "en": "5K or 10K MAD 170, kids race MAD 140, family duo MAD 280"
+    },
+    "registration_url": "https://sportevents.ma/evenements/casa-downtown-race-6b1b1277a722c",
+    "official_website": "https://casadowntownrace.com",
+    "organizer": "RUNITY",
+    "participation_type": "both",
+    "event_type": "race",
+    "difficulty": "complete_beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "10K, 5K; kids run 2K; family run 1.2K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 5 كم مناسبة للمبتدئين.",
+      "en": "The 5K suits beginners."
+    },
+    "description": {
+      "ar": "الدورة الثالثة في قلب الدار البيضاء. الأطفال والعائلات يوم السبت 9 يناير في حديقة الجامعة العربية، وسباقا 5 و10 كم يوم الأحد 10 يناير من شارع الراشيدي. ميدالية وشريحة توقيت لكل مشارك.",
+      "en": "The 3rd edition in the heart of Casablanca. Children and families run on Saturday 9 January in the Arab League Park; the 5K and 10K are on Sunday 10 January from Boulevard Rachidi. Medal and timing chip included."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://sportevents.ma/evenements/casa-downtown-race-6b1b1277a722c",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "dcheira-10k-agadir-2027",
+    "title": {
+      "ar": "سباق الدشيرة 10 كم في أكادير 2027",
+      "en": "Dcheira 10K, Agadir 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Agadir",
+    "venue": "Salle Omnisports, Dcheira El Jihadia",
+    "start_date": "2027-01-17",
+    "end_date": "",
+    "start_time": "10:00",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "2027-01-10",
+    "price_from": 80,
+    "price_to": 150,
+    "currency": "MAD",
+    "price_note": {
+      "ar": "80 درهمًا من دون قميص، 150 مع القميص",
+      "en": "MAD 80 without a T-shirt, MAD 150 with one"
+    },
+    "registration_url": "https://10kmdcheira.com/inscription",
+    "official_website": "https://10kmdcheira.com/",
+    "organizer": "Association Marocaine du Sport et Santé (AMSS)",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": 18,
+    "distances": "10K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 10 كم تحتاج إلى أسابيع قليلة من الجري المنتظم.",
+      "en": "The 10K needs a few weeks of regular running."
+    },
+    "description": {
+      "ar": "الدورة السابعة من سباق الطريق في الدشيرة الجهادية بجوار أكادير، بتوقيت إلكتروني. الدفع بتحويل بنكي، واستلام الأرقام من 14 إلى 16 يناير من 15:00 إلى 20:00، ولا تُسلَّم أرقام يوم السباق.",
+      "en": "The 7th edition of the road race in Dcheira El Jihadia, next to Agadir, with chip timing. Payment is by bank transfer. Collect your bib from 14 to 16 January, 15:00 to 20:00; no bibs are given out on race day."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://10kmdcheira.com/inscription",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "takerkoust-lake-trail-2027",
+    "title": {
+      "ar": "سباق بحيرة للا تاكركوست الجبلي 2027",
+      "en": "Trail Lac Takerkoust 2027"
+    },
+    "sport": "Trail running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Lalla Takerkoust",
+    "venue": "",
+    "start_date": "2027-01-24",
+    "end_date": "",
+    "start_time": "",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": 200,
+    "price_to": 800,
+    "currency": "MAD",
+    "price_note": {
+      "ar": "الأطفال 200 درهم، 10 كم بـ 490، 21 كم بـ 600، 42 كم بـ 800",
+      "en": "Kids MAD 200, 10K MAD 490, 21K MAD 600, 42K MAD 800"
+    },
+    "registration_url": "https://boutique.trailmaroc.com/fr/5-trail-takerkoust",
+    "official_website": "https://www.trailmaroc.com/trail-lac-lalla-takerkoust/presentation.html",
+    "organizer": "Trail Maroc",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "42K, 21K, 10K; kids run 3K",
+    "duration": "",
+    "equipment": {
+      "ar": "كوب شخصي ولتر ماء على الأقل وقبعة وبطاقة هوية",
+      "en": "Your own cup, at least 1 litre of water, a cap and an ID"
+    },
+    "fitness_requirements": {
+      "ar": "مسافة 10 كم هي الأنسب لأول سباق جبلي، والمسافات الأطول تحتاج إلى خبرة في الجري الجبلي.",
+      "en": "The 10K is the best choice for a first trail race; the longer ones need trail experience."
+    },
+    "description": {
+      "ar": "جري ومشي حول بحيرة على بعد 30 كم من مراكش مع إطلالة على الأطلس الكبير. تبدأ مسافة 42 كم الساعة 8:30، و21 كم الساعة 9:30، و10 كم الساعة 10:30 ويمكن مشيها. سباق الأطفال يوم 23 يناير. تتوفر حافلة من مراكش بـ 100 درهم.",
+      "en": "Run or walk around a lake 30 km from Marrakech, with views of the High Atlas. The 42K starts at 8:30, the 21K at 9:30 and the 10K, which you can also walk, at 10:30. The kids race is on 23 January. A shuttle from Marrakech costs MAD 100."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://boutique.trailmaroc.com/fr/5-trail-takerkoust",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "atlas-gran-fondo-agadir-2027",
+    "title": {
+      "ar": "أطلس غران فوندو للدراجات في أكادير 2027",
+      "en": "Atlas Gran Fondo Agadir 2027"
+    },
+    "sport": "Road cycling",
+    "category": "cycling",
+    "country": "Morocco",
+    "city": "Agadir",
+    "venue": "",
+    "start_date": "2027-01-31",
+    "end_date": "",
+    "start_time": "",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": 400,
+    "price_to": 450,
+    "currency": "MAD",
+    "price_note": {
+      "ar": "للمغاربة: 100 كم بـ 400 درهم، 135 كم بـ 450. لغير المغاربة سعر آخر على صفحة التسجيل",
+      "en": "Moroccans: 100K MAD 400, 135K MAD 450. Other nationalities pay a different price, shown on the registration page"
+    },
+    "registration_url": "https://www.atlasgranfondo.com/granfondo/choisir-mon-inscription-atlas-gran-fondo-2027/",
+    "official_website": "https://www.atlasgranfondo.com/granfondo/choisir-mon-inscription-atlas-gran-fondo-2027/",
+    "organizer": "Multi Social Challenge",
+    "participation_type": "individual",
+    "event_type": "challenge",
+    "difficulty": "intermediate",
+    "beginner_friendly": "no",
+    "minimum_age": 18,
+    "distances": "135K, 100K",
+    "duration": "",
+    "equipment": {
+      "ar": "دراجة طريق وخوذة",
+      "en": "A road bike and a helmet"
+    },
+    "fitness_requirements": {
+      "ar": "تحتاج إلى ركوب 70 كم على الأقل براحة قبل السباق. تُطلب شهادة طبية لمن ليست لديه رخصة رياضية.",
+      "en": "Be comfortable riding at least 70 km first. Riders without a licence need a medical certificate."
+    },
+    "description": {
+      "ar": "جولة دراجات على الطريق بتوقيت من أكادير، مفتوحة للهواة من سن 18 سنة. برنامج نهاية الأسبوع يومي 30 و31 يناير.",
+      "en": "A timed road ride from Agadir, open to amateurs aged 18 and over. The weekend runs on 30 and 31 January."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.atlasgranfondo.com/granfondo/faq-atlas-gran-fondo-2027/",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "casablanca-international-10k-2027",
+    "title": {
+      "ar": "سباق الدار البيضاء الدولي 10 كم 2027",
+      "en": "Casablanca International 10K 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Casablanca",
+    "venue": "",
+    "start_date": "2027-03-21",
+    "end_date": "",
+    "start_time": "09:00",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": 148,
+    "price_to": 158,
+    "currency": "MAD",
+    "price_note": {
+      "ar": "148 درهمًا في يناير، و158 من 1 فبراير، لكل المسافات",
+      "en": "MAD 148 in January, MAD 158 from 1 February, for every distance"
+    },
+    "registration_url": "https://www.10km-casablanca.ma/",
+    "official_website": "https://www.10km-casablanca.ma/",
+    "organizer": "10KM Internationale de Casablanca",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "complete_beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": 12,
+    "distances": "10K, 5K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 5 كم مناسبة للمبتدئين.",
+      "en": "The 5K suits beginners."
+    },
+    "description": {
+      "ar": "الدورة 16 من سباق 10 كم مع سباق 5 كم، الأحد 21 مارس الساعة 9:00، من سن 12 سنة. سباق الأطفال من 7 إلى 15 سنة يوم السبت 20 مارس الساعة 15:00. شارك 4100 شخص في الدورة السابقة.",
+      "en": "The 16th edition of the 10K, with a 5K, on Sunday 21 March at 9:00, from age 12. The children’s race, ages 7 to 15, is on Saturday 20 March at 15:00. The last edition had 4,100 runners."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.10km-casablanca.ma/",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "morocco-trail-race-2027",
+    "title": {
+      "ar": "سباق Morocco Trail Race قرب مراكش 2027",
+      "en": "Morocco Trail Race 2027"
+    },
+    "sport": "Trail running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Marrakech",
+    "venue": "Terres d’Amanar",
+    "start_date": "2027-03-21",
+    "end_date": "",
+    "start_time": "",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "2027-03-01",
+    "price_from": 180,
+    "price_to": 550,
+    "currency": "MAD",
+    "price_note": {
+      "ar": "للمغاربة: 5 كم بـ 180 درهمًا، 10 كم بـ 350، 21 كم بـ 450، 35 كم بـ 550. لغير المغاربة سعر آخر",
+      "en": "Moroccans: 5K MAD 180, 10K MAD 350, 21K MAD 450, 35K MAD 550. Other nationalities pay a different price"
+    },
+    "registration_url": "https://www.moroccotrailrace.com/trail/registration-2/",
+    "official_website": "https://www.moroccotrailrace.com/trail/registration-2/",
+    "organizer": "Multi Social Challenge",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": 18,
+    "distances": "35K, 21K, 10K, 5K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 5 كم أو مشي 10 كم مناسبان للمبتدئين. الشهادة الطبية مطلوبة.",
+      "en": "The 5K or the 10K walk suit beginners. A medical certificate is required."
+    },
+    "description": {
+      "ar": "جري جبلي ومشي على سفوح الأطلس قرب مراكش، مع خيار المشي الجبلي أو المشي النوردي 10 كم. يشمل التسجيل القميص والميدالية ووجبة بعد السباق.",
+      "en": "Trail running and walking on the Atlas foothills near Marrakech, with a 10K hike or Nordic walk as an option. Entry includes a shirt, a medal and a meal."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.moroccotrailrace.com/trail/inscription-national/",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "ait-ben-haddou-trail-2027",
+    "title": {
+      "ar": "سباق آيت بن حدو الجبلي 2027",
+      "en": "Morocco Trail Aït Ben Haddou 2027"
+    },
+    "sport": "Trail running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Ouarzazate",
+    "venue": "Ksar Aït Ben Haddou",
+    "start_date": "2027-03-27",
+    "end_date": "2027-03-28",
+    "start_time": "",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": 420,
+    "price_to": 840,
+    "currency": "MAD",
+    "price_note": {
+      "ar": "10 كم بـ 420 درهمًا (40 يورو)، 30 كم بـ 630 (60 يورو)، 50 كم بـ 840 (80 يورو)",
+      "en": "10K MAD 420 (EUR 40), 30K MAD 630 (EUR 60), 50K MAD 840 (EUR 80)"
+    },
+    "registration_url": "https://moroccotrail.com/en/10th-edition/",
+    "official_website": "https://moroccotrail.com/",
+    "organizer": "Morocco Trail Aït Ben Haddou",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "50K, 30K, 10K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 10 كم هي الأنسب لأول سباق جبلي، والمسافات الأطول تحتاج إلى خبرة في الجري الجبلي.",
+      "en": "The 10K is the best choice for a first trail race; the longer ones need trail experience."
+    },
+    "description": {
+      "ar": "الدورة العاشرة أمام قصر آيت بن حدو المسجّل في التراث العالمي. مسافة 50 كم يوم 27 مارس، و30 و10 كم يوم 28 مارس. يشمل السعر الرقم والقميص والميدالية.",
+      "en": "The 10th edition, starting in front of the Aït Ben Haddou ksar, a World Heritage site. The 50K is on 27 March, the 30K and 10K on 28 March. The price covers the bib, T-shirt and medal."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://moroccotrail.com/en/10th-edition/",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "fes-spiritual-marathon-2027",
+    "title": {
+      "ar": "ماراثون فاس الروحي 2027",
+      "en": "Fes Spiritual Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Fes",
+    "venue": "",
+    "start_date": "2027-03-28",
+    "end_date": "",
+    "start_time": "07:30",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": 100,
+    "price_to": 300,
+    "currency": "MAD",
+    "price_note": {
+      "ar": "عرض حالي: ماراثون 300 درهم (بدلًا من 400)، نصف ماراثون أو 10 كم 150 (بدلًا من 200)، الأطفال 100",
+      "en": "Current offer: marathon MAD 300 (was 400), half or 10K MAD 150 (was 200), children MAD 100"
+    },
+    "registration_url": "https://marathonspiritueldefes.com/shop/",
+    "official_website": "https://marathonspiritueldefes.com/",
+    "organizer": "Dila Athlétique",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "42.2K, 21.1K, 10K, kids run",
+    "duration": {
+      "ar": "الحد الأقصى 5 ساعات ونصف للماراثون",
+      "en": "5 h 30 min limit for the marathon"
+    },
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 10 كم تحتاج إلى أسابيع قليلة من الجري المنتظم.",
+      "en": "The 10K needs a few weeks of regular running."
+    },
+    "description": {
+      "ar": "سباقات طريق في مدينة فاس: الماراثون الساعة 7:30، ونصف الماراثون و10 كم الساعة 8:30، للبالغين. استلام الأرقام في الأسبوع السابق للسباق.",
+      "en": "Road races in the city of Fes: the marathon at 7:30, the half and the 10K at 8:30, for adults. Bibs are handed out in the week before the race."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://marathonspiritueldefes.com/shop/",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "rabat-marathon-2027",
+    "title": {
+      "ar": "ماراثون الرباط الدولي 2027",
+      "en": "Rabat International Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Rabat",
+    "venue": "Olympic Stadium area",
+    "start_date": "2027-04-11",
+    "end_date": "",
+    "start_time": "08:00",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": 200,
+    "price_to": null,
+    "currency": "MAD",
+    "price_note": {
+      "ar": "يبدأ السعر من 200 درهم",
+      "en": "Prices start at MAD 200"
+    },
+    "registration_url": "https://inscription.racetimermorocco.com/evenement/EVT0090-9%C3%A8me-%C3%A9dition-du-marathon-international--de-rabat",
+    "official_website": "https://mirabat.ma/",
+    "organizer": "Royal Moroccan Athletics Federation",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "42.2K, 21.1K, 10K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 10 كم تحتاج إلى أسابيع قليلة من الجري المنتظم.",
+      "en": "The 10K needs a few weeks of regular running."
+    },
+    "description": {
+      "ar": "الدورة العاشرة من ماراثون العاصمة المغربية، بتنظيم الجامعة الملكية المغربية لألعاب القوى، ومفتوحة للهواة: ماراثون ونصف ماراثون و10 كم.",
+      "en": "The 10th edition of the Moroccan capital’s marathon, organised by the national athletics federation and open to amateurs: marathon, half marathon and 10K."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://mirabat.ma/",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "rif-blue-peaks-chefchaouen-2027",
+    "title": {
+      "ar": "سباق Rif Blue Peaks في شفشاون 2027",
+      "en": "Rif Blue Peaks Chefchaouen 2027"
+    },
+    "sport": "Trail running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Chefchaouen",
+    "venue": "",
+    "start_date": "2027-04-10",
+    "end_date": "2027-04-11",
+    "start_time": "",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "2027-03-11",
+    "price_from": 300,
+    "price_to": 700,
+    "currency": "MAD",
+    "price_note": {
+      "ar": "10 كم بـ 300 درهم، 30 كم بـ 400، 60 كم بـ 700",
+      "en": "10K MAD 300, 30K MAD 400, 60K MAD 700"
+    },
+    "registration_url": "https://sportevents.ma/evenements/rif-blue-peaks-6ae9cb0d005f2",
+    "official_website": "https://www.rifbluepeaks.com/",
+    "organizer": "Rif Blue Peaks",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "amateur",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "60K, 30K, 10K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 10 كم هي الأنسب لأول سباق جبلي، والمسافات الأطول تحتاج إلى خبرة في الجري الجبلي.",
+      "en": "The 10K is the best choice for a first trail race; the longer ones need trail experience."
+    },
+    "description": {
+      "ar": "جري جبلي من ساحل المتوسط إلى مدينة شفشاون الزرقاء عبر جبال الريف. مسافة 10 كم مفتوحة للجميع يوم الأحد 11 أبريل الساعة 8:00 في شفشاون.",
+      "en": "Trail running from the Mediterranean coast to the blue city of Chefchaouen, over the Rif mountains. The 10K, open to everyone, is on Sunday 11 April at 8:00 in Chefchaouen."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://sportevents.ma/evenements/rif-blue-peaks-6ae9cb0d005f2",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "bouskoura-trail-2027",
+    "title": {
+      "ar": "سباق غابة بوسكورة 24 كم 2027",
+      "en": "Bouskoura Forest Trail 2027"
+    },
+    "sport": "Trail running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Casablanca",
+    "venue": "Bouskoura Forest",
+    "start_date": "2027-04-10",
+    "end_date": "",
+    "start_time": "",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": 250,
+    "price_to": 250,
+    "currency": "MAD",
+    "price_note": "",
+    "registration_url": "https://bouskourasportfestival.com/evenements/trail-de-bouskoura",
+    "official_website": "https://bouskourasportfestival.com",
+    "organizer": "Association Planet Sport Runners",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "intermediate",
+    "beginner_friendly": "no",
+    "minimum_age": null,
+    "distances": "24K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "يحتاج إلى خبرة في مسافة نصف الماراثون.",
+      "en": "You need to be used to half marathon distance."
+    },
+    "description": {
+      "ar": "سباق 24 كم على طرق غابة بوسكورة جنوب الدار البيضاء، ضمن مهرجان بوسكورة الرياضي. سباق الأطفال 1.5 و3 كم في اليوم نفسه بـ 120 درهمًا. موعد البداية لم يُعلن بعد.",
+      "en": "A 24K on the paths of Bouskoura forest, south of Casablanca, part of the Bouskoura Sport Festival. Children’s races of 1.5K and 3K are on the same day for MAD 120. The start time is not announced yet."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://bouskourasportfestival.com/evenements/trail-de-bouskoura",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "bouskoura-cycling-2027",
+    "title": {
+      "ar": "سباقات الدراجات في غابة بوسكورة 2027",
+      "en": "Bouskoura Cycling Races 2027"
+    },
+    "sport": "Cycling",
+    "category": "cycling",
+    "country": "Morocco",
+    "city": "Casablanca",
+    "venue": "Bouskoura Forest",
+    "start_date": "2027-04-11",
+    "end_date": "",
+    "start_time": "",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": 150,
+    "price_to": 200,
+    "currency": "MAD",
+    "price_note": {
+      "ar": "دراجات الطريق 200 درهم، الدراجات الجبلية 150",
+      "en": "Road MAD 200, mountain bike MAD 150"
+    },
+    "registration_url": "https://bouskourasportfestival.com/evenements/velo-route",
+    "official_website": "https://bouskourasportfestival.com",
+    "organizer": "Association Planet Sport Runners",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "amateur",
+    "beginner_friendly": "unknown",
+    "minimum_age": null,
+    "distances": "Road bike 60K, 40K; mountain bike 30K, 20K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": "",
+    "description": {
+      "ar": "يوم للدراجات في غابة بوسكورة ضمن مهرجان بوسكورة الرياضي. دراجات الطريق 60 كم للرجال و40 كم للنساء (200 مكان)، والدراجات الجبلية 30 كم للرجال و20 كم للنساء (100 مكان). موعد البداية لم يُعلن بعد.",
+      "en": "A cycling day in Bouskoura forest, part of the Bouskoura Sport Festival. Road: 60K for men and 40K for women (200 places). Mountain bike: 30K for men and 20K for women (100 places). The start time is not announced yet."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://bouskourasportfestival.com/evenements/velo-route",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "bouskoura-night-run-2027",
+    "title": {
+      "ar": "سباق بوسكورة الليلي 10 كم 2027",
+      "en": "Bouskoura Night Run 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Casablanca",
+    "venue": "Bouskoura Forest",
+    "start_date": "2027-04-14",
+    "end_date": "",
+    "start_time": "20:00",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": 200,
+    "price_to": 200,
+    "currency": "MAD",
+    "price_note": "",
+    "registration_url": "https://bouskourasportfestival.com/evenements/nocturne-run",
+    "official_website": "https://bouskourasportfestival.com",
+    "organizer": "Association Planet Sport Runners",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "10K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 10 كم تحتاج إلى أسابيع قليلة من الجري المنتظم.",
+      "en": "The 10K needs a few weeks of regular running."
+    },
+    "description": {
+      "ar": "سباق 10 كم ليلًا في غابة بوسكورة ضمن مهرجان بوسكورة الرياضي، مع ميدالية لكل من يُكمل.",
+      "en": "A 10K at night in Bouskoura forest, part of the Bouskoura Sport Festival, with a medal for every finisher."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://bouskourasportfestival.com/evenements/nocturne-run",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "bouskoura-15k-2027",
+    "title": {
+      "ar": "سباق بوسكورة 15 كم 2027",
+      "en": "Bouskoura 15K 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Casablanca",
+    "venue": "Bouskoura Forest",
+    "start_date": "2027-04-18",
+    "end_date": "",
+    "start_time": "",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": 190,
+    "price_to": 200,
+    "currency": "MAD",
+    "price_note": {
+      "ar": "10 كم بـ 190 درهمًا، 15 كم بـ 200",
+      "en": "10K MAD 190, 15K MAD 200"
+    },
+    "registration_url": "https://bouskourasportfestival.com/evenements/15km-de-bouskoura",
+    "official_website": "https://bouskourasportfestival.com",
+    "organizer": "Association Planet Sport Runners",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "15K, 10K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 10 كم تحتاج إلى أسابيع قليلة من الجري المنتظم.",
+      "en": "The 10K needs a few weeks of regular running."
+    },
+    "description": {
+      "ar": "السباق الختامي لمهرجان بوسكورة الرياضي في غابة جنوب الدار البيضاء، بأكثر من 10 آلاف مشارك. في المهرجان أيضًا مشي نوردي 10 كم يوم 17 أبريل. موعد البداية لم يُعلن بعد.",
+      "en": "The closing race of the Bouskoura Sport Festival, in a forest south of Casablanca, with more than 10,000 runners. The festival also has a 10K Nordic walk on 17 April. The start time is not announced yet."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://bouskourasportfestival.com/evenements/15km-de-bouskoura",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "ultra-trail-amizmiz-2027",
+    "title": {
+      "ar": "سباق أمزميز الجبلي 2027",
+      "en": "Ultra Trail Amizmiz 2027"
+    },
+    "sport": "Trail running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Amizmiz",
+    "venue": "",
+    "start_date": "2027-04-24",
+    "end_date": "2027-04-25",
+    "start_time": "",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": 490,
+    "price_to": 1400,
+    "currency": "MAD",
+    "price_note": {
+      "ar": "10 كم بـ 490 درهمًا، 20 كم بـ 600، 42 كم بـ 800، 62 كم بـ 1300، 90 كم بـ 1400",
+      "en": "10K MAD 490, 20K MAD 600, 42K MAD 800, 62K MAD 1,300, 90K MAD 1,400"
+    },
+    "registration_url": "https://boutique.trailmaroc.com/fr/6-ultra-trail-amizmiz",
+    "official_website": "https://www.trailmaroc.com/ultra-trail-amizmiz/presentation.html",
+    "organizer": "Trail Maroc",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "amateur",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "90K, 62K, 42K, 20K, 10K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 10 كم هي الأنسب لأول سباق جبلي، والمسافات الأطول تحتاج إلى خبرة في الجري الجبلي.",
+      "en": "The 10K is the best choice for a first trail race; the longer ones need trail experience."
+    },
+    "description": {
+      "ar": "جري ومشي في الأطلس الكبير قرب مراكش. مسافتا 90 و42 كم يوم السبت 24 أبريل، و20 كم (8:30) و10 كم (9:30، ويمكن مشيها) يوم الأحد 25 أبريل.",
+      "en": "Running and walking in the High Atlas near Marrakech. The 90K and 42K are on Saturday 24 April; the 20K (8:30) and the 10K (9:30, walking allowed) on Sunday 25 April."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://boutique.trailmaroc.com/fr/6-ultra-trail-amizmiz",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "mohammedia-10k-2027",
+    "title": {
+      "ar": "سباق المحمدية 10 كم 2027",
+      "en": "Mohammedia 10K 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Mohammedia",
+    "venue": "Prince Moulay El Hassan Park",
+    "start_date": "2027-05-02",
+    "end_date": "",
+    "start_time": "09:00",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": 150,
+    "price_to": null,
+    "currency": "MAD",
+    "price_note": "",
+    "registration_url": "https://inscription.racetimermorocco.com/evenement/EVT0091-11%C3%A8me-%C3%A9dition-du-10km-sur-route-de-la-ville-de-mohammedia",
+    "official_website": "https://inscription.racetimermorocco.com/evenement/EVT0091-11%C3%A8me-%C3%A9dition-du-10km-sur-route-de-la-ville-de-mohammedia",
+    "organizer": "Club Olympique de Mohammedia d’Athlétisme",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "10K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 10 كم تحتاج إلى أسابيع قليلة من الجري المنتظم.",
+      "en": "The 10K needs a few weeks of regular running."
+    },
+    "description": {
+      "ar": "الدورة 12 من سباق الطريق في مدينة المحمدية الساحلية، ومفتوحة للهواة.",
+      "en": "The 12th edition of the road race in the coastal city of Mohammedia, open to amateurs."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://inscription.racetimermorocco.com/evenement/EVT0091-11%C3%A8me-%C3%A9dition-du-10km-sur-route-de-la-ville-de-mohammedia",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "tamuda-bay-eco-triathlon-2027",
+    "title": {
+      "ar": "ترايثلون خليج تامودا 2027",
+      "en": "Tamuda Bay Eco Triathlon 2027"
+    },
+    "sport": "Triathlon",
+    "category": "multisport",
+    "country": "Morocco",
+    "city": "M’diq",
+    "venue": "",
+    "start_date": "2027-05-29",
+    "end_date": "2027-05-30",
+    "start_time": "",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": null,
+    "price_to": null,
+    "currency": "",
+    "price_note": {
+      "ar": "يتغيّر سعر الفردي من 1 يناير 2027 ولم يُنشر السعر الجديد بعد",
+      "en": "Individual prices change from 1 January 2027; the new ones are not published yet"
+    },
+    "registration_url": "https://tamudabayecotri.com/inscription/",
+    "official_website": "https://tamudabayecotri.com/",
+    "organizer": "Tamuda Bay Eco Triathlon",
+    "participation_type": "both",
+    "event_type": "race",
+    "difficulty": "amateur",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "100K, Olympic triathlon, Sprint triathlon, relay",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة سبرنت أو التتابع هي الأنسب لأول ترايثلون.",
+      "en": "The sprint or a relay is the best choice for a first triathlon."
+    },
+    "description": {
+      "ar": "ترايثلون على ساحل المتوسط في شمال المغرب. حسب صفحة التسجيل: 100 كم والأولمبي يوم السبت 29 مايو، وسبرنت وسباق جبالة يوم الأحد 30 مايو. لكن الصفحة الرئيسية تذكر 27 إلى 29 مايو، فتأكد من الموعد قبل الدفع.",
+      "en": "A triathlon on the Mediterranean coast of northern Morocco. The registration page gives the 100K and the Olympic on Saturday 29 May, and the sprint and Jbala races on Sunday 30 May. The home page says 27 to 29 May, so confirm the date before you pay."
+    },
+    "registration_status": "open",
+    "verification_status": "partial",
+    "source_url": "https://tamudabayecotri.com/inscription/",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "foulees-casa-anfa-2027",
+    "title": {
+      "ar": "سباق Foulées de Casa Anfa في الدار البيضاء 2027",
+      "en": "Les Foulées de Casa Anfa 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Casablanca",
+    "venue": "Anfa Park",
+    "start_date": "2027-05-30",
+    "end_date": "",
+    "start_time": "",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "2027-05-17",
+    "price_from": 200,
+    "price_to": 200,
+    "currency": "MAD",
+    "price_note": "",
+    "registration_url": "https://fouleesdecasaanfa.ma/",
+    "official_website": "https://fouleesdecasaanfa.ma/",
+    "organizer": "Les Foulées de Casa Anfa",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "complete_beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "10K, 5K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 5 كم مناسبة للمبتدئين.",
+      "en": "The 5K suits beginners."
+    },
+    "description": {
+      "ar": "الدورة السابعة في أنفا بارك، لكل المستويات. يذكر الموقع أن التسجيل يبدأ في يناير، لكن سباق 2027 لم يكن ظاهرًا على صفحة شراء التذاكر يوم 2 يناير.",
+      "en": "The 7th edition at Anfa Park, for all levels. The site says registration starts in January, but the 2027 race was not on the ticket page yet on 2 January."
+    },
+    "registration_status": "soon",
+    "verification_status": "partial",
+    "source_url": "https://fouleesdecasaanfa.ma/",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "wecasablanca-10k-2027",
+    "title": {
+      "ar": "سباق WeCasablanca الدولي 10 كم 2027",
+      "en": "10KM International by WeCasablanca 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Casablanca",
+    "venue": "Twin Center, Boulevard Zerktouni",
+    "start_date": "2027-06-06",
+    "end_date": "",
+    "start_time": "",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": 100,
+    "price_to": null,
+    "currency": "MAD",
+    "price_note": "",
+    "registration_url": "https://inscription.racetimermorocco.com/evenement/EVT0085-la-2%C3%A8me-%C3%A9dition-de-la-10km-international-by-wecasablanca",
+    "official_website": "https://inscription.racetimermorocco.com/evenement/EVT0085-la-2%C3%A8me-%C3%A9dition-de-la-10km-international-by-wecasablanca",
+    "organizer": "WeCasablanca",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "10K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 10 كم تحتاج إلى أسابيع قليلة من الجري المنتظم.",
+      "en": "The 10K needs a few weeks of regular running."
+    },
+    "description": {
+      "ar": "الدورة الثالثة من سباق شوارع الدار البيضاء، للهواة والمحترفين، من أمام برجي التوين سنتر. تذكر صفحة التسجيل الساعة 7:45، فراجع موعد البداية قبل السباق.",
+      "en": "The 3rd edition of the city race through Casablanca, for amateurs and elite runners, from the Twin Center towers. The registration page shows 7:45; check the exact start time before the race."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://inscription.racetimermorocco.com/evenement/EVT0085-la-2%C3%A8me-%C3%A9dition-de-la-10km-international-by-wecasablanca",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "wawgant-toubkal-trail-2027",
+    "title": {
+      "ar": "سباق توبقال الجبلي Wawgant 2027",
+      "en": "Wawgant Toubkal Trail 2027"
+    },
+    "sport": "Trail running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Imlil",
+    "venue": "",
+    "start_date": "2027-06-12",
+    "end_date": "2027-06-13",
+    "start_time": "",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "2027-06-06",
+    "price_from": 265,
+    "price_to": 675,
+    "currency": "MAD",
+    "price_note": {
+      "ar": "10 كم بـ 265 درهمًا، 21 كم بـ 375، 42 كم بـ 525، التحدي 63 كم بـ 675، وقد يرتفع السعر",
+      "en": "10K MAD 265, 21K MAD 375, 42K MAD 525, the 63K challenge MAD 675; prices may rise"
+    },
+    "registration_url": "https://sportevents.ma/evenements/wawgant-toubkal-trail-2027-6b16eed23cbff",
+    "official_website": "https://sportevents.ma/evenements/wawgant-toubkal-trail-2027-6b16eed23cbff",
+    "organizer": "Association Tougr Ikaln",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "amateur",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "63K, 42K, 21K, 10K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 10 كم هي الأنسب لأول سباق جبلي، والمسافات الأطول تحتاج إلى خبرة في الجري الجبلي.",
+      "en": "The 10K is the best choice for a first trail race; the longer ones need trail experience."
+    },
+    "description": {
+      "ar": "جري جبلي من قرية إمليل عند سفح جبل توبقال في الأطلس الكبير، بين القرى الأمازيغية وبساتين الجوز، مع مسافة 10 كم ترفيهية.",
+      "en": "Trail running from the village of Imlil at the foot of Mount Toubkal in the High Atlas, among Amazigh villages and walnut orchards, with a 10K fun trail."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://sportevents.ma/evenements/wawgant-toubkal-trail-2027-6b16eed23cbff",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "essaouira-eco-triathlon-2027",
+    "title": {
+      "ar": "ترايثلون الصويرة MEET 2027",
+      "en": "Mogador Essaouira Eco Triathlon (MEET) 2027"
+    },
+    "sport": "Triathlon",
+    "category": "multisport",
+    "country": "Morocco",
+    "city": "Essaouira",
+    "venue": "",
+    "start_date": "2027-09-17",
+    "end_date": "2027-09-19",
+    "start_time": "",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": null,
+    "price_to": null,
+    "currency": "",
+    "price_note": "",
+    "registration_url": "https://meet-essaouiratriathlon.com/",
+    "official_website": "https://meet-essaouiratriathlon.com/",
+    "organizer": "MEET Essaouira",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "amateur",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "Olympic triathlon, Sprint triathlon, Super Sprint triathlon, open-water swim",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "سوبر سبرنت هي أقصر مسافة والأنسب لأول ترايثلون.",
+      "en": "The super sprint is the shortest and best for a first triathlon."
+    },
+    "description": {
+      "ar": "ترايثلون وسباحة في المياه المفتوحة في مدينة الصويرة على المحيط الأطلسي. التسجيل يُفتح قريبًا، والبرنامج المفصّل لم يُنشر بعد.",
+      "en": "Triathlon and open-water swimming in Essaouira on the Atlantic coast. Registration opens soon and the detailed programme is not published yet."
+    },
+    "registration_status": "soon",
+    "verification_status": "partial",
+    "source_url": "https://meet-essaouiratriathlon.com/",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "chefchaouen-talassemtane-trail-2027",
+    "title": {
+      "ar": "سباق شفشاون تلاسمطان الجبلي 2027",
+      "en": "Trail Chefchaouen Talassemtane 2027"
+    },
+    "sport": "Trail running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Chefchaouen",
+    "venue": "",
+    "start_date": "2027-09-25",
+    "end_date": "2027-09-26",
+    "start_time": "",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": 490,
+    "price_to": 1500,
+    "currency": "MAD",
+    "price_note": {
+      "ar": "10 كم بـ 490 درهمًا، 21 كم بـ 600، 42 كم بـ 800، 66 كم بـ 1400، 63 كم على يومين بـ 1500",
+      "en": "10K MAD 490, 21K MAD 600, 42K MAD 800, 66K MAD 1,400, 63K over two days MAD 1,500"
+    },
+    "registration_url": "https://boutique.trailmaroc.com/fr/12--trail-chefchaouen-talassemtane",
+    "official_website": "https://www.trailmaroc.com/",
+    "organizer": "Trail Maroc",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "amateur",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "66K, 63K, 42K, 21K, 10K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 10 كم هي الأنسب لأول سباق جبلي، والمسافات الأطول تحتاج إلى خبرة في الجري الجبلي.",
+      "en": "The 10K is the best choice for a first trail race; the longer ones need trail experience."
+    },
+    "description": {
+      "ar": "يومان من الجري الجبلي بين شفشاون وجبال تلاسمطان. مسافتا 66 و42 كم يوم السبت 25 سبتمبر، و21 و10 كم يوم الأحد 26 سبتمبر.",
+      "en": "Two days of trail running between Chefchaouen and the Talassemtane mountains. The 66K and 42K are on Saturday 25 September, the 21K and 10K on Sunday 26 September."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://boutique.trailmaroc.com/fr/12--trail-chefchaouen-talassemtane",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "atlas-marathon-ait-bouguemez-2027",
+    "title": {
+      "ar": "ماراثون الأطلس في آيت بوكماز 2027",
+      "en": "Atlas Marathon Aït Bouguemez 2027"
+    },
+    "sport": "Trail running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Aït Bouguemez",
+    "venue": "",
+    "start_date": "2027-10-09",
+    "end_date": "2027-10-10",
+    "start_time": "",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": 150,
+    "price_to": 500,
+    "currency": "MAD",
+    "price_note": {
+      "ar": "10 كم بـ 150 درهمًا، 21 كم بـ 200، 27 كم بـ 400، 42 كم بـ 500",
+      "en": "10K MAD 150, 21K MAD 200, 27K MAD 400, 42K MAD 500"
+    },
+    "registration_url": "https://atlas-marathon.com/parcours/",
+    "official_website": "https://atlas-marathon.com/",
+    "organizer": "Atlas Marathon",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "amateur",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "42K, 27K, 21K, 10K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 10 كم هي الأنسب لأول سباق جبلي، والمسافات الأطول تحتاج إلى خبرة في الجري الجبلي.",
+      "en": "The 10K is the best choice for a first trail race; the longer ones need trail experience."
+    },
+    "description": {
+      "ar": "الدورة الخامسة في وادي آيت بوكماز بإقليم أزيلال. السبت 9 أكتوبر: 42 كم الساعة 8:00 و27 كم الساعة 9:00. الأحد 10 أكتوبر: 21 كم الساعة 9:00 و10 كم للعائلات الساعة 9:30.",
+      "en": "The 5th edition in the Aït Bouguemez valley, Azilal province. Saturday 9 October: 42K at 8:00 and 27K at 9:00. Sunday 10 October: 21K at 9:00 and a 10K family trail at 9:30."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://atlas-marathon.com/parcours/",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "oukaimeden-trail-2027",
+    "title": {
+      "ar": "سباق أوكايمدن الجبلي 2027",
+      "en": "Ultra Trail Atlas Oukaimeden 2027"
+    },
+    "sport": "Trail running",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Oukaimeden",
+    "venue": "",
+    "start_date": "2027-10-22",
+    "end_date": "2027-10-24",
+    "start_time": "",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": 200,
+    "price_to": 1600,
+    "currency": "MAD",
+    "price_note": {
+      "ar": "الأطفال 200 درهم، 10 كم بـ 500، 21 كم بـ 700، 42 كم بـ 900، تحدي 67 كم بـ 1600",
+      "en": "Kids MAD 200, 10K MAD 500, 21K MAD 700, 42K MAD 900, the 67K challenge MAD 1,600"
+    },
+    "registration_url": "https://trailoukaimeden.com/shop/",
+    "official_website": "https://trailoukaimeden.com/",
+    "organizer": "Trail Oukaimeden",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "amateur",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "67K, 46K, 42K, 25K, 21K, 16K, 10K; kids run 3K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 10 كم هي الأنسب لأول سباق جبلي، والمسافات الأطول تحتاج إلى خبرة في الجري الجبلي.",
+      "en": "The 10K is the best choice for a first trail race; the longer ones need trail experience."
+    },
+    "description": {
+      "ar": "جري جبلي حول محطة أوكايمدن في الأطلس الكبير جنوب مراكش. أعلى الموقع يذكر 22 إلى 24 أكتوبر، وفقرة أخرى فيه تذكر 25 و26 سبتمبر، فتأكد من الموعد مع المنظّم قبل الدفع.",
+      "en": "Trail running around the Oukaimeden resort in the High Atlas, south of Marrakech. The top of the site says 22 to 24 October, but another paragraph says 25 and 26 September, so confirm the date with the organiser before you pay."
+    },
+    "registration_status": "open",
+    "verification_status": "partial",
+    "source_url": "https://trailoukaimeden.com/",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "agafay-desert-trail-2027",
+    "title": {
+      "ar": "سباق صحراء أكفاي للجري والدراجات 2027",
+      "en": "Trail Marrakech Desert Agafay 2027"
+    },
+    "sport": "Trail running and mountain biking",
+    "category": "running",
+    "country": "Morocco",
+    "city": "Marrakech",
+    "venue": "Camp Le Bédouin, Agafay desert",
+    "start_date": "2027-11-20",
+    "end_date": "2027-11-21",
+    "start_time": "",
+    "timezone": "Africa/Casablanca",
+    "registration_deadline": "",
+    "price_from": 490,
+    "price_to": 1000,
+    "currency": "MAD",
+    "price_note": {
+      "ar": "جري: 11 كم بـ 490 درهمًا، 15 كم بـ 550، 23 كم بـ 610، 42 كم بـ 800. دراجات: 30 كم بـ 700، 60 كم بـ 900",
+      "en": "Run: 11K MAD 490, 15K MAD 550, 23K MAD 610, 42K MAD 800. Bike: 30K MAD 700, 60K MAD 900"
+    },
+    "registration_url": "https://boutique.trailmaroc.com/fr/14-trail-marrakech-desert-agafay",
+    "official_website": "https://www.trailmaroc.com/",
+    "organizer": "Trail Maroc",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "42K, 23K, 15K, 11K; bike 60K, 30K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 11 كم جريًا هي الأسهل.",
+      "en": "The 11K run is the easiest option."
+    },
+    "description": {
+      "ar": "نهاية أسبوع رياضية في صحراء أكفاي قرب مراكش، للمبتدئين والمحترفين: الدراجات الجبلية يوم السبت 20 نوفمبر والجري يوم الأحد 21 نوفمبر. يمكن استئجار دراجة، وتتوفر حافلة من مراكش.",
+      "en": "A sports weekend in the Agafay desert near Marrakech, for beginners and professionals: mountain biking on Saturday 20 November and running on Sunday 21 November. Bikes can be rented and there is a shuttle from Marrakech."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://boutique.trailmaroc.com/fr/14-trail-marrakech-desert-agafay",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "ultra-mirage-el-djerid-2027",
+    "title": {
+      "ar": "ألترا ميراج الجريد في توزر 2027",
+      "en": "Ultra Mirage El Djerid 2027"
+    },
+    "sport": "Trail running",
+    "category": "running",
+    "country": "Tunisia",
+    "city": "Tozeur",
+    "venue": "Lac Chamsa",
+    "start_date": "2027-10-02",
+    "end_date": "2027-10-03",
+    "start_time": "06:00",
+    "timezone": "Africa/Tunis",
+    "registration_deadline": "",
+    "price_from": 435,
+    "price_to": 515,
+    "currency": "EUR",
+    "price_note": {
+      "ar": "الباقة الكاملة مع الفندق والنقل من تونس: 25 كم بـ 435 يورو، 50 كم بـ 475، 100 كم بـ 515. للتونسيين تسجيل خاص",
+      "en": "Full pack with hotel and transport from Tunis: 25K EUR 435, 50K EUR 475, 100K EUR 515. Tunisians have their own registration"
+    },
+    "registration_url": "https://www.ultramirage.com/umed/umed-2027",
+    "official_website": "https://www.ultramirage.com/",
+    "organizer": "Ultra Mirage",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "intermediate",
+    "beginner_friendly": "no",
+    "minimum_age": null,
+    "distances": "161K, 100K, 50K, 25K",
+    "duration": {
+      "ar": "الحد الأقصى 10 ساعات لمسافتي 25 و50 كم، و20 ساعة لمسافة 100 كم",
+      "en": "Limit: 10 h for the 25K and 50K, 20 h for the 100K"
+    },
+    "equipment": {
+      "ar": "حقيبة ظهر تتسع للترين من الماء، وصافرة، وبطانية طوارئ، وبطاقة هوية",
+      "en": "A backpack for 2 litres of water, a whistle, a survival blanket and an ID"
+    },
+    "fitness_requirements": {
+      "ar": "أقصر مسافة 26 كم على الرمال، وتحتاج إلى خبرة سابقة في الجري الطويل.",
+      "en": "The shortest race is 26 km on sand; you need some long-distance experience."
+    },
+    "description": {
+      "ar": "جري في الصحراء التونسية حول واحات توزر، الدورة 11. تبدأ مسافات 25 و50 و100 كم يوم السبت 2 أكتوبر الساعة 6:00، ومسافة 100 ميل مساء الجمعة 1 أكتوبر.",
+      "en": "Desert running around the oases of Tozeur in southern Tunisia, 11th edition. The 25K, 50K and 100K start on Saturday 2 October at 6:00; the 100 miles starts on the evening of Friday 1 October."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.ultramirage.com/umed/umed-2027",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "zayed-founder-day-run-2027",
+    "title": {
+      "ar": "سباق يوم زايد المؤسس للجري 2027",
+      "en": "Zayed The Founder Day Running Race 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "United Arab Emirates",
+    "city": "Abu Dhabi",
+    "venue": "Hudayriyat Island",
+    "start_date": "2027-01-07",
+    "end_date": "",
+    "start_time": "18:00",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "",
+    "price_from": 36.75,
+    "price_to": 36.75,
+    "currency": "AED",
+    "price_note": {
+      "ar": "تُضاف رسوم خدمة 8%",
+      "en": "An 8% service fee is added"
+    },
+    "registration_url": "https://www.hopasports.com/en/event/zayed-the-founder-day-running-race-2027",
+    "official_website": "https://www.hopasports.com/en/event/zayed-the-founder-day-running-race-2027",
+    "organizer": "Presidential Guard / Abu Dhabi Sports Council",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "complete_beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": 3,
+    "distances": "5K, 3K; kids run 1K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 3 كم مناسبة لأول سباق.",
+      "en": "The 3K suits a first race."
+    },
+    "description": {
+      "ar": "سباق مسائي على مسار مضاء في جزيرة الحديريات لكل الأعمار والجنسيات: 5 كم الساعة 18:00، و3 كم الساعة 18:05، و1 كم للأطفال حتى 12 سنة الساعة 18:45. يُغلق التسجيل قبل السباق بيوم تقريبًا، فسجّل مبكرًا.",
+      "en": "An evening run on a lit course on Hudayriyat Island for all ages and nationalities: 5K at 18:00, 3K at 18:05 and a 1K for children up to 12 at 18:45. Registration closes about a day before the race, so sign up early."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.hopasports.com/en/event/zayed-the-founder-day-running-race-2027",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "zayed-founder-day-cycling-2027",
+    "title": {
+      "ar": "سباق يوم زايد المؤسس للدراجات 2027",
+      "en": "Zayed The Founder Day Cycling Race 2027"
+    },
+    "sport": "Cycling",
+    "category": "cycling",
+    "country": "United Arab Emirates",
+    "city": "Abu Dhabi",
+    "venue": "Hudayriyat Island",
+    "start_date": "2027-01-07",
+    "end_date": "",
+    "start_time": "16:00",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "",
+    "price_from": 36.75,
+    "price_to": 36.75,
+    "currency": "AED",
+    "price_note": {
+      "ar": "تُضاف رسوم خدمة 8%",
+      "en": "An 8% service fee is added"
+    },
+    "registration_url": "https://www.hopasports.com/en/event/zayed-the-founder-day-cycling-race-2027",
+    "official_website": "https://www.hopasports.com/en/event/zayed-the-founder-day-cycling-race-2027",
+    "organizer": "Presidential Guard / Abu Dhabi Sports Council",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "50K, 30K; family ride 5K",
+    "duration": "",
+    "equipment": {
+      "ar": "دراجة وخوذة",
+      "en": "A bike and a helmet"
+    },
+    "fitness_requirements": {
+      "ar": "الجولة العائلية 5 كم مناسبة للجميع.",
+      "en": "The 5K family ride suits everyone."
+    },
+    "description": {
+      "ar": "سباق دراجات في جزيرة الحديريات: 50 كم للرجال، و30 كم للنساء وللفتيان من 13 إلى 17 سنة، وجولة عائلية 5 كم. تبدأ السباقات الساعة 16:00. يُغلق التسجيل قبل السباق بيوم تقريبًا، فسجّل مبكرًا.",
+      "en": "A bike race on Hudayriyat Island: 50K for men, 30K for women and for boys aged 13 to 17, and a 5K family ride. Races start at 16:00. Registration closes about a day before, so sign up early."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.hopasports.com/en/event/zayed-the-founder-day-cycling-race-2027",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "trellis-community-run-5-dubai-2027",
+    "title": {
+      "ar": "سباق تريليس المجتمعي في دبي، مارس 2027",
+      "en": "Trellis Hospital Community Run 5, Dubai, March 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "venue": "The Ripe Market, Academy Park",
+    "start_date": "2027-03-14",
+    "end_date": "",
+    "start_time": "07:00",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-03-11",
+    "price_from": 115.5,
+    "price_to": 147,
+    "currency": "AED",
+    "price_note": "",
+    "registration_url": "https://www.premieronline.com/event/community_run_the_ripe_market_run_5_202627_8797",
+    "official_website": "https://www.premieronline.com/event/community_run_the_ripe_market_run_5_202627_8797",
+    "organizer": "Promoseven Sports Marketing",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "complete_beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "15K, 10K, 5K, 2.5K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافتا 2.5 و5 كم مناسبتان للمبتدئين والأطفال.",
+      "en": "The 2.5K and 5K suit beginners and children."
+    },
+    "description": {
+      "ar": "سباق مجتمعي صباحي داخل سوق رايب في دبي، لكل الأعمار والمستويات. ميدالية وتوقيت إلكتروني لكل مشارك.",
+      "en": "A morning community run inside the Ripe Market in Dubai, for all ages and levels. Every runner gets a medal and a timing."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/community_run_the_ripe_market_run_5_202627_8797",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "trellis-community-run-6-dubai-2027",
+    "title": {
+      "ar": "سباق تريليس المجتمعي في دبي، مايو 2027",
+      "en": "Trellis Hospital Community Run 6, Dubai, May 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "venue": "The Ripe Market, Academy Park",
+    "start_date": "2027-05-02",
+    "end_date": "",
+    "start_time": "17:00",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-04-29",
+    "price_from": 115.5,
+    "price_to": 147,
+    "currency": "AED",
+    "price_note": "",
+    "registration_url": "https://www.premieronline.com/event/community_run_the_ripe_market_run_6_202627_8798",
+    "official_website": "https://www.premieronline.com/event/community_run_the_ripe_market_run_6_202627_8798",
+    "organizer": "Promoseven Sports Marketing",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "complete_beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "15K, 10K, 5K, 2.5K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافتا 2.5 و5 كم مناسبتان للمبتدئين والأطفال.",
+      "en": "The 2.5K and 5K suit beginners and children."
+    },
+    "description": {
+      "ar": "السباق الأخير في الموسم داخل سوق رايب في دبي، بعد العصر، لكل الأعمار والمستويات. ميدالية وتوقيت إلكتروني لكل مشارك.",
+      "en": "The last run of the season inside the Ripe Market in Dubai, in the late afternoon, for all ages and levels. Every runner gets a medal and a timing."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/community_run_the_ripe_market_run_6_202627_8798",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "skechers-performance-run-3-dubai-2027",
+    "title": {
+      "ar": "سباق سكيتشرز Performance Run 3 في دبي 2027",
+      "en": "SKECHERS Performance Run 3 Dubai 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "venue": "Meydan",
+    "start_date": "2027-04-11",
+    "end_date": "",
+    "start_time": "06:30",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-04-11",
+    "price_from": 50,
+    "price_to": 50,
+    "currency": "AED",
+    "price_note": {
+      "ar": "سعر الحجز المبكر الحالي",
+      "en": "Current early bird price"
+    },
+    "registration_url": "https://www.premieronline.com/event/skechers_performance_run_3_8756",
+    "official_website": "https://www.premieronline.com/event/skechers_performance_run_3_8756",
+    "organizer": "Super Sports UAE",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "complete_beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "16K, 10K, 5K, 3K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 3 كم مناسبة للمبتدئين، والمشي مسموح.",
+      "en": "The 3K suits beginners; walking is fine."
+    },
+    "description": {
+      "ar": "سباق صباحي على طرق مستوية من دون سيارات حول ميدان وند الشبا، جريًا أو مشيًا. يشمل القميص والميدالية.",
+      "en": "A morning race on flat, traffic-free roads around Meydan and Nad Al Sheba, running or walking. Shirt and medal included."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/skechers_performance_run_3_8756",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "skechers-night-run-dubai-april-2027",
+    "title": {
+      "ar": "سباق سكيتشرز الليلي في دبي، أبريل 2027",
+      "en": "SKECHERS Performance Night Run 4, Dubai, April 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "venue": "Meydan Royal Bridge",
+    "start_date": "2027-04-21",
+    "end_date": "",
+    "start_time": "19:30",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-04-21",
+    "price_from": 50,
+    "price_to": 50,
+    "currency": "AED",
+    "price_note": {
+      "ar": "سعر الحجز المبكر الحالي",
+      "en": "Current early bird price"
+    },
+    "registration_url": "https://www.premieronline.com/event/skechers_performance_night_run_4_8769",
+    "official_website": "https://www.premieronline.com/event/skechers_performance_night_run_4_8769",
+    "organizer": "Super Sports UAE",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "complete_beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "10K, 5K, 3K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 3 كم مناسبة للمبتدئين، والمشي مسموح.",
+      "en": "The 3K suits beginners; walking is fine."
+    },
+    "description": {
+      "ar": "جري مسائي في وسط الأسبوع على جسر ميدان مع إطلالة على برج خليفة. يشمل القميص والميدالية.",
+      "en": "A midweek evening run on the Meydan bridge with a view of Burj Khalifa. Shirt and medal included."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/skechers_performance_night_run_4_8769",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "skechers-night-run-dubai-may-2027",
+    "title": {
+      "ar": "سباق سكيتشرز الليلي في دبي، مايو 2027",
+      "en": "SKECHERS Performance Night Run 5, Dubai, May 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "venue": "Meydan Royal Bridge",
+    "start_date": "2027-05-12",
+    "end_date": "",
+    "start_time": "19:30",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-05-12",
+    "price_from": 50,
+    "price_to": 50,
+    "currency": "AED",
+    "price_note": {
+      "ar": "سعر الحجز المبكر الحالي",
+      "en": "Current early bird price"
+    },
+    "registration_url": "https://www.premieronline.com/event/skechers_performance_night_run_5_8770",
+    "official_website": "https://www.premieronline.com/event/skechers_performance_night_run_5_8770",
+    "organizer": "Super Sports UAE",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "complete_beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "10K, 5K, 3K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 3 كم مناسبة للمبتدئين، والمشي مسموح.",
+      "en": "The 3K suits beginners; walking is fine."
+    },
+    "description": {
+      "ar": "جري مسائي في وسط الأسبوع على جسر ميدان مع إطلالة على برج خليفة. يشمل القميص والميدالية.",
+      "en": "A midweek evening run on the Meydan bridge with a view of Burj Khalifa. Shirt and medal included."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/skechers_performance_night_run_5_8770",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "mushrif-park-run-dubai-april-2027",
+    "title": {
+      "ar": "سباق حديقة مشرف في دبي، أبريل 2027",
+      "en": "Mushrif Park Run 2, Dubai, April 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "venue": "Mushrif Park",
+    "start_date": "2027-04-25",
+    "end_date": "",
+    "start_time": "06:00",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-04-25",
+    "price_from": 50,
+    "price_to": 50,
+    "currency": "AED",
+    "price_note": {
+      "ar": "سعر الحجز المبكر الحالي",
+      "en": "Current early bird price"
+    },
+    "registration_url": "https://www.premieronline.com/event/mushrif_park_run_2_8759",
+    "official_website": "https://www.premieronline.com/event/mushrif_park_run_2_8759",
+    "organizer": "Super Sports UAE",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "complete_beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "16K, 10K, 5K, 3K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 3 كم مناسبة للمبتدئين، والمشي مسموح.",
+      "en": "The 3K suits beginners; walking is fine."
+    },
+    "description": {
+      "ar": "جري على طرق معبّدة بين أشجار حديقة مشرف والأحياء القريبة. يشمل القميص والميدالية.",
+      "en": "A road run among the trees of Mushrif Park and the nearby streets. Shirt and medal included."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/mushrif_park_run_2_8759",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "desert-palm-cross-country-may-2027",
+    "title": {
+      "ar": "سباق ديزرت بالم للضاحية في دبي، مايو 2027",
+      "en": "Desert Palm X-Country Run 3, Dubai, May 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "venue": "Melia Desert Palm Hotel",
+    "start_date": "2027-05-02",
+    "end_date": "",
+    "start_time": "06:00",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "",
+    "price_from": 125,
+    "price_to": 175,
+    "currency": "AED",
+    "price_note": "",
+    "registration_url": "https://www.premieronline.com/event/desert_palm_x_country_run_race_3_8748",
+    "official_website": "https://www.premieronline.com/event/desert_palm_x_country_run_race_3_8748",
+    "organizer": "Super Sports UAE",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "complete_beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "10K, 5K, 3K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 3 كم مناسبة للمبتدئين، والمشي مسموح.",
+      "en": "The 3K suits beginners; walking is fine."
+    },
+    "description": {
+      "ar": "سباق ضاحية على العشب والرمال والطرق المعبّدة في حدائق الفندق وملاعب البولو، جريًا أو مشيًا. يمكن للآباء الجري مع أطفالهم.",
+      "en": "A cross-country race on grass, sand and paved roads through the hotel gardens and polo fields, running or walking. Parents can run with their children."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/desert_palm_x_country_run_race_3_8748",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "endless-backyard-ultra-dubai-2027",
+    "title": {
+      "ar": "تحدي ENDLESS Backyard Ultra في دبي 2027",
+      "en": "ENDLESS Backyard Ultra Dubai 2027"
+    },
+    "sport": "Trail running",
+    "category": "running",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "venue": "Last Exit, Al Qudra",
+    "start_date": "2027-03-19",
+    "end_date": "2027-03-21",
+    "start_time": "18:00",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "",
+    "price_from": 350,
+    "price_to": 350,
+    "currency": "AED",
+    "price_note": "",
+    "registration_url": "https://www.premieronline.com/event/endless_backyard_ultra_8992",
+    "official_website": "https://www.premieronline.com/event/endless_backyard_ultra_8992",
+    "organizer": "FittGROUP",
+    "participation_type": "individual",
+    "event_type": "challenge",
+    "difficulty": "amateur",
+    "beginner_friendly": "yes",
+    "minimum_age": null,
+    "distances": "6.7K loop every hour",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "يمكنك التوقف بعد أي لفة، لكن تحتاج إلى جري 7 كم في أقل من ساعة.",
+      "en": "You can stop after any loop, but you need to cover 7 km in under an hour."
+    },
+    "description": {
+      "ar": "لفة 6.7 كم في صحراء المرموم كل ساعة، وتستمر ما دمت قادرًا. لا توجد مسافة محددة، والسباق يرحّب بمن يجرّب الجري الصحراوي أول مرة.",
+      "en": "A 6.7 km loop in the Al Marmoom desert every hour, for as long as you can keep going. There is no set distance, and people new to trail running are welcome."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/endless_backyard_ultra_8992",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "event_id": "nbk-ramadan-kids-run-kuwait-2027",
+    "title": {
+      "ar": "سباق NBK للأطفال في رمضان 2027",
+      "en": "NBK Ramadan Kids Run 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Kuwait",
+    "city": "Kuwait City",
+    "venue": "",
+    "start_date": "2027-02-20",
+    "end_date": "",
+    "start_time": "16:00",
+    "timezone": "Asia/Kuwait",
+    "registration_deadline": "",
+    "price_from": 5,
+    "price_to": 5,
+    "currency": "KWD",
+    "price_note": "",
+    "registration_url": "https://suffix.events/en/events/details/928",
+    "official_website": "https://suffix.events/en/events/details/928",
+    "organizer": "Suffix",
+    "participation_type": "individual",
+    "event_type": "festival",
+    "difficulty": "complete_beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": 3,
+    "distances": "kids run",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": "",
+    "description": {
+      "ar": "جري ترفيهي للأطفال من 3 إلى 10 سنوات في رمضان، بالملابس التقليدية. من 3 إلى 4 سنوات يجرون مع أهلهم. المكان لم يُعلن بعد.",
+      "en": "A fun Ramadan run for children aged 3 to 10, in traditional dress. Ages 3 to 4 run with their parents. The place is not announced yet."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://suffix.events/en/events/details/928",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "venue": "Hatshepsut Temple",
+    "end_date": "",
+    "timezone": "Africa/Cairo",
+    "registration_deadline": "2027-01-05",
+    "price_from": 1100,
+    "price_to": 2000,
+    "currency": "EGP",
+    "price_note": {
+      "ar": "للمصريين والمقيمين: 12 كم بـ 1100 جنيه، نصف ماراثون بـ 1200، ماراثون بـ 2000. للأجانب 100 يورو. تُضاف الضرائب والرسوم عند الدفع. اكتملت أماكن 5 كم.",
+      "en": "Egyptians and residents: 12K EGP 1,100, half 1,200, marathon 2,000. International EUR 100. Taxes and fees are added at checkout. The 5K is sold out."
+    },
+    "official_website": "https://www.egyptianmarathon.com/",
+    "organizer": "Egyptian Marathon",
+    "minimum_age": 8,
+    "duration": {
+      "ar": "الحد الأقصى 5 ساعات ونصف للماراثون، و4 ساعات لباقي المسافات",
+      "en": "5 h 30 min limit for the marathon, 4 h for the other distances"
+    },
+    "equipment": "",
+    "fitness_requirements": "",
+    "last_verified": "2027-01-02",
+    "event_id": "egyptian-luxor-marathon-2027",
+    "title": {
+      "ar": "ماراثون الأقصر المصري الـ 34",
+      "en": "34th Egyptian Luxor Marathon"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Egypt",
+    "city": "Luxor",
+    "start_date": "2027-01-08",
+    "start_time": "07:00",
+    "registration_url": "https://www.egyptianmarathon.com/events/EgyptianLuxorMarathon2027/register",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "distances": "5K, 12K, 21K, 42.2K (AIMS)",
+    "description": {
+      "ar": "ينطلق السباق من معبد حتشبسوت ويمر بين آثار البر الغربي. اكتملت أماكن 5 كم، وما زال التسجيل مفتوحًا لمسافة 12 كم ونصف الماراثون والماراثون حتى 5 يناير. السن: 10+ لمسافة 12 كم، و16+ لنصف الماراثون، و21+ للماراثون.",
+      "en": "Start at Hatshepsut Temple and run among the West Bank monuments. The 5K is sold out; the 12K, half marathon and marathon are still open until 5 January. Ages: 10+ for the 12K, 16+ for the half and 21+ for the marathon."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.egyptianmarathon.com/events/EgyptianLuxorMarathon2027"
+  },
+  {
+    "event_id": "run-for-your-life-dubai-2027",
+    "title": {
+      "ar": "سباق Run for Your Life دبي 2027",
+      "en": "Run for Your Life Dubai 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "United Arab Emirates",
+    "city": "Dubai",
+    "venue": "ISD Sports City",
+    "start_date": "2027-02-07",
+    "end_date": "",
+    "start_time": "06:00",
+    "timezone": "Asia/Dubai",
+    "registration_deadline": "2027-02-06",
+    "price_from": 0,
+    "price_to": 54.34,
+    "currency": "AED",
+    "price_note": {
+      "ar": "الأطفال من 6 إلى 13 سنة (1 كم) مجانًا، والباقي 54.34 درهمًا",
+      "en": "Kids aged 6–13 (1K) free; others AED 54.34"
+    },
+    "registration_url": "https://www.premieronline.com/event/run_for_your_life_2027_powered_by_kcal_8962",
+    "official_website": "https://www.premieronline.com/event/run_for_your_life_2027_powered_by_kcal_8962",
+    "organizer": "Kcal",
+    "participation_type": "individual",
+    "event_type": "festival",
+    "difficulty": "complete_beginner",
+    "beginner_friendly": "yes",
+    "minimum_age": 6,
+    "distances": "5K, 1K",
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مناسب لمن يبدأ الجري الآن.",
+      "en": "Suitable if you are just starting to run."
+    },
+    "description": {
+      "ar": "صباح رياضي للعائلات على مضمار جري: 1 كم أو 5 كم، ثم زومبا وتحديات خفيفة. لكل من يُكمل ميدالية وقميص.",
+      "en": "A family morning on a running track: 1K or 5K, then Zumba and light challenges. Every finisher gets a medal and a T-shirt."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://www.premieronline.com/event/run_for_your_life_2027_powered_by_kcal_8962",
+    "last_verified": "2027-01-02"
+  },
+  {
+    "venue": "Al Khuwair Square",
+    "end_date": "2027-01-30",
+    "start_time": "",
+    "timezone": "Asia/Muscat",
+    "registration_deadline": "",
+    "price_from": 28.1,
+    "price_to": 131.08,
+    "currency": "USD",
+    "price_note": {
+      "ar": "5 كم بـ 51.50 دولارًا، 10 كم بـ 96.75، نصف ماراثون بـ 109.25، ماراثون بـ 131.08، الأطفال 28.10",
+      "en": "5K USD 51.50, 10K USD 96.75, half USD 109.25, marathon USD 131.08, kids USD 28.10"
+    },
+    "official_website": "https://muscatmarathon.om/",
+    "organizer": "SABCO",
+    "minimum_age": null,
+    "duration": "",
+    "equipment": "",
+    "fitness_requirements": {
+      "ar": "مسافة 5 كم (ساعة كحد أقصى) والجري الترفيهي مناسبان للمبتدئين، والماراثون من سن 17 وحدّه الأقصى 6 ساعات.",
+      "en": "The 5K (1-hour cut-off) and fun run suit beginners; the marathon is 17+ with a 6-hour cut-off."
+    },
+    "last_verified": "2027-01-02",
+    "event_id": "muscat-marathon-2027",
+    "title": {
+      "ar": "ماراثون مسقط 2027",
+      "en": "Experience Oman Muscat Marathon 2027"
+    },
+    "sport": "Running",
+    "category": "running",
+    "country": "Oman",
+    "city": "Muscat",
+    "start_date": "2027-01-29",
+    "registration_url": "https://in.njuko.com/experience-oman-muscat-marathon-2027",
+    "participation_type": "individual",
+    "event_type": "race",
+    "difficulty": "beginner",
+    "beginner_friendly": "yes",
+    "distances": "Marathon 42.2K, half 21.1K, 10K, 5K, open fun run, kids run",
+    "description": {
+      "ar": "يومان من الجري في مسقط من ميدان الخوير: ماراثون ونصف ماراثون و10 و5 كم، مع جري ترفيهي مفتوح للجميع وجري للأطفال.",
+      "en": "Two days of running in Muscat from Al Khuwair Square: marathon, half, 10K and 5K, plus an open fun run and kids runs."
+    },
+    "registration_status": "open",
+    "verification_status": "verified",
+    "source_url": "https://in.njuko.com/experience-oman-muscat-marathon-2027"
+  }
+]

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ultra-mirage-el-djerid-2027@3aashsports.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271004
+SUMMARY:Ultra Mirage El Djerid 2027 | ألترا ميراج الجريد 
+ في توزر 2027
+LOCATION:Lac Chamsa\, Tozeur\, Tunisia
+URL:https://3aashsports.com/events/ultra-mirage-el-djerid-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.ultramirage.
+ com/
+END:VEVENT
+END:VCALENDAR

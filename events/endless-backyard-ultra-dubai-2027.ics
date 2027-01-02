@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:endless-backyard-ultra-dubai-2027@3aashsports.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270322
+SUMMARY:ENDLESS Backyard Ultra Dubai 2027 | تحدي ENDLESS Backyard Ult
+ ra في دبي 2027
+LOCATION:Last Exit\, Al Qudra\, Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/endless-backyard-ultra-dubai-2027-en.h
+ tml
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/endless_backyard_ultra_8992
+END:VEVENT
+END:VCALENDAR

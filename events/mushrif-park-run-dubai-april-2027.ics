@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:mushrif-park-run-dubai-april-2027@3aashsports.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:Mushrif Park Run 2\, Dubai\, April 2027 | سباق حديقة م
+ شرف في دبي، أبريل 2027
+LOCATION:Mushrif Park\, Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/mushrif-park-run-dubai-april-2027-en.h
+ tml
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/mushrif_park_run_2_8759
+END:VEVENT
+END:VCALENDAR

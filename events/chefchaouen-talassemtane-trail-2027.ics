@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:chefchaouen-talassemtane-trail-2027@3aashsports.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270927
+SUMMARY:Trail Chefchaouen Talassemtane 2027 | سباق شفشاون تل
+ اسمطان الجبلي 2027
+LOCATION:Chefchaouen\, Morocco
+URL:https://3aashsports.com/events/chefchaouen-talassemtane-trail-2027-en
+ .html
+DESCRIPTION:Confirm the date with the organiser: https://www.trailmaroc.c
+ om/
+END:VEVENT
+END:VCALENDAR

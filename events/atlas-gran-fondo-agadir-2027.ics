@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:atlas-gran-fondo-agadir-2027@3aashsports.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Atlas Gran Fondo Agadir 2027 | أطلس غران فوندو لل
+ دراجات في أكادير 2027
+LOCATION:Agadir\, Morocco
+URL:https://3aashsports.com/events/atlas-gran-fondo-agadir-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://www.atlasgranfon
+ do.com/granfondo/choisir-mon-inscription-atlas-gran-fondo-2027/
+END:VEVENT
+END:VCALENDAR

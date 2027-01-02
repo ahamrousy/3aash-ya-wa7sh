@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:atlas-marathon-ait-bouguemez-2027@3aashsports.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271011
+SUMMARY:Atlas Marathon Aït Bouguemez 2027 | ماراثون الأطلس 
+ في آيت بوكماز 2027
+LOCATION:Aït Bouguemez\, Morocco
+URL:https://3aashsports.com/events/atlas-marathon-ait-bouguemez-2027-en.h
+ tml
+DESCRIPTION:Confirm the date with the organiser: https://atlas-marathon.c
+ om/
+END:VEVENT
+END:VCALENDAR

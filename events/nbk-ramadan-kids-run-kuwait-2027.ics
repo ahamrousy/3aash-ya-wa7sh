@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nbk-ramadan-kids-run-kuwait-2027@3aashsports.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:NBK Ramadan Kids Run 2027 | سباق NBK للأطفال في رم
+ ضان 2027
+LOCATION:Kuwait City\, Kuwait
+URL:https://3aashsports.com/events/nbk-ramadan-kids-run-kuwait-2027-en.ht
+ ml
+DESCRIPTION:Confirm the date with the organiser: https://suffix.events/en
+ /events/details/928
+END:VEVENT
+END:VCALENDAR

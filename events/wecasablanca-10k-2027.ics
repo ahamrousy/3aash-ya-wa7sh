@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wecasablanca-10k-2027@3aashsports.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:10KM International by WeCasablanca 2027 | سباق WeCasablanca 
+ الدولي 10 كم 2027
+LOCATION:Twin Center\, Boulevard Zerktouni\, Casablanca\, Morocco
+URL:https://3aashsports.com/events/wecasablanca-10k-2027-en.html
+DESCRIPTION:Confirm the date with the organiser: https://inscription.race
+ timermorocco.com/evenement/EVT0085-la-2%C3%A8me-%C3%A9dition-de-la-10km-
+ international-by-wecasablanca
+END:VEVENT
+END:VCALENDAR

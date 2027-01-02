@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:desert-palm-cross-country-may-2027@3aashsports.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Desert Palm X-Country Run 3\, Dubai\, May 2027 | سباق ديز
+ رت بالم للضاحية في دبي، مايو 2027
+LOCATION:Melia Desert Palm Hotel\, Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/desert-palm-cross-country-may-2027-en.
+ html
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/desert_palm_x_country_run_race_3_8748
+END:VEVENT
+END:VCALENDAR

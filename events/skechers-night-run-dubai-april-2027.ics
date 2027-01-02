@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//3aash Sports//Races//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:skechers-night-run-dubai-april-2027@3aashsports.com
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:SKECHERS Performance Night Run 4\, Dubai\, April 2027 | سباق 
+ سكيتشرز الليلي في دبي، أبريل 2027
+LOCATION:Meydan Royal Bridge\, Dubai\, United Arab Emirates
+URL:https://3aashsports.com/events/skechers-night-run-dubai-april-2027-en
+ .html
+DESCRIPTION:Confirm the date with the organiser: https://www.premieronlin
+ e.com/event/skechers_performance_night_run_4_8769
+END:VEVENT
+END:VCALENDAR
